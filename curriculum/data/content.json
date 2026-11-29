@@ -14787,43 +14787,725 @@
    {
     "module_title": "Accounting Foundations",
     "lessons": [
-     "The Language of Business: Why Accounting Matters",
-     "The Accounting Equation: Assets, Liabilities and Equity",
-     "The Double-Entry System",
-     "Debits and Credits in Practice",
-     "The Accounting Cycle at a Glance",
-     "Ethics in Financial Reporting"
+     {
+      "title": "The Language of Business: Why Accounting Matters",
+      "intro": "Accounting is often called the language of business, and the comparison is exact: just as a language lets strangers share meaning, accounting lets owners, lenders, investors, and managers share a common picture of what a business owns, owes, earns, and spends. Without it, every business decision would rest on guesswork and memory. This lesson explains what accounting actually does, who uses its reports, and why the same numbers must be prepared under shared rules so that a stranger can trust them.",
+      "concepts": [
+       "Financial accounting reports to outsiders \u2014 investors, lenders, regulators, and the public \u2014 while managerial accounting reports to insiders making operating decisions. The two use the same raw transactions but different rules: financial accounting must follow GAAP or IFRS so reports are comparable, while managerial accounting can use whatever format helps managers decide.",
+       "The users of accounting information each ask a different question. Investors ask whether the business will earn a return; lenders ask whether it can repay a loan; managers ask which products and departments are profitable; regulators ask whether the reports follow the law. One set of books must serve all of them, which is why consistency and disclosure matter so much.",
+       "Accounting is a system for recording, classifying, summarizing, and reporting. A transaction is first recorded as a journal entry, then classified into accounts in the ledger, then summarized into the financial statements. Every number on a financial statement can be traced back through that chain to a real event \u2014 a sale, a purchase, a payment.",
+       "Generally Accepted Accounting Principles (GAAP) are the shared rules for U.S. financial reporting, set by the Financial Accounting Standards Board (FASB). Internationally, most countries use IFRS from the International Accounting Standards Board. The rules exist so that the financial statements of two different companies can be compared on something like equal terms.",
+       "Accounting is not bookkeeping alone. Bookkeeping is the mechanical recording of transactions; accounting adds judgment \u2014 deciding when revenue is earned, how much an asset has lost in value, whether a debt will ever be collected. Those judgments are where the skill (and the ethical risk) lives."
+      ],
+      "example": {
+       "q": "A local bakery owner wants a loan to open a second shop. The bank asks for the bakery's financial statements. Explain, in plain terms, what the bank will look for and why the statements answer questions the owner cannot answer by talking.",
+       "steps": [
+        "Identify what the bank needs to know: can this business repay the loan? That requires evidence about past profits, current debts, and cash on hand \u2014 facts the owner's enthusiasm cannot establish.",
+        "Point to the income statement: it shows whether the bakery actually earns more than it spends, over a full year, not just in a good month. A lender wants a pattern of profit, not a story about one busy weekend.",
+        "Point to the balance sheet: it shows what the bakery owns (ovens, cash, inventory) against what it owes (supplier bills, an existing loan). If debts already exceed assets, a new loan is risky no matter how good the bread is.",
+        "Point to the statement of cash flows: profit on paper is not cash in the bank. The bank wants to see that cash actually comes in regularly enough to cover monthly loan payments.",
+        "Conclude: the statements let the bank judge the business on evidence instead of promises, which is exactly why accounting exists \u2014 to make trust possible between strangers."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the difference between financial accounting and managerial accounting, and who is each one for?",
+        "a": "Financial accounting reports to outsiders (investors, lenders, regulators) and must follow GAAP or IFRS. Managerial accounting reports to insiders (managers) for operating decisions and can use any format that helps them decide."
+       },
+       {
+        "q": "Why do financial statements need shared rules like GAAP at all? Why not let each company report however it likes?",
+        "a": "Because outsiders compare companies to decide where to invest or lend. Without shared rules, one company's 'profit' could mean something entirely different from another's, and comparison \u2014 and trust \u2014 would be impossible."
+       }
+      ],
+      "takeaway": "Accounting turns business activity into a shared language: transactions are recorded, classified, and summarized so that strangers can judge a business on evidence, under rules everyone agrees to use."
+     },
+     {
+      "title": "The Accounting Equation: Assets, Liabilities and Equity",
+      "intro": "Every financial statement in the world rests on one equation: Assets = Liabilities + Equity. It is the balance sheet in a single line, and it never stops being true \u2014 every transaction a business makes keeps it in balance. This lesson explains what each term means, why the equation must always balance, and how to use it to find a missing number or to check whether a transaction was recorded correctly.",
+      "concepts": [
+       "Assets are resources a business owns or controls that will bring future benefit: cash, inventory, equipment, buildings, and amounts customers owe. An asset is something the business can use to earn money, sell, or turn into cash.",
+       "Liabilities are obligations the business owes to outsiders: supplier bills (accounts payable), loans, wages owed to employees, and taxes owed. A liability is a claim on the business's assets by someone else.",
+       "Equity is the owners' claim on the business \u2014 what is left of the assets after liabilities are paid. For a corporation it is called stockholders' equity (common stock plus retained earnings); for a sole proprietorship it is owner's equity. Equity grows when owners invest or the business earns a profit, and shrinks when the business loses money or pays dividends.",
+       "The equation must balance because every asset was paid for by someone: either a creditor lent the money (a liability) or an owner supplied it (equity). There is no third source. A business with $100,000 of assets must have exactly $100,000 of liabilities plus equity behind them.",
+       "The expanded equation shows how operations affect equity: Assets = Liabilities + Common Stock + Revenues - Expenses - Dividends. Revenues increase equity, expenses and dividends decrease it. This is the bridge between the balance sheet and the income statement."
+      ],
+      "example": {
+       "q": "A startup begins with the owner investing $50,000 cash. It then borrows $30,000 from a bank and buys $20,000 of equipment with cash. Use the accounting equation to find the business's assets, liabilities, and equity after each step.",
+       "steps": [
+        "Step 1 \u2014 owner invests $50,000 cash: assets (cash) rise by $50,000 and equity rises by $50,000. Equation: $50,000 = $0 + $50,000. Balanced.",
+        "Step 2 \u2014 borrow $30,000: cash rises by $30,000 and liabilities (loan payable) rise by $30,000. Equation: $80,000 = $30,000 + $50,000. Balanced.",
+        "Step 3 \u2014 buy $20,000 of equipment with cash: cash falls by $20,000 and equipment rises by $20,000. Total assets are unchanged at $80,000 ($60,000 cash + $20,000 equipment); the equation is still $80,000 = $30,000 + $50,000.",
+        "Check the logic: buying equipment swapped one asset for another, so neither side of the equation moved. Borrowing and investing are the only steps that changed the totals \u2014 and each changed both sides equally.",
+        "Takeaway: if the equation ever fails to balance after a transaction, the transaction was recorded wrong. That self-check is the whole point of double-entry accounting."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company has assets of $240,000 and liabilities of $150,000. What is its equity? If it then earns $20,000 of profit (all in cash), what are the new totals?",
+        "a": "Equity = $240,000 - $150,000 = $90,000. After earning $20,000 profit, assets rise to $260,000 (cash up $20,000) and equity rises to $110,000; liabilities stay $150,000. Check: $260,000 = $150,000 + $110,000."
+       },
+       {
+        "q": "A business pays $5,000 cash to reduce a loan. Which parts of the accounting equation change, and does the equation stay balanced?",
+        "a": "Cash (an asset) falls by $5,000 and the loan (a liability) falls by $5,000. Both sides fall by the same amount, so the equation stays balanced. Equity is unchanged."
+       }
+      ],
+      "takeaway": "Assets always equal liabilities plus equity, because every asset was funded by a creditor or an owner \u2014 and any transaction that breaks the balance was recorded wrong."
+     },
+     {
+      "title": "The Double-Entry System",
+      "intro": "Double-entry bookkeeping is one of the oldest and most durable ideas in business: every transaction is recorded in at least two accounts, with equal debits and credits, so the accounting equation can never quietly drift out of balance. Invented by Italian merchants in the 1400s and described by Luca Pacioli in 1494, it is still the foundation of every accounting system on Earth. This lesson explains how the system works and why a single-entry list of cash in and out could never replace it.",
+      "concepts": [
+       "Every transaction affects at least two accounts, and total debits always equal total credits. Buying supplies for cash debits Supplies and credits Cash; buying on credit debits Supplies and credits Accounts Payable. The equality is not a coincidence \u2014 it is enforced by the system, and it is what makes errors detectable.",
+       "Debit and credit are directions, not value judgments. 'Debit' means the left side of an account and 'credit' means the right side. Whether a debit increases or decreases an account depends on the account type: debits increase assets, expenses, and dividends; credits increase liabilities, equity, and revenues.",
+       "Accounts are grouped into five types: assets, liabilities, equity, revenues, and expenses. Each has a normal balance \u2014 the side that increases it: assets, expenses, and dividends normally carry debit balances; liabilities, equity, and revenues normally carry credit balances.",
+       "A journal entry records a transaction in chronological order with a date, the accounts debited and credited, the amounts, and a brief explanation. Journal entries are then posted to the general ledger, where each account accumulates its own running balance.",
+       "The trial balance is the system's self-check: list every account's balance, add the debit column and the credit column, and confirm they are equal. If they are not, an error was made somewhere \u2014 a transaction recorded on one side only, a number transposed, or an amount posted to the wrong account."
+      ],
+      "example": {
+       "q": "A consulting firm performs $4,000 of work for a client who will pay in 30 days, then pays $1,200 cash for office rent. Record both transactions as journal entries and explain what each debit and credit does.",
+       "steps": [
+        "Transaction 1 \u2014 work performed on credit: debit Accounts Receivable $4,000 (an asset increases) and credit Service Revenue $4,000 (revenue increases equity). Debits equal credits: $4,000 = $4,000.",
+        "Transaction 2 \u2014 rent paid: debit Rent Expense $1,200 (an expense increases, reducing equity) and credit Cash $1,200 (an asset decreases). Debits equal credits: $1,200 = $1,200.",
+        "Check the accounting equation after both: assets are up $2,800 ($4,000 receivable minus $1,200 cash); equity is up $2,800 ($4,000 revenue minus $1,200 expense). The equation still balances.",
+        "Notice the pattern: every transaction touches two accounts, and the two sides always match. If you recorded only the cash payment for rent and forgot the expense, the trial balance would be out by $1,200 and the error would be findable.",
+        "Notice also what the system captures that a cash list would miss: the $4,000 of work done but not yet paid for is real revenue and a real asset, even though no cash moved."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company buys $3,000 of inventory on credit. Which accounts are debited and credited, and why?",
+        "a": "Debit Inventory $3,000 (an asset increases) and credit Accounts Payable $3,000 (a liability increases). The company gained inventory and gained an obligation to pay for it."
+       },
+       {
+        "q": "Why is a single-entry system (just a list of cash received and paid) not enough for a real business?",
+        "a": "It misses everything that is not cash: credit sales, unpaid bills, equipment bought on a loan, and amounts owed. It also has no self-check \u2014 an error or a missing entry is invisible, and it cannot produce a balance sheet or an income statement."
+       }
+      ],
+      "takeaway": "Every transaction is recorded twice \u2014 equal debits and credits \u2014 so the books check themselves: if debits do not equal credits, something is wrong."
+     },
+     {
+      "title": "Debits and Credits in Practice",
+      "intro": "Debit and credit are the two most misunderstood words in accounting, because in everyday banking they seem to mean the opposite of what they mean in a company's books. A debit to your bank account reduces your balance, but a debit to a company's cash account increases it. This lesson fixes the rules in place with the normal-balance table, then drills the patterns until debiting an asset and crediting a revenue feel automatic.",
+      "concepts": [
+       "The normal-balance table: assets, expenses, and dividends have normal debit balances (a debit increases them, a credit decreases them); liabilities, equity, and revenues have normal credit balances (a credit increases them, a debit decreases them). Learn this table and you can record any transaction.",
+       "Why the bank seems backwards: your bank statement shows the bank's books, not yours. Your deposit is the bank's liability \u2014 money the bank owes you \u2014 so when you deposit cash, the bank credits your account (increasing its liability). From your own books, the same deposit is a debit to Cash, because your asset increased.",
+       "Revenue is always credited when earned, whether or not cash is received. Performing work for a client on credit: debit Accounts Receivable, credit Revenue. Receiving cash later: debit Cash, credit Accounts Receivable \u2014 no new revenue, because the revenue was already recorded when the work was done.",
+       "Expenses are always debited when incurred. Paying rent in cash: debit Rent Expense, credit Cash. Receiving a bill for utilities: debit Utilities Expense, credit Accounts Payable \u2014 the expense is recorded when the service is used, not when the bill is paid.",
+       "Dividends and owner withdrawals are debited because they reduce equity. Paying a dividend: debit Dividends (or Retained Earnings), credit Cash. Dividends are not an expense \u2014 they are a distribution of profit to owners, and they never appear on the income statement."
+      ],
+      "example": {
+       "q": "Record these three transactions for a small repair shop: (a) the owner invests $10,000 cash; (b) the shop buys $2,000 of tools on credit; (c) it completes $1,500 of repairs for cash.",
+       "steps": [
+        "(a) Owner invests $10,000: debit Cash $10,000 (asset up) and credit Common Stock $10,000 (equity up). Cash is an asset with a normal debit balance; Common Stock is equity with a normal credit balance.",
+        "(b) Buys $2,000 of tools on credit: debit Equipment $2,000 (asset up) and credit Accounts Payable $2,000 (liability up). No cash moved, but the shop now owns tools and owes the supplier.",
+        "(c) Completes $1,500 of repairs for cash: debit Cash $1,500 (asset up) and credit Service Revenue $1,500 (revenue up). Revenue is credited because revenues have normal credit balances.",
+        "Check the totals: debits $10,000 + $2,000 + $1,500 = $13,500; credits $10,000 + $2,000 + $1,500 = $13,500. Every entry balances, and the accounting equation holds: assets $13,500 = liabilities $2,000 + equity $11,500.",
+        "Notice the two-step discipline in each entry: first decide which accounts change and in which direction, then apply the normal-balance table to choose debit or credit."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company collects $800 cash from a customer who owed it for earlier work. Which accounts change, and is revenue recorded again?",
+        "a": "Debit Cash $800 and credit Accounts Receivable $800. No new revenue \u2014 the revenue was recorded when the work was done. This entry just swaps one asset (a receivable) for another (cash)."
+       },
+       {
+        "q": "A business pays a $500 dividend to its owners. Debit or credit Cash, and debit or credit what else? Is this an expense?",
+        "a": "Credit Cash $500 (cash decreases) and debit Dividends $500 (equity decreases). It is not an expense \u2014 dividends distribute profit; they do not appear on the income statement."
+       }
+      ],
+      "takeaway": "Debits increase assets, expenses, and dividends; credits increase liabilities, equity, and revenues \u2014 memorize that table and every entry follows from it."
+     },
+     {
+      "title": "The Accounting Cycle at a Glance",
+      "intro": "The accounting cycle is the repeating loop that turns a year's worth of business activity into financial statements: analyze transactions, journalize, post, prepare a trial balance, adjust, prepare statements, and close the books. The same steps run every period \u2014 monthly, quarterly, or annually \u2014 and learning the loop once means you can follow any company's books. This lesson maps the whole cycle before the next lessons take each step apart.",
+      "concepts": [
+       "Step 1 \u2014 analyze transactions: for each business event, decide which accounts are affected, in which direction, and by how much, using source documents (invoices, receipts, bank statements) as evidence. No entry is made without a document behind it.",
+       "Step 2 \u2014 journalize and post: record each transaction as a journal entry in chronological order, then post the debits and credits to the affected accounts in the general ledger. Modern software does the posting automatically, but the logic is identical to the handwritten books.",
+       "Step 3 \u2014 prepare an unadjusted trial balance: list every ledger account's balance and check that total debits equal total credits. If they do not, find and fix the error before going further \u2014 a mistake carried forward poisons everything after it.",
+       "Step 4 \u2014 adjust: record adjusting entries for accruals, deferrals, depreciation, and other items the daily journaling missed, then prepare an adjusted trial balance. Adjustments are what turn cash-based records into accrual-based financial statements.",
+       "Steps 5 and 6 \u2014 prepare the financial statements, then close: build the income statement, statement of retained earnings, balance sheet, and statement of cash flows from the adjusted trial balance; then close the temporary accounts (revenues, expenses, dividends) into Retained Earnings and prepare a post-closing trial balance, leaving the books ready for the next period."
+      ],
+      "example": {
+       "q": "A tutoring company ends its first month with cash $8,000, accounts receivable $3,000, equipment $5,000, accounts payable $2,000, common stock $10,000, service revenue $6,000, and rent expense $2,000. Walk the cycle's checking step: does the trial balance work, and what is the month's profit?",
+       "steps": [
+        "List debit balances: Cash $8,000, Accounts Receivable $3,000, Equipment $5,000, Rent Expense $2,000 \u2014 total debits $18,000.",
+        "List credit balances: Accounts Payable $2,000, Common Stock $10,000, Service Revenue $6,000 \u2014 total credits $18,000. Debits equal credits, so the unadjusted trial balance checks out.",
+        "Profit for the month: revenue $6,000 minus rent expense $2,000 = $4,000 net income. That profit will flow into retained earnings when the books are closed.",
+        "Check against the equation: assets $16,000 ($8,000 + $3,000 + $5,000) = liabilities $2,000 + equity $14,000 ($10,000 stock + $4,000 retained profit). Balanced.",
+        "What the cycle would do next: record any adjustments (for example, depreciation on the equipment), prepare the four statements, then close revenue and expense into retained earnings, ready for month two."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Put these steps of the accounting cycle in order: close the books, prepare the trial balance, journalize transactions, prepare financial statements, record adjusting entries.",
+        "a": "Journalize transactions \u2192 prepare the trial balance \u2192 record adjusting entries \u2192 prepare financial statements \u2192 close the books. (Posting to the ledger happens between journalizing and the trial balance.)"
+       },
+       {
+        "q": "Why is the trial balance prepared BEFORE the adjusting entries, and then again AFTER them?",
+        "a": "The unadjusted trial balance catches recording errors early, before adjustments are layered on top. The adjusted trial balance then confirms the books still balance after the adjustments, so the financial statements are built from verified numbers."
+       }
+      ],
+      "takeaway": "The accounting cycle is a loop \u2014 analyze, journalize, post, trial balance, adjust, report, close \u2014 and the same loop repeats every period, with the books checked for balance at each stage."
+     },
+     {
+      "title": "Ethics in Financial Reporting",
+      "intro": "Accounting numbers are only useful if they can be trusted, and trust is an ethical achievement, not a technical one. Every major accounting scandal \u2014 Enron, WorldCom, Lehman Brothers \u2014 was a failure of ethics dressed up as clever accounting. This lesson explains the rules that keep reporting honest, what happens when they are broken, and why an accountant's most important asset is a reputation for refusing to bend the numbers.",
+      "concepts": [
+       "The fraud triangle: fraud happens when three conditions meet \u2014 pressure (a bonus, a loan covenant, a fear of failure), opportunity (weak controls, unsupervised access), and rationalization ('everyone does it,' 'we will fix it next quarter'). Removing any one leg usually prevents the fraud, which is why strong internal controls and a culture of honesty matter more than any single rule.",
+       "Professional ethics codes: Certified Public Accountants follow the AICPA Code of Professional Conduct \u2014 integrity, objectivity, independence, due care, and confidentiality. Independence is the sharpest rule for auditors: an auditor who depends on the client for fees or favors cannot be trusted to challenge the client's numbers.",
+       "The Sarbanes-Oxley Act (SOX, 2002): passed after Enron and WorldCom, it requires public companies to maintain effective internal controls over financial reporting, requires CEOs and CFOs to personally certify the financial statements, and created the PCAOB to oversee auditors. Personal certification means executives can no longer claim they did not know.",
+       "Common ethical traps in practice: recording revenue before it is earned to hit a target, hiding liabilities in off-balance-sheet entities, capitalizing expenses as assets to inflate profit, and pressuring auditors to accept aggressive estimates. Each is a judgment call that starts small and grows \u2014 the 'slippery slope' is the classic pattern in real fraud cases.",
+       "Whistleblower protections: SOX and the Dodd-Frank Act protect employees who report suspected fraud, and the SEC pays awards to whistleblowers whose tips lead to enforcement. An accountant who spots wrongdoing has a duty to raise it \u2014 first internally, then to regulators if the company will not act."
+      ],
+      "example": {
+       "q": "A CFO tells the controller: 'Record next quarter's $200,000 contract as revenue now \u2014 we need to hit our earnings target, and the client has already signed.' The contract's work has not started. Use the ethics framework to decide what the controller should do.",
+       "steps": [
+        "Apply the revenue rule first: revenue is recognized when it is earned \u2014 when the work is performed or the goods delivered \u2014 not when a contract is signed. Recording it now violates GAAP, regardless of the target.",
+        "Apply the fraud triangle: there is pressure (the earnings target), opportunity (the controller controls the entries), and a ready rationalization ('the client signed, so it is basically ours'). All three legs are present \u2014 a red flag.",
+        "Apply the professional code: integrity and objectivity require the controller to refuse, and to document the refusal. SOX makes the CFO's certification of false statements a personal legal risk, but the controller's duty exists independently of that.",
+        "Choose the action: refuse the entry, explain the revenue-recognition rule in writing, and escalate to the audit committee if the CFO insists. If the company retaliates, whistleblower protections apply.",
+        "Conclude: the $200,000 does not disappear \u2014 it will be legitimate revenue next quarter when the work is done. Moving it early does not create value; it creates a lie that the next quarter must then cover with another lie."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Name the three legs of the fraud triangle and give one example of each in a small business.",
+        "a": "Pressure \u2014 the owner needs a profit to renew a bank loan. Opportunity \u2014 one employee both writes checks and reconciles the bank account, with no review. Rationalization \u2014 'I am just borrowing it; I will pay it back before anyone notices.'"
+       },
+       {
+        "q": "Why does the Sarbanes-Oxley Act require CEOs and CFOs to personally certify the financial statements?",
+        "a": "So executives cannot hide behind 'I didn't know' when the numbers are wrong. Personal certification puts their own legal liability on the line, which makes them take internal controls and honest reporting seriously."
+       }
+      ],
+      "takeaway": "Numbers are only useful when they are honest: pressure, opportunity, and rationalization create fraud, and the accountant's duty is to refuse the first bend \u2014 because every scandal started with one small one."
+     }
     ]
    },
    {
     "module_title": "Recording Transactions and Adjusting",
     "lessons": [
-     "Journal Entries and the General Ledger",
-     "Trial Balances: Finding Errors Early",
-     "Accruals and Deferrals",
-     "Adjusting Entries",
-     "Closing Entries and the Post-Closing Trial Balance"
+     {
+      "title": "Journal Entries and the General Ledger",
+      "intro": "The journal is where transactions are first recorded, in the order they happen; the ledger is where they are sorted by account, so you can see everything that ever happened to Cash or to Rent Expense in one place. Together they are the memory of the business. This lesson explains how a journal entry is structured, how posting moves it into the ledger, and why the chart of accounts is the filing system that makes the whole thing findable.",
+      "concepts": [
+       "A journal entry has five parts: the date, the account to debit (listed first, at the left margin), the account to credit (indented below it), the amounts in the debit and credit columns, and a short explanation. In compound entries, several accounts can be debited or credited at once \u2014 but the columns must still balance.",
+       "Posting transfers each journal entry to the ledger accounts it names. Every account in the ledger shows its own history: each debit and credit, the running balance, and a reference back to the journal entry it came from. The ledger is the source for the trial balance and, ultimately, the financial statements.",
+       "The chart of accounts is the numbered list of every account the business uses \u2014 typically assets in the 100s, liabilities in the 200s, equity in the 300s, revenues in the 400s, and expenses in the 500s. A good chart of accounts is detailed enough to manage the business but simple enough that similar items are not scattered across a dozen accounts.",
+       "The general journal records routine transactions; special journals (sales, purchases, cash receipts, cash payments) handle high-volume repetitive transactions in larger businesses. Subsidiary ledgers track detail \u2014 one account per customer in accounts receivable, for example \u2014 while the general ledger carries only the control total.",
+       "Source documents are the evidence behind every entry: invoices, receipts, contracts, bank statements, and time sheets. An entry without a source document is an assertion without proof, and auditors start their work by matching entries back to these documents."
+      ],
+      "example": {
+       "q": "On June 3, a graphic design studio buys $900 of supplies on credit from Office Depot and receives a $2,400 payment from a client for a logo project completed in May. Write both journal entries and show how they post to the ledger.",
+       "steps": [
+        "Entry 1 \u2014 supplies on credit: debit Supplies $900, credit Accounts Payable $900. The explanation reads: 'Purchased supplies on account from Office Depot, invoice #4417.'",
+        "Entry 2 \u2014 cash collected from a client: debit Cash $2,400, credit Accounts Receivable $2,400. Explanation: 'Collected payment on May logo project, client Acme Foods.' Note that no revenue is recorded here \u2014 it was recorded in May when the work was done.",
+        "Post entry 1: Supplies (an asset) gains a $900 debit, so its balance rises by $900; Accounts Payable (a liability) gains a $900 credit, so its balance rises by $900.",
+        "Post entry 2: Cash gains a $2,400 debit; Accounts Receivable gains a $2,400 credit, reducing what customers owe. Cash and Receivables both change, but total assets are unchanged by this entry \u2014 one asset simply replaced another.",
+        "Check: each entry's debits equal its credits, so the ledger will still balance. The posting references let anyone trace the $900 in Supplies back to the June 3 journal entry and the Office Depot invoice."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company pays $1,000 cash for a one-year insurance policy. Write the journal entry.",
+        "a": "Debit Prepaid Insurance $1,000 (an asset \u2014 the coverage is a future benefit) and credit Cash $1,000. The cost becomes an expense gradually over the year through adjusting entries, not all at once."
+       },
+       {
+        "q": "What is the difference between the journal and the ledger, and why does a business need both?",
+        "a": "The journal records transactions chronologically as they happen; the ledger sorts them by account so each account's full history and balance are visible. The journal proves what happened and when; the ledger proves where each account stands now."
+       }
+      ],
+      "takeaway": "Journal entries record transactions in order; posting sorts them into ledger accounts \u2014 and the chart of accounts plus source documents keep every entry traceable."
+     },
+     {
+      "title": "Trial Balances: Finding Errors Early",
+      "intro": "The trial balance is accounting's smoke alarm: a simple list of every account's balance, with a debit column and a credit column that must be equal. When they are not equal, something went wrong \u2014 and the difference itself often points at the error. This lesson explains how to prepare a trial balance, what it can and cannot catch, and the classic tricks for tracking down a difference.",
+      "concepts": [
+       "To prepare a trial balance, list every ledger account with its balance in the debit column if it has a normal debit balance (assets, expenses, dividends) or the credit column if it has a normal credit balance (liabilities, equity, revenues). Add both columns. In a correctly kept double-entry system, they are equal.",
+       "What the trial balance catches: a transaction recorded with unequal debits and credits, an entry posted to only one account, a debit posted as a credit (which throws the columns off by twice the amount), and addition errors. These are the mechanical errors that break the books' internal balance.",
+       "What the trial balance cannot catch: a transaction never recorded at all, a transaction recorded twice, an entry posted to the wrong account (Rent Expense instead of Utilities Expense), or an entry with the wrong amount recorded equally on both sides. The columns still balance \u2014 the books are balanced but wrong.",
+       "Error-hunting tricks: if the difference is divisible by 9, suspect a transposition (writing $540 as $450) or a slide (writing $50 as $500). If the difference is exactly twice an amount, a debit was probably posted as a credit. If the difference equals one transaction's amount, that transaction was probably posted to only one side.",
+       "The trial balance is prepared three times in the cycle: unadjusted (before adjustments), adjusted (after adjustments), and post-closing (after closing entries). Each one verifies balance before the next stage is built on it."
+      ],
+      "example": {
+       "q": "A trial balance shows total debits $47,320 and total credits $46,420 \u2014 a difference of $900. The bookkeeper remembers paying $450 for supplies in cash this week. Find the likely error.",
+       "steps": [
+        "Compute the difference: $47,320 - $46,420 = $900. The debit column is too high by $900.",
+        "Check the divisibility trick: $900 is divisible by 9, so a transposition or slide is possible \u2014 but check the simpler suspects first.",
+        "Check the $450 supplies payment: the correct entry is debit Supplies $450, credit Cash $450. If the bookkeeper debited Supplies $900 instead of $450 (recording the amount twice), debits would be overstated by $450 \u2014 not $900. Not the match.",
+        "Check the other direction: if the $450 payment was recorded as a debit to Supplies $450 and a debit to Cash $450 (instead of a credit to Cash), then credits are understated by $450 and debits overstated by $450 \u2014 a total gap of $900. That matches exactly.",
+        "Fix: credit Cash $450 to reverse the wrong debit, leaving the correct entry (debit Supplies $450, credit Cash $450). Then re-add: both columns should now be $46,870. Lesson: a difference of twice an amount means a debit was posted as a credit, or vice versa."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A trial balance is out by $270, and the debit column is higher. Which error should you suspect first, and why?",
+        "a": "A transposition: $270 is divisible by 9, which is the signature of digits swapped (for example, $540 recorded as $270, or $810 recorded as $540). Check entries for a digit swap first."
+       },
+       {
+        "q": "A $2,000 sale was recorded as a debit to Cash and a credit to Sales Revenue, but it was actually a credit sale (the customer will pay later). Does the trial balance catch this error? Why or why not?",
+        "a": "No. The entry has equal debits and credits, so the columns still balance \u2014 the error is in the wrong account (Cash instead of Accounts Receivable), and the trial balance only checks that debits equal credits, not that the right accounts were used."
+       }
+      ],
+      "takeaway": "The trial balance proves the books balance \u2014 and when they do not, the size of the difference is itself a clue: divisible by 9 suggests a transposition, twice an amount suggests a debit posted as a credit."
+     },
+     {
+      "title": "Accruals and Deferrals",
+      "intro": "Cash and profit are not the same thing, and the gap between them is where accrual accounting lives. A business can earn revenue before the cash arrives and pay cash before the expense is used up. Accruals and deferrals are the two adjustments that bridge that gap, matching revenues and expenses to the period they belong to. This lesson explains the four combinations and why matching matters more than cash flow for judging performance.",
+      "concepts": [
+       "The matching principle: expenses must be reported in the same period as the revenues they helped generate. The accrual basis of accounting applies this principle; the cash basis, which records revenue only when cash arrives and expenses only when cash is paid, does not \u2014 which is why GAAP requires the accrual basis for financial reporting.",
+       "Accrued revenue \u2014 revenue earned but not yet received or recorded. A law firm completes work in December but will bill the client in January: the December statements must show the revenue and a receivable, or December's performance is understated.",
+       "Accrued expense \u2014 an expense incurred but not yet paid or recorded. Employees earn wages in the last week of December but are paid in January: the December statements must show the wage expense and a payable, or December's profit is overstated.",
+       "Deferred revenue (unearned revenue) \u2014 cash received before the revenue is earned. A magazine collects a $120 annual subscription in January: only $10 is January revenue; the other $110 is a liability (unearned revenue) until the issues are delivered.",
+       "Prepaid expense (deferred expense) \u2014 cash paid before the expense is used. A $1,200 annual insurance premium paid in January is an asset (prepaid insurance) that becomes $100 of expense each month as the coverage is used up."
+      ],
+      "example": {
+       "q": "A gym sells a one-year membership for $600 cash on October 1. Its year ends December 31. How much revenue does the gym report for the year, and what appears on the balance sheet?",
+       "steps": [
+        "On October 1, the gym debits Cash $600 and credits Unearned Revenue $600. No revenue yet \u2014 the gym has the cash, but it owes the member a year of access.",
+        "By December 31, three months of membership (October, November, December) have been delivered. Earned revenue is 3/12 x $600 = $150.",
+        "The adjusting entry: debit Unearned Revenue $150, credit Membership Revenue $150. The income statement now shows $150 of revenue for the year.",
+        "The balance sheet at December 31 shows Unearned Revenue of $450 (9 months still owed) as a liability. The cash is already in the bank \u2014 the liability represents the service still owed, not money owed.",
+        "Why it matters: if the gym reported all $600 as October revenue, October would look wildly profitable and the next nine months would show the cost of serving the member with no revenue to match. The deferral spreads the revenue across the period it is earned."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company pays $3,600 on January 1 for a one-year rent agreement. What is the adjusting entry on March 31, and what is the prepaid rent balance then?",
+        "a": "Monthly rent is $300, so three months used = $900. Adjusting entry: debit Rent Expense $900, credit Prepaid Rent $900. Prepaid Rent balance at March 31 is $3,600 - $900 = $2,700."
+       },
+       {
+        "q": "A consulting firm finishes a $5,000 project on December 30 but will not send the invoice until January. What adjusting entry is needed at December 31, and why?",
+        "a": "Debit Accounts Receivable $5,000, credit Service Revenue $5,000 \u2014 an accrued revenue. The work was done in December, so December's statements must include the revenue and the receivable, even though no invoice or cash exists yet."
+       }
+      ],
+      "takeaway": "Accruals record revenue earned and expenses incurred before cash moves; deferrals spread cash received or paid before the benefit is used \u2014 both exist so each period reports what it actually earned and spent."
+     },
+     {
+      "title": "Adjusting Entries",
+      "intro": "Adjusting entries are the end-of-period corrections that make accrual accounting work. Daily journal entries capture cash transactions, but they miss the quiet changes: time passing on a prepaid policy, supplies being used up, equipment wearing out, interest accumulating, wages earned but unpaid. This lesson covers the five types of adjustments, when each is needed, and the rule that every adjusting entry touches one income statement account and one balance sheet account.",
+      "concepts": [
+       "Prepaid expenses \u2014 as time passes, a prepaid asset becomes an expense. Adjusting entry: debit the expense, credit the prepaid asset. Example: $1,200 of prepaid insurance becomes $100 of Insurance Expense each month.",
+       "Unearned revenues \u2014 as a service is delivered, a liability becomes revenue. Adjusting entry: debit Unearned Revenue, credit the revenue account. Example: a $600 membership yields $50 of revenue per month.",
+       "Accrued revenues \u2014 revenue earned but not yet recorded. Adjusting entry: debit a receivable, credit revenue. Example: interest earned on a bank deposit but not yet received.",
+       "Accrued expenses \u2014 expenses incurred but not yet recorded. Adjusting entry: debit the expense, credit a payable. Example: wages earned in the last days of the period, or interest owed on a loan.",
+       "Depreciation \u2014 the systematic allocation of a long-term asset's cost over its useful life. Adjusting entry: debit Depreciation Expense, credit Accumulated Depreciation (a contra-asset that reduces the asset's book value without touching the asset account itself). Depreciation is an allocation, not a valuation \u2014 it does not claim to measure market value."
+      ],
+      "example": {
+       "q": "At December 31, a small business has: (a) $600 of supplies remaining from $1,800 purchased during the year; (b) $2,400 of unearned revenue, of which $900 has now been earned; (c) employees owed $1,100 in wages for the final week. Prepare the three adjusting entries.",
+       "steps": [
+        "(a) Supplies used: $1,800 - $600 = $1,200 used. Entry: debit Supplies Expense $1,200, credit Supplies $1,200. The balance sheet now shows the $600 actually on hand.",
+        "(b) Revenue earned: debit Unearned Revenue $900, credit Service Revenue $900. The liability shrinks to $1,500 \u2014 the service still owed \u2014 and $900 of revenue is recognized.",
+        "(c) Wages accrued: debit Wages Expense $1,100, credit Wages Payable $1,100. December's income statement now includes the week's wages even though payday is in January.",
+        "Check the pattern: every entry pairs one income statement account (expense or revenue) with one balance sheet account (asset or liability). That pairing is the signature of an adjusting entry.",
+        "After posting, prepare the adjusted trial balance: debits must still equal credits, and the statements are now built from these adjusted numbers."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company bought equipment for $24,000 with a 4-year useful life and no salvage value. What is the annual straight-line depreciation adjusting entry?",
+        "a": "Annual depreciation = $24,000 / 4 = $6,000. Entry: debit Depreciation Expense $6,000, credit Accumulated Depreciation $6,000. Book value after year one is $24,000 - $6,000 = $18,000."
+       },
+       {
+        "q": "Why is no adjusting entry needed for a prepaid expense that was fully used up in the same period it was paid?",
+        "a": "Because there is nothing left to defer \u2014 if the benefit was entirely consumed in the period, the full amount was already the period's expense, and no balance remains to adjust. Adjustments exist only for amounts that straddle periods."
+       }
+      ],
+      "takeaway": "Adjusting entries fix what daily recording misses \u2014 prepaid items used up, unearned items earned, accruals unpaid \u2014 always pairing one income statement account with one balance sheet account."
+     },
+     {
+      "title": "Closing Entries and the Post-Closing Trial Balance",
+      "intro": "At the end of each period, the temporary accounts \u2014 revenues, expenses, and dividends \u2014 are closed out, their balances moved into Retained Earnings, and the books reset to zero for the next period. The permanent accounts \u2014 assets, liabilities, and equity \u2014 carry forward untouched. This lesson explains why closing matters, the four closing entries, and the final trial balance that proves the books are ready to start again.",
+      "concepts": [
+       "Temporary (nominal) accounts measure one period's activity: all revenues, all expenses, and dividends. They start each period at zero so that next period's income statement measures only next period's activity. Permanent (real) accounts \u2014 assets, liabilities, and equity \u2014 carry their balances forward forever.",
+       "Closing entry 1 \u2014 close revenues: debit each revenue account for its balance and credit Income Summary. Closing entry 2 \u2014 close expenses: debit Income Summary and credit each expense account. Income Summary is a temporary clearing account used only during closing.",
+       "Closing entry 3 \u2014 close Income Summary to Retained Earnings: if revenues exceeded expenses, Income Summary has a credit balance (net income), so debit Income Summary and credit Retained Earnings. If there was a net loss, the entry reverses. Closing entry 4 \u2014 close dividends: debit Retained Earnings and credit Dividends.",
+       "After closing, every temporary account has a zero balance, and Retained Earnings holds the cumulative profit the business has kept. The income statement for the new period can then be built from fresh, zero-based revenue and expense accounts.",
+       "The post-closing trial balance lists only permanent accounts (assets, liabilities, equity) and verifies that total debits still equal total credits. If it balances, the books are clean and ready for the next period's transactions."
+      ],
+      "example": {
+       "q": "A company ends the year with Service Revenue $80,000, Salaries Expense $45,000, Rent Expense $12,000, Supplies Expense $3,000, and Dividends $5,000. Retained Earnings before closing is $30,000. Prepare the closing entries and find the ending Retained Earnings.",
+       "steps": [
+        "Close revenues: debit Service Revenue $80,000, credit Income Summary $80,000. Revenue now reads zero.",
+        "Close expenses: debit Income Summary $60,000 ($45,000 + $12,000 + $3,000), credit Salaries Expense $45,000, Rent Expense $12,000, Supplies Expense $3,000. All expenses now read zero.",
+        "Income Summary now has a credit balance of $20,000 ($80,000 - $60,000) \u2014 net income. Close it: debit Income Summary $20,000, credit Retained Earnings $20,000.",
+        "Close dividends: debit Retained Earnings $5,000, credit Dividends $5,000.",
+        "Ending Retained Earnings = $30,000 + $20,000 net income - $5,000 dividends = $45,000. The post-closing trial balance will list only assets, liabilities, Common Stock, and Retained Earnings at $45,000 \u2014 and debits will equal credits."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A business has a net loss of $4,000 for the year. How does the closing entry for Income Summary differ from a profitable year?",
+        "a": "Income Summary will have a debit balance of $4,000 (expenses exceeded revenues), so the closing entry is the reverse: debit Retained Earnings $4,000, credit Income Summary $4,000. The loss reduces retained earnings."
+       },
+       {
+        "q": "After closing entries are posted, which accounts appear on the post-closing trial balance, and which do not?",
+        "a": "Only permanent accounts \u2014 assets, liabilities, and equity (including Retained Earnings). Revenues, expenses, and dividends do not appear, because closing set them all to zero."
+       }
+      ],
+      "takeaway": "Closing moves one period's revenues, expenses, and dividends into Retained Earnings through Income Summary, zeroing the temporary accounts so the next period starts clean."
+     }
     ]
    },
    {
     "module_title": "The Financial Statements",
     "lessons": [
-     "The Income Statement",
-     "The Balance Sheet",
-     "The Statement of Cash Flows",
-     "The Statement of Retained Earnings",
-     "Reading and Interpreting Financial Statements"
+     {
+      "title": "The Income Statement",
+      "intro": "The income statement answers the simplest question anyone asks about a business: did it make money? It lists revenues, subtracts expenses, and reports the difference as net income or net loss for a period of time. But behind that simple shape are judgment calls \u2014 when revenue counts as earned, which costs belong to the period, and how to present one-time items \u2014 that decide whether the number is honest. This lesson walks the statement top to bottom.",
+      "concepts": [
+       "Revenues are the amounts earned from selling goods or services in the ordinary course of business. They are recognized when earned under the accrual basis \u2014 when goods are delivered or services performed \u2014 not when cash is received. Sales returns and allowances are subtracted to give net sales.",
+       "Expenses are the costs of earning that revenue: cost of goods sold, salaries, rent, utilities, depreciation, and interest. The matching principle requires expenses to be reported in the same period as the revenues they helped produce.",
+       "Gross profit is net sales minus cost of goods sold \u2014 the margin on the products themselves before operating costs. Operating income is gross profit minus operating expenses (selling and administrative). Net income is what remains after interest and taxes.",
+       "The multi-step income statement separates operating results from other items: gross profit, operating income, other revenues and expenses (such as interest and gains or losses on asset sales), income before tax, income tax expense, and finally net income. The single-step format simply lists all revenues and all expenses; it is simpler but less informative.",
+       "Earnings per share (EPS) \u2014 net income divided by the average number of common shares outstanding \u2014 is the headline number investors watch, and it appears at the bottom of the income statement for public companies. Net income also flows directly into retained earnings on the statement of retained earnings."
+      ],
+      "example": {
+       "q": "A retailer reports net sales $500,000, cost of goods sold $300,000, salaries expense $80,000, rent expense $40,000, utilities $10,000, interest expense $5,000, and income tax expense $16,000. Build its multi-step income statement and find gross profit, operating income, and net income.",
+       "steps": [
+        "Gross profit: net sales $500,000 - cost of goods sold $300,000 = $200,000. This is the margin earned on the merchandise itself.",
+        "Operating expenses: salaries $80,000 + rent $40,000 + utilities $10,000 = $130,000. Operating income = $200,000 - $130,000 = $70,000.",
+        "Other items: subtract interest expense $5,000 (a financing cost, not an operating cost). Income before tax = $70,000 - $5,000 = $65,000.",
+        "Subtract income tax expense $16,000. Net income = $65,000 - $16,000 = $49,000.",
+        "Read the story: the business keeps $49,000 of every $500,000 in sales \u2014 about 10 cents per dollar \u2014 after paying for its products, its people, its space, its lender, and its taxes. The multi-step layout shows exactly where each dollar went."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A service company has service revenue $120,000, salaries expense $70,000, and rent expense $15,000. What is its net income, and what is its gross profit (if any)?",
+        "a": "Net income = $120,000 - $70,000 - $15,000 = $35,000. A pure service company has no cost of goods sold, so it typically does not report gross profit \u2014 the concept belongs to companies that sell products."
+       },
+       {
+        "q": "Why is interest expense shown separately from operating expenses on a multi-step income statement?",
+        "a": "Because interest is a financing cost \u2014 the price of borrowing money \u2014 not a cost of running the business's operations. Separating it lets readers judge operating performance on its own, before the effects of how the business is financed."
+       }
+      ],
+      "takeaway": "The income statement reports a period's performance: revenues minus expenses equals net income \u2014 and the multi-step layout shows where the money was made and where it went."
+     },
+     {
+      "title": "The Balance Sheet",
+      "intro": "If the income statement is a movie \u2014 a period of activity \u2014 the balance sheet is a photograph: what the business owns and owes at one moment in time. It is the accounting equation made visible, with assets on one side and liabilities plus equity on the other, and the two sides must always be equal. This lesson explains its layout, the current-versus-long-term split, and what the numbers actually tell a reader.",
+      "concepts": [
+       "Assets are listed in order of liquidity \u2014 how quickly they can be turned into cash. Current assets (cash, accounts receivable, inventory, prepaid expenses) are expected to be used or converted within one year or one operating cycle; long-term assets (equipment, buildings, land, intangible assets like patents) are held longer.",
+       "Liabilities are also split: current liabilities (accounts payable, wages payable, short-term loans, the current portion of long-term debt) are due within a year; long-term liabilities (bonds payable, mortgages) are due later. The split matters because it shows how much cash the business will need soon.",
+       "Stockholders' equity has two main parts: contributed capital (common stock \u2014 the money owners invested) and retained earnings (the cumulative profit the business has kept rather than paid out as dividends). Treasury stock \u2014 shares the company bought back \u2014 is subtracted.",
+       "The classified balance sheet groups these sections so a reader can compute working capital (current assets minus current liabilities) at a glance. Positive working capital means the business can cover its short-term obligations; negative working capital is a warning sign.",
+       "The balance sheet and the income statement are linked: net income from the income statement increases retained earnings on the balance sheet, and the balance sheet's asset and liability balances are the starting point for the next period's activity."
+      ],
+      "example": {
+       "q": "A company reports: Cash $20,000, Accounts Receivable $15,000, Inventory $25,000, Equipment $60,000, Accumulated Depreciation $10,000, Accounts Payable $12,000, Wages Payable $3,000, Bank Loan (long-term) $40,000, Common Stock $30,000, Retained Earnings $25,000. Prepare the classified balance sheet and check that it balances.",
+       "steps": [
+        "Current assets: Cash $20,000 + Accounts Receivable $15,000 + Inventory $25,000 = $60,000. Long-term assets: Equipment $60,000 - Accumulated Depreciation $10,000 = $50,000. Total assets = $110,000.",
+        "Current liabilities: Accounts Payable $12,000 + Wages Payable $3,000 = $15,000. Long-term liabilities: Bank Loan $40,000. Total liabilities = $55,000.",
+        "Equity: Common Stock $30,000 + Retained Earnings $25,000 = $55,000. Total liabilities + equity = $55,000 + $55,000 = $110,000.",
+        "Check: total assets $110,000 = total liabilities and equity $110,000. The balance sheet balances \u2014 as it must, because it is the accounting equation.",
+        "Read the health: working capital is $60,000 - $15,000 = $45,000, comfortably positive \u2014 the company can cover its short-term bills several times over."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company's current assets are $90,000 and its current liabilities are $60,000. What is its working capital, and what does the number mean?",
+        "a": "Working capital = $90,000 - $60,000 = $30,000. It means the company has $30,000 more in short-term resources than in short-term obligations \u2014 a cushion for paying bills as they come due."
+       },
+       {
+        "q": "Why is Accumulated Depreciation shown as a subtraction from Equipment rather than as a liability?",
+        "a": "Because it is not an amount owed to anyone \u2014 it is a contra-asset that records how much of the equipment's cost has been allocated as expense over time. The equipment's book value is its cost minus accumulated depreciation."
+       }
+      ],
+      "takeaway": "The balance sheet is the accounting equation at a moment in time \u2014 assets, split current and long-term, always equal liabilities plus equity."
+     },
+     {
+      "title": "The Statement of Cash Flows",
+      "intro": "A business can report a profit and still run out of cash \u2014 and when it does, it fails. The statement of cash flows explains where cash actually came from and where it went, in three buckets: operations, investing, and financing. It is the statement that catches what the income statement hides, and lenders read it first. This lesson explains the three sections and the two ways to build the operating section.",
+      "concepts": [
+       "Operating activities are the cash effects of the business's core work: cash received from customers, cash paid to suppliers and employees, and cash paid for interest and taxes. This section answers: does the business generate cash from what it does every day?",
+       "Investing activities are cash spent on or received from long-term assets: buying equipment or buildings (cash out), selling equipment (cash in), buying or selling investments. A growing business usually shows negative investing cash flow \u2014 it is spending to expand.",
+       "Financing activities are cash movements with owners and lenders: issuing stock or borrowing (cash in), repaying loans or paying dividends (cash out). This section shows how the business funds itself and returns money to its backers.",
+       "The indirect method builds operating cash flow by starting with net income and adjusting for non-cash items (adding back depreciation) and changes in working capital (a rise in receivables subtracts cash, a rise in payables adds it). The direct method lists actual cash receipts and payments. Both give the same total; the indirect method is far more common in practice.",
+       "Free cash flow \u2014 operating cash flow minus capital expenditures \u2014 is the cash the business can use for dividends, debt repayment, or new opportunities after keeping its existing assets in working order. It is one of the most watched numbers in investing."
+      ],
+      "example": {
+       "q": "A company reports net income $50,000, depreciation expense $12,000, accounts receivable increased $8,000, inventory decreased $5,000, accounts payable increased $4,000, bought equipment for $20,000, repaid a loan of $10,000, and paid dividends of $6,000. Build the statement of cash flows (indirect method) and find the net change in cash.",
+       "steps": [
+        "Operating activities: start with net income $50,000. Add back depreciation $12,000 (a non-cash expense). Subtract the $8,000 rise in receivables (sales recorded but cash not yet received). Add the $5,000 fall in inventory (goods sold without replacing them frees cash). Add the $4,000 rise in payables (bills recorded but not yet paid). Operating cash flow = $50,000 + $12,000 - $8,000 + $5,000 + $4,000 = $63,000.",
+        "Investing activities: equipment purchase $20,000 cash out. Net investing cash flow = -$20,000.",
+        "Financing activities: loan repayment $10,000 out and dividends $6,000 out. Net financing cash flow = -$16,000.",
+        "Net change in cash = $63,000 - $20,000 - $16,000 = $27,000 increase. If the company started the year with $15,000 cash, it ends with $42,000.",
+        "Read the story: operations generated $63,000 \u2014 more than the $50,000 profit, because depreciation is not cash and suppliers were paid a little late. The business invested $20,000 in equipment and still had cash left to pay down debt and dividends. That is a healthy picture."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company's accounts receivable rose by $10,000 during the year. In the indirect method, is that added to or subtracted from net income to get operating cash flow, and why?",
+        "a": "Subtracted. A rise in receivables means $10,000 of recorded sales has not been collected in cash yet, so cash is $10,000 lower than net income suggests."
+       },
+       {
+        "q": "A company sells equipment for $7,000 cash. Which section of the statement of cash flows shows this, and is it operating, investing, or financing?",
+        "a": "Investing activities \u2014 a $7,000 cash inflow. Selling a long-term asset is an investing activity, even though any gain or loss on the sale appears on the income statement."
+       }
+      ],
+      "takeaway": "The statement of cash flows sorts every cash movement into operating, investing, and financing \u2014 and it is the statement that tells you whether a profitable business actually has cash."
+     },
+     {
+      "title": "The Statement of Retained Earnings",
+      "intro": "Retained earnings is the running total of every profit a business has kept since it began, minus every dividend it has paid out. The statement of retained earnings is the shortest financial statement \u2014 just a few lines \u2014 but it is the hinge between the income statement and the balance sheet, showing exactly how this period's profit changed what the owners own. This lesson explains its structure and why a negative balance is a red flag.",
+      "concepts": [
+       "The statement starts with beginning retained earnings (the balance at the end of the last period), adds net income (or subtracts net loss) for the current period, subtracts dividends declared, and arrives at ending retained earnings. The formula is: Beginning + Net Income - Dividends = Ending.",
+       "Retained earnings is not cash. It is an equity claim \u2014 a record of profit kept in the business \u2014 and the cash from those profits may long since have been spent on equipment, inventory, or paying down debt. A company can have large retained earnings and an empty bank account.",
+       "A negative retained earnings balance is called an accumulated deficit. It means the business has lost more over its life than it has earned, or has paid out more in dividends than it earned. A young startup often shows a deficit; a mature company with one is in trouble.",
+       "Dividends are declared by the board of directors and reduce retained earnings when declared, not when paid. Once declared, a dividend is a liability (dividends payable) until the cash goes out.",
+       "For a sole proprietorship or partnership, the equivalent statement is the statement of owner's equity, which also tracks owner investments and withdrawals during the period. The logic is identical: start, add profit, subtract distributions, end."
+      ],
+      "example": {
+       "q": "A corporation begins the year with retained earnings of $120,000, earns net income of $45,000, and declares dividends of $15,000. What is ending retained earnings, and where does that number appear next?",
+       "steps": [
+        "Start with beginning retained earnings: $120,000.",
+        "Add net income: $120,000 + $45,000 = $165,000. Net income comes from the income statement \u2014 this is the link between the two statements.",
+        "Subtract dividends declared: $165,000 - $15,000 = $150,000. Ending retained earnings is $150,000.",
+        "That $150,000 appears on the balance sheet, inside stockholders' equity, next to common stock. It is the owners' cumulative claim from profits kept in the business.",
+        "Check the logic: the business earned $45,000 but kept only $30,000 of it ($45,000 - $15,000 paid out). Retained earnings grew by exactly the amount kept \u2014 $30,000."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company has beginning retained earnings of $80,000, a net loss of $10,000, and dividends of $5,000. What is ending retained earnings?",
+        "a": "$80,000 - $10,000 - $5,000 = $65,000. The loss and the dividends both reduce retained earnings."
+       },
+       {
+        "q": "A company reports retained earnings of $500,000 but only $20,000 in cash. Is this a contradiction? Explain.",
+        "a": "No. Retained earnings is not cash \u2014 it is the cumulative profit kept in the business. The cash from those profits was likely spent on equipment, inventory, or debt repayment, which are assets or reduced liabilities, not cash on hand."
+       }
+      ],
+      "takeaway": "Beginning retained earnings plus net income minus dividends equals ending retained earnings \u2014 the hinge that carries each period's profit onto the balance sheet."
+     },
+     {
+      "title": "Reading and Interpreting Financial Statements",
+      "intro": "Reading financial statements is a skill, not a talent: it means knowing which numbers to compare, which questions to ask, and which red flags to notice. A single year's numbers say little on their own \u2014 they gain meaning when compared to the prior year, to competitors, and to the company's own cash flow. This lesson teaches a practical routine for reading a full set of statements and forming a judgment.",
+      "concepts": [
+       "Start with the big picture: is net income positive and growing, is cash flow from operations positive, and does the balance sheet balance with reasonable leverage? A profitable company with negative operating cash flow is a warning sign \u2014 profit without cash is often profit that will not last.",
+       "Compare across time (horizontal analysis): express each line as a percentage change from the prior year. A 20% jump in revenue with a 40% jump in receivables suggests sales are being made on increasingly generous credit \u2014 or that some receivables may never be collected.",
+       "Compare within the statement (vertical analysis or common-size statements): express each line as a percentage of a base \u2014 total revenue on the income statement, total assets on the balance sheet. Common-size statements make companies of very different sizes directly comparable.",
+       "Read the notes to the financial statements. The numbers on the face of the statements are summaries; the notes disclose the accounting policies (inventory method, depreciation method), contingencies (lawsuits, guarantees), and details (debt maturities, lease obligations) that change the meaning of the numbers.",
+       "Check the auditor's opinion: an unqualified (clean) opinion means the statements fairly present the company's position under GAAP. A qualified opinion, an adverse opinion, or a disclaimer signals problems \u2014 and a clean opinion is not a guarantee of health, only of fair presentation."
+      ],
+      "example": {
+       "q": "You are comparing two coffee-shop chains. Chain A: revenue up 15%, net income up 20%, operating cash flow up 5%, receivables up 45%. Chain B: revenue up 8%, net income up 6%, operating cash flow up 10%, receivables up 3%. Which looks healthier, and what questions would you ask about Chain A?",
+       "steps": [
+        "Chain B's numbers move together: revenue, income, and cash flow all growing at similar rates, with receivables barely moving. That is the pattern of a business growing steadily and collecting what it sells.",
+        "Chain A's income is growing faster than its revenue, and its cash flow is growing much slower than its income \u2014 while receivables explode 45%. Those three facts together suggest the income growth may be coming from aggressive revenue recognition or from selling on loose credit.",
+        "Ask Chain A: why are receivables growing three times faster than revenue? Are payment terms being extended to hit sales targets? How much of the receivable balance is more than 90 days old \u2014 and how much may never be collected?",
+        "Check Chain A's notes: look at the revenue-recognition policy, the allowance for doubtful accounts, and whether any one-time gains (selling a property, a tax benefit) inflated net income. One-time gains make a year look better without improving the business.",
+        "Conclusion: on these numbers, Chain B looks healthier despite slower growth. Fast growth that does not turn into cash is a question mark, not a success \u2014 and the statements gave you the clues to ask the right questions."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company's net income rose 30% this year but its operating cash flow fell 10%. Name two possible explanations, and say which statement would confirm each.",
+        "a": "One: receivables ballooned \u2014 sales recorded but not collected. Confirm on the balance sheet (receivables up) and the statement of cash flows (receivables adjustment). Two: a large non-cash gain inflated income, such as selling an asset. Confirm in the notes and on the cash flow statement (the gain is subtracted in operating activities, and the proceeds appear in investing)."
+       },
+       {
+        "q": "Why do accountants prepare common-size (vertical-analysis) statements when comparing two companies of very different sizes?",
+        "a": "Because raw dollar amounts cannot be compared across companies of different scale \u2014 a $1 billion company will have bigger everything. Expressing each line as a percentage of revenue (or total assets) puts both companies on the same scale so margins and cost structures can be compared directly."
+       }
+      ],
+      "takeaway": "Read statements comparatively \u2014 across time, against peers, and against cash flow \u2014 and always read the notes: the numbers only mean something in context."
+     }
     ]
    },
    {
     "module_title": "Assets, Liabilities and Analysis",
     "lessons": [
-     "Cash and Internal Controls",
-     "Receivables and Bad Debts",
-     "Inventory Methods: FIFO, LIFO and Average Cost",
-     "Long-Term Assets and Depreciation",
-     "Liabilities, Bonds and Equity",
-     "Ratio Analysis and Financial Statement Analysis"
+     {
+      "title": "Cash and Internal Controls",
+      "intro": "Cash is the asset most easily stolen and most easily miscounted, which is why it gets the most controls. Internal controls are the policies and procedures that protect assets, ensure reliable records, and keep people honest \u2014 and cash controls are the textbook example. This lesson explains the control principles, the bank reconciliation, and why separating duties matters more than trusting people.",
+      "concepts": [
+       "The five principles of internal control: establish responsibilities (one person per task), segregate duties (the person who handles cash should not record it), document procedures (pre-numbered receipts and checks), apply physical controls (safes, locked storage, passwords), and perform independent verification (a second person checks the work).",
+       "Segregation of duties is the single most important control: the three functions of handling assets, recording transactions, and authorizing transactions should be split among different people. When one person does all three, fraud needs no accomplice \u2014 and most small-business frauds happen exactly that way.",
+       "A bank reconciliation compares the company's cash records to the bank statement each month and explains every difference: deposits in transit (recorded by the company, not yet by the bank), outstanding checks (written but not yet cleared), bank fees and interest (on the statement, not yet in the books), and errors on either side. The adjusted balances must agree.",
+       "The petty cash fund handles small expenses without writing a check for each one: a fixed amount (say $200) is set aside, small payments are made from it with receipts, and the fund is replenished to its original amount \u2014 with the replenishment entry recording the expenses. A shortfall at replenishment is investigated, not ignored.",
+       "Cash equivalents are short-term, highly liquid investments (money market funds, Treasury bills maturing within 90 days) that are reported together with cash. They are effectively as good as cash, and the statement of cash flows treats them that way."
+      ],
+      "example": {
+       "q": "A company's books show a cash balance of $12,625; its bank statement shows $14,100. Outstanding checks total $2,300, a deposit in transit is $1,200, the bank charged a $25 service fee, and the bank collected $400 of interest on the company's behalf that the company has not recorded. Reconcile the account.",
+       "steps": [
+        "Start with the bank balance: $14,100. Add the deposit in transit ($1,200 \u2014 recorded by the company but not yet by the bank) and subtract outstanding checks ($2,300 \u2014 written but not yet cleared). Adjusted bank balance = $14,100 + $1,200 - $2,300 = $13,000.",
+        "Start with the book balance: $12,625. Subtract the $25 bank service fee and add the $400 interest collected. Adjusted book balance = $12,625 - $25 + $400 = $13,000.",
+        "The adjusted balances agree at $13,000 \u2014 the reconciliation balances. The true cash position is $13,000, not the $14,100 on the statement or the $12,625 in the books.",
+        "Record the book-side adjustments in the journal: debit Bank Service Expense $25 and credit Cash $25; debit Cash $400 and credit Interest Revenue $400. After posting, the book balance is $13,000 and matches the bank.",
+        "Note what is not adjusted: deposits in transit and outstanding checks are timing differences \u2014 they need no journal entry, because the books already recorded them correctly. Only the items the books missed (the fee and the interest) get entries."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company has one employee who receives customer payments, records them in the books, and deposits the cash. Which internal control principle is violated, and what is the risk?",
+        "a": "Segregation of duties. One person handles the asset (cash), records the transaction, and controls the deposit \u2014 so they could pocket a payment and alter the records to hide it, with no second person to notice. The fix is to split receiving, recording, and depositing among different people."
+       },
+       {
+        "q": "A $500 check written by the company has not yet cleared the bank. In the bank reconciliation, is it added to or subtracted from the bank balance, and why?",
+        "a": "Subtracted from the bank balance. The bank still shows the $500 as available because it has not processed the check, but the company has already recorded the payment \u2014 so the bank balance must be reduced by outstanding checks to reach the true cash position."
+       }
+      ],
+      "takeaway": "Cash needs the strongest controls \u2014 split the duties, document everything, and reconcile the bank statement monthly, because a reconciliation that does not balance is not finished."
+     },
+     {
+      "title": "Receivables and Bad Debts",
+      "intro": "Selling on credit grows sales, but it creates a risk: some customers will never pay. Accounts receivable is the promise of future cash, and accounting must report it honestly \u2014 at the amount the business actually expects to collect, not the amount it billed. This lesson explains how receivables are valued, how bad debts are estimated, and why writing off a dead account does not change total assets.",
+      "concepts": [
+       "Accounts receivable are amounts owed by customers for goods or services delivered on credit. They are current assets, listed at net realizable value \u2014 the amount the business expects to collect after subtracting the allowance for doubtful accounts.",
+       "The allowance method matches bad-debt expense to the period of the sale: at the end of each period, the business estimates how much of its receivables will not be collected and records bad debt expense with a credit to Allowance for Doubtful Accounts (a contra-asset). The estimate is based on past experience, aging, or a percentage of sales.",
+       "The aging-of-receivables method sorts receivables by how long they have been outstanding (current, 1\u201330 days past due, 31\u201360, 61\u201390, over 90) and applies a higher uncollectible percentage to older balances. An invoice 120 days past due is far less likely to be paid than one due yesterday \u2014 the aging schedule makes that visible.",
+       "Writing off a specific account \u2014 debit Allowance for Doubtful Accounts, credit Accounts Receivable \u2014 does not change total assets or net income: the expense was already recorded when the allowance was set up. The write-off just moves the loss from the estimate to the specific customer.",
+       "The direct write-off method (recording bad-debt expense only when a specific account is judged uncollectible) is simpler but violates the matching principle, because the expense lands in a later period than the sale. GAAP requires the allowance method for financial reporting; the direct method is used only when bad debts are immaterial."
+      ],
+      "example": {
+       "q": "A company has accounts receivable of $200,000 and estimates 4% will be uncollectible. Its allowance account currently has a $1,500 credit balance. (a) What is the adjusting entry? (b) What is net realizable value? (c) Later, a $3,000 account is written off \u2014 what is the entry, and what happens to net realizable value?",
+       "steps": [
+        "(a) Desired allowance = 4% x $200,000 = $8,000. The account already holds $1,500, so the adjustment is $8,000 - $1,500 = $6,500. Entry: debit Bad Debt Expense $6,500, credit Allowance for Doubtful Accounts $6,500.",
+        "(b) Net realizable value = $200,000 - $8,000 = $192,000. That is the amount the balance sheet reports for receivables.",
+        "(c) Write-off entry: debit Allowance for Doubtful Accounts $3,000, credit Accounts Receivable $3,000. After the write-off, receivables are $197,000 and the allowance is $5,000 \u2014 net realizable value is still $192,000. The write-off changed the gross amounts but not the net value, and it did not touch net income at all.",
+        "Why: the $3,000 loss was already recognized as expense back when the allowance was built. The write-off is just the moment the estimate is attached to a name.",
+        "If the customer later pays the $3,000 after all, the entry reverses (reinstate the receivable, then record the cash) \u2014 a pleasant surprise that restores the allowance."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company uses the percent-of-sales method and estimates bad debts at 2% of $500,000 in credit sales. What is bad debt expense, and does the existing allowance balance matter for this method?",
+        "a": "Bad debt expense = 2% x $500,000 = $10,000. Under the percent-of-sales method, the expense is the estimate itself \u2014 the existing allowance balance is ignored (unlike the aging method, which targets a desired ending allowance balance)."
+       },
+       {
+        "q": "Why does writing off an uncollectible account not reduce net income in the period of the write-off?",
+        "a": "Because the expense was already recorded in the period of the sale, when the allowance was estimated. The write-off only removes the specific receivable and reduces the allowance \u2014 it moves the loss from estimated to identified, without creating a new expense."
+       }
+      ],
+      "takeaway": "Receivables are reported at what the business expects to collect: estimate the uncollectible amount when the sale is made, and write off specific accounts against that allowance when they die."
+     },
+     {
+      "title": "Inventory Methods: FIFO, LIFO and Average Cost",
+      "intro": "When the price of inventory changes over time, the same goods can be reported at different costs depending on which units you assume were sold first. FIFO, LIFO, and average cost are the three cost-flow assumptions \u2014 and the choice changes reported profit, taxes, and the balance sheet, even though the physical goods are identical. This lesson explains each method and why the choice matters most when prices are rising.",
+      "concepts": [
+       "FIFO (first-in, first-out) assumes the oldest units are sold first. In a period of rising prices, FIFO reports lower cost of goods sold (the cheap old units) and higher ending inventory (the expensive recent units) \u2014 so it shows higher profit and a balance sheet closer to current replacement cost.",
+       "LIFO (last-in, first-out) assumes the newest units are sold first. In a period of rising prices, LIFO reports higher cost of goods sold and lower ending inventory \u2014 so it shows lower profit and lower taxable income. U.S. GAAP permits LIFO; IFRS does not.",
+       "Average cost assumes all units are interchangeable and values them at the weighted average cost of the units available for sale. It smooths out price changes and sits between FIFO and LIFO in its effect on profit.",
+       "Cost of goods sold and ending inventory are linked by one equation: Beginning Inventory + Purchases = Cost of Goods Available for Sale = Cost of Goods Sold + Ending Inventory. Choosing a method decides how the available cost is split between the two \u2014 raising one lowers the other by the same amount.",
+       "The physical flow of goods does not have to match the cost-flow assumption: a company can sell its oldest apples first while using LIFO for accounting. The assumption is about cost assignment, not about which box left the warehouse \u2014 though the choice must be disclosed and applied consistently."
+      ],
+      "example": {
+       "q": "A shop starts the month with 10 units at $10 each, then buys 10 units at $12 each. During the month it sells 12 units. Compute cost of goods sold and ending inventory under FIFO, LIFO, and average cost.",
+       "steps": [
+        "Cost of goods available: 10 x $10 + 10 x $12 = $100 + $120 = $220 for 20 units. Twelve units sold, eight remain.",
+        "FIFO \u2014 sell the oldest first: 10 units at $10 ($100) + 2 units at $12 ($24) = cost of goods sold $124. Ending inventory: 8 units at $12 = $96. Check: $124 + $96 = $220.",
+        "LIFO \u2014 sell the newest first: 10 units at $12 ($120) + 2 units at $10 ($20) = cost of goods sold $140. Ending inventory: 8 units at $10 = $80. Check: $140 + $80 = $220.",
+        "Average cost: weighted average = $220 / 20 = $11 per unit. Cost of goods sold = 12 x $11 = $132. Ending inventory = 8 x $11 = $88. Check: $132 + $88 = $220.",
+        "Compare: with rising prices, FIFO shows the highest profit (lowest cost of goods sold, $124) and LIFO the lowest ($140) \u2014 a $16 difference in reported profit from the same physical sales. LIFO's lower profit also means lower taxes in the U.S., which is why companies choose it despite the lower reported earnings."
+       ]
+      },
+      "practice": [
+       {
+        "q": "In a period of falling prices, which method (FIFO or LIFO) reports higher net income, and why?",
+        "a": "LIFO. When prices fall, the newest units are the cheapest, so LIFO's cost of goods sold is lower than FIFO's (which sells the older, more expensive units first). Lower cost of goods sold means higher profit \u2014 the mirror image of the rising-price case."
+       },
+       {
+        "q": "A company switches from FIFO to LIFO in a year of rising prices. What happens to its reported inventory value and its income tax bill (in the U.S.)?",
+        "a": "Ending inventory falls (it is now valued at older, cheaper costs) and reported profit falls (cost of goods sold rises), so the income tax bill falls. That tax saving is the main reason U.S. companies adopt LIFO when prices rise."
+       }
+      ],
+      "takeaway": "FIFO, LIFO, and average cost split the same total cost differently between goods sold and goods on hand \u2014 and when prices rise, FIFO shows the most profit while LIFO shows the least (and the lowest taxes)."
+     },
+     {
+      "title": "Long-Term Assets and Depreciation",
+      "intro": "A delivery truck bought for $40,000 does not become a $40,000 expense on the day it arrives \u2014 it will serve the business for years, so its cost is spread across those years as depreciation. Long-term assets (property, plant, and equipment) and the intangible assets that sit beside them are the biggest numbers on many balance sheets, and how they are costed, depreciated, and eventually disposed of shapes reported profit for years. This lesson covers the rules.",
+      "concepts": [
+       "Capitalization vs. expense: a cost that provides benefit beyond the current period is capitalized \u2014 recorded as an asset \u2014 rather than expensed at once. Buying a truck is capitalized; buying fuel for it is expensed. The line between the two is one of the most judged calls in accounting, and capitalizing an expense inflates profit.",
+       "Straight-line depreciation spreads cost evenly: (Cost - Salvage Value) / Useful Life per year. It is the most common method \u2014 simple, predictable, and the default in most textbooks. A $40,000 truck with a $4,000 salvage value and an 8-year life depreciates at $4,500 per year.",
+       "Declining-balance depreciation is accelerated: each year, a fixed percentage is applied to the remaining book value, so expense is highest in the early years. Double-declining-balance uses twice the straight-line rate. It matches assets that lose value fastest when new, like computers and vehicles.",
+       "Units-of-production depreciation ties expense to use: (Cost - Salvage Value) / Total expected units, times the units produced this period. A machine expected to make 100,000 parts depreciates per part made \u2014 fair when wear depends on output, not on time passing.",
+       "Intangible assets (patents, copyrights, trademarks, goodwill) are amortized over their useful lives, like depreciation but without a physical asset; goodwill is not amortized but tested annually for impairment. Land is never depreciated \u2014 it does not wear out. A gain or loss on disposal is the difference between the sale price and the asset's book value at the time of sale."
+      ],
+      "example": {
+       "q": "A company buys a machine for $50,000 with an estimated salvage value of $5,000 and a 5-year useful life. Compute annual depreciation under straight-line and double-declining-balance, and find book value after year 1 under each.",
+       "steps": [
+        "Straight-line: depreciable cost = $50,000 - $5,000 = $45,000. Annual expense = $45,000 / 5 = $9,000 every year. Book value after year 1 = $50,000 - $9,000 = $41,000.",
+        "Double-declining-balance: straight-line rate = 1/5 = 20%; double that = 40% per year, applied to book value (salvage value is ignored in the calculation until the final years). Year 1 expense = 40% x $50,000 = $20,000. Book value after year 1 = $50,000 - $20,000 = $30,000.",
+        "Year 2 under DDB: 40% x $30,000 = $12,000 expense; book value $18,000. The expense shrinks each year as the book value falls, while straight-line stays at $9,000.",
+        "Compare: DDB reports $11,000 more expense in year 1 ($20,000 vs. $9,000) and therefore $11,000 less profit \u2014 but the total depreciation over the asset's life is the same $45,000 under both methods. The choice changes when profit is reported, not how much in total.",
+        "Note the guardrail: under DDB, book value must never fall below salvage value \u2014 in the final years the depreciation is capped so the asset ends at its $5,000 salvage value."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company buys a patent for $60,000 with a 10-year useful life. What is the annual amortization, and what is the journal entry?",
+        "a": "Annual amortization = $60,000 / 10 = $6,000. Entry: debit Amortization Expense $6,000, credit Patents (or Accumulated Amortization) $6,000. Intangibles are amortized, not depreciated."
+       },
+       {
+        "q": "Equipment with a book value of $8,000 is sold for $10,000 cash. What is recorded, and where does the gain appear?",
+        "a": "Debit Cash $10,000, debit Accumulated Depreciation for the full amount accumulated, credit Equipment for its original cost, and credit Gain on Disposal $2,000. The $2,000 gain appears on the income statement (below operating income, as an other item)."
+       }
+      ],
+      "takeaway": "Long-term assets are capitalized, then depreciated or amortized over their useful lives \u2014 straight-line spreads cost evenly, declining-balance front-loads it, and the total cost allocated is the same either way."
+     },
+     {
+      "title": "Liabilities, Bonds and Equity",
+      "intro": "A business can fund itself two ways: borrow the money (debt) or sell a piece of itself (equity). Debt must be repaid on a schedule and gives lenders no say in running the business; equity never has to be repaid but gives owners a claim on profits and a vote. Bonds are the classic long-term debt instrument, and this lesson explains how they are priced, issued, and paid back \u2014 and how equity is structured beside them.",
+      "concepts": [
+       "Current liabilities are due within a year (accounts payable, wages payable, short-term notes, the current portion of long-term debt); long-term liabilities are due later (bonds payable, mortgages, long-term notes). The current portion of a long-term loan is reclassified as current each year as its due date approaches.",
+       "A bond is a promise to pay: the face value (principal) at maturity, plus periodic interest at the stated (coupon) rate. Bonds are issued at par when the market rate equals the stated rate, at a discount when the market rate is higher (investors pay less up front for below-market interest), and at a premium when the market rate is lower.",
+       "A discount or premium is amortized over the bond's life using the effective-interest method: interest expense each period equals the market rate times the bond's carrying value, and the difference between that expense and the cash interest paid adjusts the carrying value toward face value. By maturity, the carrying value equals the face value.",
+       "Equity for a corporation: common stock (the basic ownership share, with voting rights), preferred stock (priority on dividends and on assets in liquidation, usually no vote), additional paid-in capital (amounts paid above par value), and retained earnings. Treasury stock \u2014 shares repurchased by the company \u2014 reduces equity.",
+       "Leverage is the trade-off: debt magnifies returns when the business earns more than the interest rate, but it also magnifies losses and creates fixed obligations that must be paid even in a bad year. That is why the debt-to-equity ratio is one of the first numbers a lender checks."
+      ],
+      "example": {
+       "q": "A company issues $100,000 of 5-year bonds with a 6% stated rate, paying interest annually, when the market rate is 8%. Will the bonds sell at a discount or a premium, and why? What happens to the carrying value over the bond's life?",
+       "steps": [
+        "Compare the rates: the bonds pay 6% while the market demands 8% for similar risk. Investors will not pay full price for below-market interest, so the bonds sell at a discount \u2014 below $100,000 face value.",
+        "At issue, the entry is: debit Cash for the amount received (say $92,000), debit Discount on Bonds Payable for the difference ($8,000), credit Bonds Payable $100,000. The carrying value is $100,000 - $8,000 = $92,000.",
+        "Each year, cash interest paid is 6% x $100,000 = $6,000. But interest expense under the effective-interest method is 8% x the carrying value \u2014 about $7,360 in year one. The $1,360 difference is amortization of the discount: debit Interest Expense $7,360, credit Cash $6,000, credit Discount on Bonds Payable $1,360.",
+        "The discount shrinks each year and the carrying value climbs toward $100,000. At maturity, the carrying value equals the face value, and the company pays $100,000 cash to retire the bonds.",
+        "The economics: the company received only $92,000 but pays back $100,000 plus five years of 6% interest \u2014 the discount is simply the extra interest, spread over the bond's life. The market rate, not the stated rate, decides the true cost of borrowing."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company issues bonds at a premium. Each period, is interest expense higher or lower than the cash interest paid, and why?",
+        "a": "Lower. The premium is amortized over the bond's life, and each period's amortization reduces interest expense below the cash paid. The company received more than face value up front, so its true borrowing cost is below the stated rate."
+       },
+       {
+        "q": "What is the difference between common stock and preferred stock, and which one would a lender prefer a company to issue?",
+        "a": "Common stock carries voting rights and variable dividends; preferred stock gets dividends first (usually fixed) and is paid first in liquidation, usually without voting rights. A lender would prefer common stock issued, because it adds equity cushion without a fixed dividend obligation that competes for cash."
+       }
+      ],
+      "takeaway": "Bonds sell at a discount when the market rate exceeds the stated rate (and at a premium when it is lower) \u2014 and the discount or premium is simply interest, amortized over the bond's life."
+     },
+     {
+      "title": "Ratio Analysis and Financial Statement Analysis",
+      "intro": "Ratios turn a pile of financial statements into judgments: can this business pay its bills, is it profitable, is it too deeply in debt, is it using its assets well? A ratio is only meaningful against a benchmark \u2014 the company's own past, a competitor, or an industry average \u2014 and no single ratio tells the story alone. This lesson assembles the core toolkit: liquidity, solvency, profitability, and efficiency ratios, and how to read them together.",
+      "concepts": [
+       "Liquidity ratios measure short-term survival. Current ratio = current assets / current liabilities (2:1 is a common rule of thumb). Quick ratio = (cash + short-term investments + receivables) / current liabilities \u2014 it excludes inventory, the least liquid current asset. A quick ratio below 1:1 means the business cannot cover its short-term bills without selling inventory.",
+       "Solvency ratios measure long-term survival. Debt-to-assets = total liabilities / total assets shows what share of the business is funded by creditors. Debt-to-equity = total liabilities / total equity shows the balance between borrowed and owned money. Times interest earned = operating income / interest expense shows how many times over the business could pay its interest bill \u2014 below 1.5 is a warning sign.",
+       "Profitability ratios measure returns. Gross profit margin = gross profit / net sales. Net profit margin = net income / net sales. Return on assets (ROA) = net income / average total assets. Return on equity (ROE) = net income / average stockholders' equity. ROE exceeds ROA when the business uses debt \u2014 leverage amplifies the owners' return, in both directions.",
+       "Efficiency (turnover) ratios measure how hard assets work. Inventory turnover = cost of goods sold / average inventory (higher means inventory sells faster; days in inventory = 365 / turnover). Receivables turnover = net credit sales / average receivables (days sales in receivables = 365 / turnover). Asset turnover = net sales / average total assets.",
+       "Reading ratios together: a company with a high ROE but a low ROA is leaning on debt; a company with rising sales but falling receivables turnover is selling on looser credit; a company with a strong current ratio but a weak quick ratio is holding too much inventory. The DuPont breakdown (ROE = profit margin x asset turnover x leverage) makes the drivers explicit."
+      ],
+      "example": {
+       "q": "A company reports: current assets $120,000 (including inventory $50,000), current liabilities $60,000, total liabilities $180,000, total assets $300,000, net sales $600,000, cost of goods sold $360,000, net income $48,000, average equity $110,000, interest expense $12,000, operating income $72,000. Compute the key ratios and judge the company's health.",
+       "steps": [
+        "Liquidity: current ratio = $120,000 / $60,000 = 2.0. Quick ratio = ($120,000 - $50,000) / $60,000 = 1.17. Both are healthy \u2014 the business can cover its short-term bills even without selling inventory.",
+        "Solvency: debt-to-assets = $180,000 / $300,000 = 60%. Debt-to-equity = $180,000 / $120,000 (equity = $300,000 - $180,000) = 1.5. Times interest earned = $72,000 / $12,000 = 6.0 \u2014 the business earns six times its interest bill, a comfortable cushion.",
+        "Profitability: gross margin = ($600,000 - $360,000) / $600,000 = 40%. Net margin = $48,000 / $600,000 = 8%. ROE = $48,000 / $110,000 = 43.6% \u2014 high, but note the leverage: debt-to-equity of 1.5 is doing a lot of that work.",
+        "Efficiency: asset turnover = $600,000 / $300,000 = 2.0 \u2014 each dollar of assets generates two dollars of sales, a solid rate.",
+        "Judgment: a healthy, profitable, well-run business with moderate leverage. The one number to watch is the 60% debt-to-assets \u2014 if earnings fell, the fixed interest would bite. But with interest covered six times over, the leverage is working for the owners right now."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A company's current ratio is 2.5 but its quick ratio is 0.8. What does that combination tell you?",
+        "a": "Most of its current assets are inventory. It can cover short-term bills on paper, but if it cannot sell that inventory quickly, it may struggle to pay \u2014 the quick ratio below 1:1 is the warning. Check inventory turnover and days in inventory next."
+       },
+       {
+        "q": "Two companies each earn $50,000 net income. Company A has average assets of $250,000; Company B has average assets of $500,000. Which uses its assets better, and by how much?",
+        "a": "Company A: ROA = $50,000 / $250,000 = 20%. Company B: ROA = $50,000 / $500,000 = 10%. Company A earns twice the return per dollar of assets \u2014 it uses its assets twice as efficiently, even though the profit is the same."
+       }
+      ],
+      "takeaway": "Ratios only mean something against a benchmark \u2014 but together, liquidity, solvency, profitability, and efficiency ratios tell you whether a business can pay its bills, earn a return, and survive its debts."
+     }
     ]
    }
   ],
@@ -14834,7 +15516,7 @@
    "project": false
   },
   "mastery_rubric": "Record and adjust transactions using double-entry accounting, prepare the four financial statements, and analyze them with ratios. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-17)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-11-29)"
  },
  "ACCT202": {
   "modules": [
