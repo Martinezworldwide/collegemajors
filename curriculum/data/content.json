@@ -12474,41 +12474,661 @@
    {
     "module_title": "Thinking Like an Economist",
     "lessons": [
-     "Scarcity, Choice and Opportunity Cost",
-     "Incentives and Marginal Analysis",
-     "The Production Possibilities Frontier",
-     "Comparative Advantage and Trade",
-     "Positive vs. Normative Economics"
+     {
+      "title": "Scarcity, Choice and Opportunity Cost",
+      "intro": "Economics begins with a single unavoidable fact: we want more than we can have. Time, money, land, labor, and natural resources are all limited, while human wants are effectively unlimited. That gap \u2014 scarcity \u2014 forces every person, business, and government to choose, and every choice means giving something else up. This lesson explains scarcity, the opportunity cost of every decision, and why recognizing what you give up is the first skill of economic thinking.",
+      "concepts": [
+       "Scarcity means resources are limited relative to wants. It is not the same as poverty or a shortage: even a billionaire faces scarcity, because time is scarce for everyone, and every dollar spent on one thing cannot be spent on another. Scarcity is the condition that makes economics necessary.",
+       "Opportunity cost is the value of the next-best alternative you give up when you choose. The cost of an hour spent studying is not zero \u2014 it is the hour of work, sleep, or fun you did not take. The cost of a government building a highway is the schools or hospitals that money could have built instead.",
+       "Trade-offs are unavoidable because of scarcity. 'There is no such thing as a free lunch' is the economist's way of saying that every free-looking benefit is paid for by someone giving up something else \u2014 even when the price tag reads zero, the opportunity cost is real.",
+       "Rational people weigh costs and benefits at the margin, comparing the extra benefit of one more unit against its extra cost. You do not decide whether to study 'all day or not at all' \u2014 you decide whether one more hour of studying is worth more than one more hour of whatever else you would do.",
+       "Scarcity applies to societies as well as individuals. A country must choose how much of its labor and capital goes to consumer goods, investment, defense, and public services; producing more of one means producing less of another, which is why the same logic scales from a student's evening to a national budget."
+      ],
+      "example": {
+       "q": "Maya has $40 and a free Saturday afternoon. She can buy a concert ticket for $40, buy a textbook she needs for $40, or save the money. She can also spend the afternoon studying, working a shift that pays $60, or going to the concert. What is the opportunity cost of going to the concert?",
+       "steps": [
+        "List the money choice first: spending $40 on the ticket means not buying the textbook and not saving the $40. The next-best money use is the textbook (or the savings) \u2014 that is the money cost.",
+        "List the time choice: the afternoon at the concert means not working the $60 shift and not studying. The next-best time use is the $60 shift \u2014 that is the time cost.",
+        "Add them honestly: the full opportunity cost of the concert is the textbook (or the $40 saved) PLUS the $60 of forgone wages and the study time. The ticket price alone understates it.",
+        "Notice that 'free' options are never free: even if a friend gave Maya the ticket, the afternoon still costs her the $60 shift and the study time. A zero price tag hides the opportunity cost; it does not remove it.",
+        "Conclude: Maya should go only if the concert is worth more to her than the textbook plus $60 plus the study time. That comparison \u2014 not the $40 price alone \u2014 is the economic decision."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A city spends $2 million building a new park. A critic says the park was 'free' because it was paid for with a federal grant. What is wrong with that claim?",
+        "a": "The grant money could have been spent on something else \u2014 roads, schools, or tax relief \u2014 and the land could have been used for housing or shops. The opportunity cost is whatever those alternatives were worth, even though no city taxpayer wrote a check."
+       },
+       {
+        "q": "Why do economists say that the true cost of attending college is much higher than tuition?",
+        "a": "Because tuition is only the money cost. The bigger cost is usually forgone earnings \u2014 the wages you could have earned working full-time for four years \u2014 plus the value of your time. Opportunity cost counts both."
+       }
+      ],
+      "takeaway": "Scarcity forces choice, and every choice has an opportunity cost: the value of the next-best thing you gave up. The price tag is only part of the true cost."
+     },
+     {
+      "title": "Incentives and Marginal Analysis",
+      "intro": "People respond to incentives \u2014 rewards and penalties that change the payoff of an action. Raise the price of something and people buy less of it; pay people to recycle and more cans come back. Economists predict behavior by asking how incentives change, not by guessing at motives. This lesson explains incentives, marginal analysis, and why small changes at the edge of a decision matter more than the decision as a whole.",
+      "concepts": [
+       "An incentive is anything that makes an action more or less attractive: a higher wage encourages more work, a fine discourages speeding, a discount encourages buying now instead of later. Incentives can be money, time, status, or convenience \u2014 whatever people value.",
+       "Marginal analysis compares the extra (marginal) benefit of one more unit against its extra (marginal) cost. A rational decision-maker keeps going while marginal benefit exceeds marginal cost and stops when the next unit would cost more than it is worth.",
+       "Marginal benefit usually falls as you consume more \u2014 the first slice of pizza is wonderful, the sixth is a burden. This is diminishing marginal utility, and it is why demand curves slope downward: each extra unit is worth less to you than the one before.",
+       "Marginal cost usually rises as you produce more \u2014 the first units are easy, but each extra unit needs scarcer inputs or overtime pay. A firm expands output while the price it receives exceeds the marginal cost of the next unit, and stops when they are equal.",
+       "Unintended consequences happen when an incentive changes behavior in a way the designer did not foresee. Rent control discourages landlords from maintaining apartments; paying per bug collected once led people to breed bugs. Good policy design means asking not just what an incentive rewards, but what else it rewards."
+      ],
+      "example": {
+       "q": "A coffee shop offers a loyalty card: buy 9 coffees, get the 10th free. A student buys 8 coffees in a month. The 9th coffee costs $4 and earns the free 10th. The student values the 10th coffee at $3. Should she buy the 9th coffee? Use marginal analysis.",
+       "steps": [
+        "Identify the decision at the margin: the choice is whether to buy one more coffee (the 9th), not whether coffee in general is worth it.",
+        "Marginal cost of the 9th coffee: $4 out of pocket.",
+        "Marginal benefit of the 9th coffee: the coffee itself (say she values it at $4) PLUS the free 10th coffee, which she values at $3. Total marginal benefit = $7.",
+        "Compare: $7 of benefit against $4 of cost \u2014 the marginal benefit exceeds the marginal cost, so buy the 9th coffee.",
+        "Notice the trap: the free coffee is not free \u2014 it is the reward for the 9th purchase. Marginal analysis counts it as part of the benefit of that 9th purchase, which is exactly why the loyalty card works: it raises the marginal benefit of the purchase that unlocks it."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A city raises parking fines from $25 to $100. What does economics predict will happen to illegal parking, and why?",
+        "a": "Illegal parking should fall, because the fine is a disincentive \u2014 it raises the cost of the illegal act. Some people will still park illegally (those who value the spot at more than $100), but fewer than before."
+       },
+       {
+        "q": "A student has studied 3 hours for an exam and expects a B. One more hour would raise her to a B+, but she is exhausted and values an hour of sleep highly. How should she decide?",
+        "a": "By comparing the marginal benefit of the extra hour (a B+ instead of a B) with its marginal cost (an hour of sleep she values highly). If the grade gain is worth less to her than the sleep, she should stop \u2014 the total hours already studied do not matter, only the next hour."
+       }
+      ],
+      "takeaway": "People respond to incentives, and rational decisions are made at the margin: keep going while the next unit's benefit exceeds its cost, and stop when it does not."
+     },
+     {
+      "title": "The Production Possibilities Frontier",
+      "intro": "The production possibilities frontier \u2014 the PPF \u2014 is economics' simplest picture of scarcity. It shows every combination of two goods an economy can produce when it uses all its resources efficiently. Points on the curve are efficient, points inside are wasteful, and points outside are impossible \u2014 for now. This lesson explains how to read the curve, why it bows outward, and what makes it grow.",
+      "concepts": [
+       "The PPF assumes fixed resources and technology in the short run: a given amount of labor, capital, and land, used to produce two goods. Every point on the curve uses all resources fully and efficiently \u2014 producing more of one good requires producing less of the other.",
+       "Points inside the frontier are inefficient or underused: the economy could produce more of both goods. This happens during a recession, when workers are unemployed and factories sit idle. Points outside the frontier are unattainable with current resources and technology.",
+       "The frontier bows outward (it is concave) because of increasing opportunity cost. Resources are not equally good at everything: moving a farmer into a car factory produces fewer cars than moving an engineer. As you shift more resources, each extra unit costs more of the other good.",
+       "Economic growth shifts the frontier outward: more resources (a growing workforce, new capital) or better technology (a new farming method, faster machines) let the economy produce more of everything. The curve moving out is the picture of a richer society.",
+       "The PPF also illustrates the big trade-offs societies face: guns versus butter (defense versus consumer goods), consumption today versus investment for tomorrow. Choosing to invest more now means consuming less now, but it shifts tomorrow's frontier further out."
+      ],
+      "example": {
+       "q": "An island economy can produce fish and coconuts. With all workers fishing it catches 100 fish and 0 coconuts; with all workers gathering it gets 0 fish and 80 coconuts. Moving the first 20 workers to gathering yields 40 coconuts but costs 20 fish; moving the next 20 yields 25 more coconuts but costs 35 fish. Explain what this shows about the PPF's shape.",
+       "steps": [
+        "Plot the points: (100 fish, 0 coconuts), (80 fish, 40 coconuts), (45 fish, 65 coconuts), and (0 fish, 80 coconuts). Connect them \u2014 the curve bows outward.",
+        "First shift: 20 fish given up for 40 coconuts \u2014 each coconut costs 0.5 fish. Second shift: 35 fish given up for 25 coconuts \u2014 each coconut costs 1.4 fish. The cost of coconuts rises as you produce more of them.",
+        "Explain why: the first workers moved are the ones best at gathering (poor fishermen, good climbers), so little fish is lost. The later workers moved are the best fishermen, so each coconut costs much more fish.",
+        "That rising cost is increasing opportunity cost, and it is why the PPF bows outward instead of being a straight line. A straight line would mean every worker is equally good at both jobs \u2014 which is never true.",
+        "Add the growth point: if the islanders invent a better fishing net, they catch more fish with the same workers, and the whole curve shifts outward \u2014 more fish and more coconuts become possible at once."
+       ]
+      },
+      "practice": [
+       {
+        "q": "During a recession, where is the economy relative to its PPF, and what would moving back to the curve mean?",
+        "a": "Inside the frontier \u2014 resources (especially labor) are idle, so the economy produces less than it could. Moving back to the curve means putting unemployed workers and idle factories back to work, producing more of both goods without giving anything up."
+       },
+       {
+        "q": "A country discovers a large new oil field. What happens to its PPF for oil versus other goods, and what does that mean for its choices?",
+        "a": "The frontier shifts outward, especially on the oil side \u2014 the country can now produce more oil without giving up as much of other goods. Its opportunity cost of oil falls, so it can choose more oil, more other goods, or some of both."
+       }
+      ],
+      "takeaway": "The PPF pictures scarcity: efficient production sits on the curve, waste sits inside it, and growth \u2014 more resources or better technology \u2014 pushes the whole curve outward."
+     },
+     {
+      "title": "Comparative Advantage and Trade",
+      "intro": "Trade exists because people and countries are different \u2014 and those differences are a source of wealth, not a problem. Even if one country is better at producing everything, both countries still gain by specializing in what each does relatively best and trading for the rest. This lesson explains absolute versus comparative advantage, how specialization raises total output, and why trade makes both sides richer.",
+      "concepts": [
+       "Absolute advantage means producing more of a good with the same resources (or the same amount with fewer resources). Comparative advantage means producing a good at a lower opportunity cost than someone else. Trade is driven by comparative advantage, not absolute advantage.",
+       "Specialization by comparative advantage raises total output: when each producer focuses on the good it sacrifices least to make, the world produces more of both goods than if everyone tried to do everything. The extra output is the gain from trade.",
+       "The terms of trade \u2014 the rate at which goods exchange \u2014 must lie between the two producers' opportunity costs for both sides to gain. If one side's cost is 1 unit and the other's is 3, any exchange rate between 1 and 3 leaves both better off than producing alone.",
+       "Trade is not zero-sum. The classic objection \u2014 'their gain is our loss' \u2014 mistakes the deal for a fixed pie. Because specialization increases total production, trade grows the pie, and both sides can take a larger slice than they had before.",
+       "The losers from trade are real but specific: workers and firms in industries that shrink when imports arrive. Economics distinguishes the aggregate gain (the country as a whole is richer) from the distributional effect (some people need help adjusting) \u2014 which is why trade policy debates are about who bears the cost, not whether the gain exists."
+      ],
+      "example": {
+       "q": "Ana can make 10 shirts or 5 dresses in a day. Ben can make 4 shirts or 4 dresses in a day. Who has the comparative advantage in each good, and how should they specialize?",
+       "steps": [
+        "Ana's opportunity costs: 1 shirt costs her 0.5 dresses (5/10); 1 dress costs her 2 shirts (10/5).",
+        "Ben's opportunity costs: 1 shirt costs him 1 dress (4/4); 1 dress costs him 1 shirt (4/4).",
+        "Compare: for shirts, Ana's cost (0.5 dresses) is lower than Ben's (1 dress) \u2014 Ana has the comparative advantage in shirts. For dresses, Ben's cost (1 shirt) is lower than Ana's (2 shirts) \u2014 Ben has the comparative advantage in dresses.",
+        "Specialize: Ana makes only shirts (10/day), Ben makes only dresses (4/day). Together they produce 10 shirts and 4 dresses.",
+        "Check the gain: if each split their day half-and-half, Ana would make 5 shirts and 2.5 dresses, Ben 2 shirts and 2 dresses \u2014 7 shirts and 4.5 dresses total. Specialization plus trade yields more shirts (10 vs 7) and nearly as many dresses, and with a trade rate between their costs both can end up with more of both."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A country is the best in the world at making both cars and wheat. Should it trade with anyone? Why?",
+        "a": "Yes. Even with an absolute advantage in both, it has a comparative advantage in only one. By specializing in the good where its advantage is relatively greatest and importing the other, it gets more of both than by producing everything itself."
+       },
+       {
+        "q": "Why might a worker in an import-competing industry oppose free trade even though economists say trade raises total welfare?",
+        "a": "Because the gains from trade are spread widely (cheaper goods for all consumers) while the losses are concentrated (that worker's job disappears). The country as a whole is richer, but the displaced worker bears a real personal cost \u2014 which is why adjustment assistance, not blocking trade, is the usual economic prescription."
+       }
+      ],
+      "takeaway": "Trade is driven by comparative advantage: specialize where your opportunity cost is lowest, trade for the rest, and both sides end up with more."
+     },
+     {
+      "title": "Positive vs. Normative Economics",
+      "intro": "Not every economic statement is the same kind of claim. Some describe how the world is and can be tested against evidence; others say how the world should be and rest on values. Confusing the two is the source of most shouting in economic debates. This lesson explains the positive-normative distinction, why economists can disagree on both, and how to tell which kind of claim you are hearing.",
+      "concepts": [
+       "Positive economics makes factual, testable claims: 'Raising the minimum wage to $15 will reduce teenage employment by 3%.' The claim may be right or wrong, but evidence can settle it. Positive statements use words like will, is, and causes.",
+       "Normative economics makes value judgments: 'The minimum wage should be $15 because workers deserve a living wage.' No data set can prove or disprove a 'should' \u2014 it depends on what you value: fairness, efficiency, freedom, equality. Normative statements use words like should, ought, and fair.",
+       "Economists disagree for two different reasons: they may disagree about the facts (a positive dispute, settled by better evidence) or about values (a normative dispute, settled \u2014 if at all \u2014 by argument about what matters). Knowing which kind of disagreement you are in saves a lot of wasted argument.",
+       "Most policy debates mix both. 'We should cut taxes' usually bundles a positive claim (tax cuts will raise investment) with a normative one (raising investment matters more than funding services). Separating the two claims lets each be judged on its own terms.",
+       "The scientific method applies to positive economics: build a model, derive a prediction, test it against data, and revise. Normative economics is not unscientific \u2014 it is a different activity, closer to ethics and political philosophy, and it needs values stated openly rather than smuggled in as facts."
+      ],
+      "example": {
+       "q": "A politician says: 'A tax on sugary drinks will cut soda consumption by 20%, and the government should impose it to fight obesity.' Separate the positive and normative claims, and say how each should be evaluated.",
+       "steps": [
+        "Positive claim: 'A tax on sugary drinks will cut soda consumption by 20%.' This is testable \u2014 look at cities that imposed such taxes (Philadelphia, Berkeley) and measure what happened to sales.",
+        "Evaluate the positive claim with evidence: studies of soda taxes do show consumption falls, though the exact percentage varies by city, tax size, and whether buyers cross borders to shop. The 20% figure may be too high or about right \u2014 evidence decides.",
+        "Normative claim: 'The government should impose it to fight obesity.' This rests on values: that reducing obesity justifies taxing a legal product, that government should steer people's diets, and that the tax burden (which falls heavily on lower-income buyers) is acceptable.",
+        "Evaluate the normative claim by argument, not data: does the health gain outweigh the burden on the poor? Is a tax the right tool, or would education or subsidies be fairer? Reasonable people who agree on the 20% figure can still disagree here.",
+        "Conclude: the politician's sentence contains one claim for the evidence and one for values. Mixing them makes the whole sentence sound like a fact, when half of it is a judgment."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Classify each statement as positive or normative: (a) 'Unemployment is 4.2%.' (b) 'Unemployment is too high.' (c) 'Raising interest rates reduces inflation.'",
+        "a": "(a) Positive \u2014 a measurable fact. (b) Normative \u2014 'too high' is a value judgment about what the rate should be. (c) Positive \u2014 a testable claim about cause and effect, even if economists debate whether it is true."
+       },
+       {
+        "q": "Two economists agree that a carbon tax would cut emissions by 15% but disagree about whether to adopt one. What kind of disagreement is this, and how could it be resolved?",
+        "a": "A normative disagreement \u2014 they agree on the facts and differ on values (e.g., how much they weight climate protection against higher energy costs for the poor). It cannot be settled by more data; it is resolved by argument about priorities, or by a political decision."
+       }
+      ],
+      "takeaway": "Positive claims describe what is and can be tested; normative claims say what should be and rest on values. Most debates mix both \u2014 separate them before you argue."
+     }
     ]
    },
    {
     "module_title": "Supply, Demand and Markets",
     "lessons": [
-     "Demand: What Moves It",
-     "Supply: What Moves It",
-     "Market Equilibrium and Price Changes",
-     "Elasticity: How Much Do People Respond?",
-     "Price Controls: Floors, Ceilings and Their Consequences"
+     {
+      "title": "Demand: What Moves It",
+      "intro": "Demand is not just wanting something \u2014 it is wanting it and being willing and able to pay for it at a given price. The law of demand says that, other things equal, a higher price means a smaller quantity demanded: people buy less, find substitutes, or go without. This lesson explains the demand curve, what shifts it versus what moves along it, and why confusing the two is the most common mistake in economics.",
+      "concepts": [
+       "Quantity demanded is the amount buyers will buy at one specific price; demand is the whole relationship between price and quantity, drawn as the demand curve. A price change moves you along the curve; anything else shifts the whole curve.",
+       "The demand curve slopes downward for two reasons: the substitution effect (a higher price makes substitutes look cheaper, so buyers switch) and the income effect (a higher price makes buyers effectively poorer, so they buy less of everything, including this good).",
+       "Five things shift demand: income (normal goods rise with income, inferior goods fall), the prices of related goods (substitutes and complements), tastes and preferences, expectations about future prices, and the number of buyers in the market.",
+       "A substitute is a good you buy instead: if the price of coffee rises, demand for tea rises. A complement is a good you buy together: if the price of printers falls, demand for ink rises. Getting the direction right \u2014 does the related good's price move demand the same way or the opposite way \u2014 is the key test.",
+       "A change in quantity demanded (movement along the curve) happens only when the good's own price changes. A change in demand (a shift) happens when anything else changes. Headlines that say 'demand fell because prices rose' usually mean quantity demanded fell \u2014 the curve itself did not move."
+      ],
+      "example": {
+       "q": "The price of electric cars falls from $45,000 to $35,000, and sales rise sharply. At the same time, the government announces a $7,500 tax credit for electric cars starting next month. Explain the movement along the curve, the shift, and what happens to sales this month versus next month.",
+       "steps": [
+        "The price cut from $45,000 to $35,000 is a movement along the demand curve: at a lower price, the quantity demanded rises. More buyers can afford the car, and some switch from gasoline cars.",
+        "The announced tax credit is a shift factor \u2014 it changes the effective price buyers will pay next month, so demand next month shifts right: at every sticker price, more buyers will want the car once the credit applies.",
+        "This month, the announcement has the opposite effect on current demand: buyers who can wait will delay their purchase to get the credit, so current demand shifts left \u2014 sales this month may actually fall despite the price cut.",
+        "The lesson is that expectations shift demand: an expected future price cut reduces demand today, and an expected future price rise increases demand today (people buy before the price goes up).",
+        "Conclude: price changes move along the curve; income, related prices, tastes, expectations, and buyer numbers shift it \u2014 and a policy announcement can shift demand before it ever takes effect."
+       ]
+      },
+      "practice": [
+       {
+        "q": "The price of beef rises. What happens to the demand for chicken, and is that a shift or a movement?",
+        "a": "The demand for chicken shifts right (increases) \u2014 chicken is a substitute for beef, so a higher beef price sends buyers to chicken. It is a shift of chicken's demand curve, because the price that changed was beef's, not chicken's."
+       },
+       {
+        "q": "Incomes rise in a city. What happens to demand for bus rides and for restaurant meals? Why do they move differently?",
+        "a": "Demand for restaurant meals rises (a normal good) and demand for bus rides likely falls (an inferior good \u2014 richer people drive or take rideshares instead). Income shifts demand, but the direction depends on whether the good is normal or inferior."
+       }
+      ],
+      "takeaway": "Price changes move you along the demand curve; income, related prices, tastes, expectations, and buyer numbers shift the whole curve. Keep the two apart."
+     },
+     {
+      "title": "Supply: What Moves It",
+      "intro": "Supply is the mirror image of demand: the amount sellers will offer at each price. The law of supply says that, other things equal, a higher price brings a larger quantity supplied \u2014 producing more becomes profitable, and new sellers enter. This lesson explains the supply curve, what shifts it, and how costs and technology decide how much the market gets.",
+      "concepts": [
+       "Quantity supplied is the amount sellers will offer at one specific price; supply is the whole price-quantity relationship, drawn as the supply curve. Like demand, a price change moves along the curve; anything else shifts it.",
+       "The supply curve slopes upward because marginal cost rises: the first units are cheap to produce, but each extra unit needs more expensive inputs, overtime, or less suitable resources. A seller expands only when the price covers the marginal cost of the next unit.",
+       "Six things shift supply: input prices (wages, materials, energy), technology, the prices of related goods (a good a firm could produce instead, or a by-product), expectations about future prices, the number of sellers, and taxes or subsidies.",
+       "Technology shifts supply right: a better machine or method lets firms produce the same output at lower cost, so they offer more at every price. The smartphone, the shipping container, and the assembly line all shifted whole industries' supply curves.",
+       "Taxes shift supply left (they raise the cost of selling, so firms offer less at each price the buyer pays) and subsidies shift it right. This is why a tax on cigarettes reduces supply at every price, while a subsidy for solar panels increases it."
+      ],
+      "example": {
+       "q": "A drought raises the price of wheat, a key input for a bakery. The bakery also buys a new oven that bakes twice as fast. Meanwhile the price of bread rises. Sort out: movement along the supply curve, shifts, and the net effect on how much bread the bakery supplies.",
+       "steps": [
+        "The rise in the price of bread itself is a movement along the bakery's supply curve: at a higher bread price, the bakery is willing to supply more bread, because each loaf is more profitable.",
+        "The drought raises wheat prices \u2014 an input price increase \u2014 which shifts the bakery's supply curve left: at any bread price, bread is now costlier to make, so the bakery offers less.",
+        "The new oven is a technology improvement, which shifts supply right: the same labor now bakes twice as much, lowering the cost per loaf, so the bakery offers more at any price.",
+        "The net effect on quantity supplied depends on which shift is bigger. If the oven's cost saving outweighs the wheat price rise, supply rises overall; if the wheat shock dominates, supply falls \u2014 even though the higher bread price alone would have raised quantity supplied.",
+        "The point: a single market event can contain a movement and two opposite shifts at once. Economics means naming each one separately before judging the net result."
+       ]
+      },
+      "practice": [
+       {
+        "q": "The government gives a $2,000 subsidy to every electric car a manufacturer sells. What happens to the supply curve for electric cars, and why?",
+        "a": "Supply shifts right: the subsidy lowers the effective cost of selling each car, so manufacturers are willing to supply more cars at every sticker price. It is a shift, not a movement, because the price of the car itself did not change."
+       },
+       {
+        "q": "A new technology lets factories make smartphones with half the labor. At the same time, wages for factory workers double. What is the likely net effect on smartphone supply?",
+        "a": "Uncertain without numbers: the technology shifts supply right (lower cost per phone), the wage rise shifts it left (higher cost per phone). The net direction depends on which effect is larger \u2014 the question can only be answered with magnitudes, not with theory alone."
+       }
+      ],
+      "takeaway": "Price changes move you along the supply curve; input prices, technology, related prices, expectations, seller numbers, and taxes or subsidies shift it."
+     },
+     {
+      "title": "Market Equilibrium and Price Changes",
+      "intro": "Put supply and demand together and you get the market's central result: equilibrium, the price where the quantity buyers want exactly equals the quantity sellers offer. No one needs to plan it \u2014 the price itself does the coordinating, rising when there is a shortage and falling when there is a surplus. This lesson explains how equilibrium is found, how it moves when curves shift, and why markets tend toward it.",
+      "concepts": [
+       "Equilibrium is the price and quantity where quantity demanded equals quantity supplied. At that price the market clears: every buyer who wants the good at that price finds one, and every seller who wants to sell at that price finds a buyer.",
+       "A surplus (excess supply) happens when the price is above equilibrium: sellers offer more than buyers want, unsold goods pile up, and sellers cut prices to move them. The falling price raises quantity demanded and lowers quantity supplied until the surplus disappears.",
+       "A shortage (excess demand) happens when the price is below equilibrium: buyers want more than sellers offer, shelves empty, and buyers bid the price up (or sellers raise it). The rising price lowers quantity demanded and raises quantity supplied until the shortage disappears.",
+       "When demand shifts right, equilibrium price and quantity both rise; when demand shifts left, both fall. When supply shifts right, equilibrium price falls and quantity rises; when supply shifts left, price rises and quantity falls. These four comparative-statics results are the workhorse of economic prediction.",
+       "When both curves shift, one outcome is certain and the other is not. Demand up and supply up: quantity definitely rises, price could go either way. Demand up and supply down: price definitely rises, quantity could go either way. Knowing which variable is ambiguous is as important as knowing which is certain."
+      ],
+      "example": {
+       "q": "A heat wave hits a city. Demand for ice cream rises sharply, and at the same time a dairy shortage reduces the supply of milk, an input for ice cream. Predict what happens to the equilibrium price and quantity of ice cream.",
+       "steps": [
+        "Demand shift: the heat wave shifts demand for ice cream right \u2014 at every price, more people want ice cream.",
+        "Supply shift: the milk shortage raises input costs, shifting supply of ice cream left \u2014 at every price, sellers offer less.",
+        "Price effect: demand up pushes price up, and supply down also pushes price up. Both shifts agree \u2014 the equilibrium price definitely rises.",
+        "Quantity effect: demand up pushes quantity up, but supply down pushes quantity down. The shifts fight each other, so the change in equilibrium quantity is ambiguous without numbers.",
+        "Conclude: you can confidently report 'ice cream will cost more' but you cannot say whether more or fewer cones will be sold. A good economist states the ambiguous part instead of guessing it."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A new study says coffee prevents heart disease, and at the same time a bumper crop makes coffee beans much cheaper. What happens to the equilibrium price and quantity of coffee?",
+        "a": "Demand shifts right (health news) and supply shifts right (cheaper beans). Quantity definitely rises. Price is ambiguous: demand pushes it up, supply pushes it down \u2014 the net change depends on which shift is larger."
+       },
+       {
+        "q": "Tickets to a popular concert are priced below equilibrium and sell out in minutes. What kind of disequilibrium is this, and what would the market do if prices were free to adjust?",
+        "a": "A shortage (excess demand) at the set price. If prices could adjust, they would rise until quantity demanded fell to match the fixed supply \u2014 which is why resale markets exist: they are the price rising toward equilibrium."
+       }
+      ],
+      "takeaway": "Equilibrium is where quantity demanded equals quantity supplied; surpluses push prices down, shortages push them up, and curve shifts move the equilibrium in predictable directions."
+     },
+     {
+      "title": "Elasticity: How Much Do People Respond?",
+      "intro": "Knowing that demand falls when price rises is not enough \u2014 a business or a government needs to know how much it falls. Elasticity measures that responsiveness: the percentage change in quantity divided by the percentage change in price. This lesson explains price elasticity of demand, what makes demand elastic or inelastic, and why elasticity decides who really pays a tax.",
+      "concepts": [
+       "Price elasticity of demand = percentage change in quantity demanded divided by percentage change in price. Because demand slopes down, the number is negative, but economists usually report its absolute value: above 1 is elastic (quantity responds a lot), below 1 is inelastic (quantity responds little).",
+       "Four things decide elasticity: the availability of close substitutes (more substitutes = more elastic), whether the good is a necessity or a luxury (necessities are inelastic), the share of income it takes (a small share = inelastic), and the time horizon (demand is more elastic in the long run, when people can adjust).",
+       "Total revenue test: if demand is elastic, a price cut raises total revenue (the extra sales outweigh the lower price); if demand is inelastic, a price cut lowers total revenue (sales rise too little to compensate). This is why a coffee shop discounts elastic goods and a hospital does not need to discount insulin.",
+       "Income elasticity measures how demand responds to income: positive for normal goods, negative for inferior goods, and above 1 for luxuries. Cross-price elasticity measures how demand for one good responds to another's price: positive for substitutes, negative for complements.",
+       "Tax incidence depends on elasticity: the side of the market that can respond less bears more of the tax. A tax on cigarettes falls mostly on smokers, because their demand is inelastic; a tax on restaurant meals falls mostly on restaurants, because diners can easily cook at home. The legal payer and the economic bearer are often different people."
+      ],
+      "example": {
+       "q": "A city raises its bus fare by 10%. Ridership falls by 4% in the first month and by 15% after a year. Compute the elasticities, explain the difference, and say what happens to the transit agency's fare revenue in each case.",
+       "steps": [
+        "Short-run elasticity: 4% / 10% = 0.4 \u2014 inelastic. Riders cannot change their habits quickly, so quantity falls less than price rises.",
+        "Long-run elasticity: 15% / 10% = 1.5 \u2014 elastic. Over a year, people buy cars, move closer to work, or arrange carpools, so quantity responds much more.",
+        "Revenue in the short run: price up 10%, quantity down 4% \u2014 revenue rises, because the price effect beats the quantity effect when demand is inelastic.",
+        "Revenue in the long run: price up 10%, quantity down 15% \u2014 revenue falls, because demand is now elastic and the lost riders outweigh the higher fare.",
+        "Conclude: the same fare rise looks like a money-maker in month one and a money-loser by year one. Time horizon is not a footnote to elasticity \u2014 it can flip the answer."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A drug company raises the price of a life-saving medicine by 20% and sales fall by only 2%. What is the elasticity, and what does it imply for the company's revenue?",
+        "a": "Elasticity = 2% / 20% = 0.1 \u2014 highly inelastic, because there are no substitutes and the medicine is a necessity. Revenue rises sharply: the price increase dominates the tiny fall in sales."
+       },
+       {
+        "q": "The government taxes soda. Who bears most of the tax burden \u2014 soda drinkers or soda sellers \u2014 and what determines it?",
+        "a": "It depends on relative elasticities. If drinkers' demand is inelastic (they keep buying) and sellers' supply is elastic (they can switch to other drinks), drinkers bear most of the tax. If drinkers can easily switch to water, sellers bear more."
+       }
+      ],
+      "takeaway": "Elasticity measures how much quantity responds to price. Substitutes, necessity, income share, and time decide it \u2014 and it decides revenue and who really pays a tax."
+     },
+     {
+      "title": "Price Controls: Floors, Ceilings and Their Consequences",
+      "intro": "Governments often try to help by setting prices: a ceiling to keep rents affordable, a floor to guarantee farmers a living wage. The intentions are understandable \u2014 and the results are usually shortages, surpluses, and black markets. This lesson explains why price controls create the very problems they were meant to solve, and what the alternatives are.",
+      "concepts": [
+       "A price ceiling is a legal maximum price. It only binds when set below the equilibrium price: then quantity demanded exceeds quantity supplied, creating a persistent shortage. Rent control is the classic example \u2014 cheap apartments exist, but far too few of them.",
+       "A price floor is a legal minimum price. It only binds when set above the equilibrium price: then quantity supplied exceeds quantity demanded, creating a persistent surplus. The minimum wage is the classic example \u2014 it raises pay for those who keep jobs, but some jobs disappear.",
+       "Shortages under a ceiling are allocated somehow \u2014 and the 'somehow' is rarely fair. First-come-first-served lines, personal connections, discrimination, and black markets replace price as the rationing device. The people the policy was meant to help often lose out to those with better connections or more time to wait.",
+       "Quality falls under price ceilings. When landlords cannot raise rents, they stop maintaining buildings \u2014 the return on repairs disappears. When prices cannot rise, sellers compete by cutting costs instead, and the product quietly gets worse.",
+       "The economist's alternative is usually to let the price adjust and help people directly: instead of rent control, give housing vouchers; instead of a minimum wage alone, use an earned income tax credit. Cash help reaches the intended people without breaking the price signal that coordinates the market."
+      ],
+      "example": {
+       "q": "A city caps apartment rents at $800 a month. The equilibrium rent is $1,200, with 10,000 apartments rented. At $800, landlords offer 7,000 apartments and 15,000 households want one. Trace the consequences.",
+       "steps": [
+        "Shortage: 15,000 households want apartments at $800 but only 7,000 are offered \u2014 a shortage of 8,000 apartments. The price cannot rise to clear the market.",
+        "Who gets the 7,000? Not necessarily the poorest: landlords pick tenants with the best credit, the best references, or a personal connection. Some landlords demand large 'key money' payments under the table \u2014 a black market that restores the price without the law's permission.",
+        "Supply shrinks over time: with rents capped, building new apartments and maintaining old ones is unprofitable, so the housing stock decays. The 7,000 offered today may be 6,000 in five years.",
+        "Quality falls: a landlord who cannot raise rent has no reason to fix the elevator or repaint the hall. Tenants get a cheap apartment that slowly falls apart.",
+        "Conclude: the ceiling helps the lucky 7,000 who hold a controlled apartment and hurts the 8,000 who cannot find one, plus future tenants as the stock shrinks. The policy redistributes housing by luck and connections, not by need."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A minimum wage is set at $15 an hour, above the equilibrium wage of $12 for fast-food workers. What does economics predict for employment and for workers' pay?",
+        "a": "A surplus of labor \u2014 unemployment: more people want fast-food jobs at $15 than employers will hire, so some workers lose jobs or hours. Workers who keep their jobs earn more, but the total effect on low-wage workers depends on how many jobs disappear versus how much pay rises."
+       },
+       {
+        "q": "Why does a price ceiling set ABOVE the equilibrium price have no effect at all?",
+        "a": "Because the market price is already below the ceiling. The law forbids charging more than, say, $20, but the market clears at $12 \u2014 nobody wants to charge $20 anyway. A control only bites when it tries to hold the price away from equilibrium."
+       }
+      ],
+      "takeaway": "Price ceilings below equilibrium cause shortages and black markets; price floors above equilibrium cause surpluses. Controls break the price signal instead of fixing the underlying problem."
+     }
     ]
    },
    {
     "module_title": "Firms, Costs and Market Structures",
     "lessons": [
-     "Production and Costs in the Short and Long Run",
-     "Perfect Competition",
-     "Monopoly: Power and Regulation",
-     "Oligopoly and Game Theory Basics",
-     "Monopolistic Competition and Advertising"
+     {
+      "title": "Production and Costs in the Short and Long Run",
+      "intro": "Every firm faces the same question: how much should it produce, and at what cost? The answer starts with the production function \u2014 how inputs like labor and machines turn into output \u2014 and the cost curves that follow from it. This lesson explains fixed and variable costs, marginal cost, average cost, and why the long run lets a firm do things the short run forbids.",
+      "concepts": [
+       "The short run is the period in which at least one input is fixed (usually capital \u2014 the factory, the machines). The long run is the period in which all inputs can change. The distinction is about flexibility, not calendar time: a food truck's long run is weeks, a steel mill's is years.",
+       "Fixed costs do not change with output (rent, insurance, loan payments); variable costs do (materials, hourly wages, electricity). Total cost is fixed plus variable cost, and in the short run a firm must cover its variable costs to keep producing \u2014 fixed costs are sunk for the decision at hand.",
+       "Marginal cost is the cost of one more unit. It typically falls at first (workers specialize) and then rises (diminishing marginal returns: adding workers to a fixed kitchen eventually means they get in each other's way). The marginal cost curve is the firm's supply curve in disguise.",
+       "Average total cost is total cost divided by output, and it is U-shaped: it falls while fixed costs are spread over more units, then rises when marginal cost climbs above it. The marginal cost curve crosses average total cost at its minimum \u2014 the efficient scale of the firm.",
+       "In the long run, firms choose their scale: economies of scale (bigger is cheaper per unit, from bulk buying and specialization) at first, then diseconomies of scale (bigger is costlier, from coordination and bureaucracy). The long-run average cost curve is the envelope of all the short-run choices."
+      ],
+      "example": {
+       "q": "A bakery pays $1,000 a month in rent (fixed) and $2 per loaf in ingredients and hourly labor (variable). It sells loaves at $5. How many loaves must it sell to break even, and what happens to average cost as output grows?",
+       "steps": [
+        "Break-even: each loaf contributes $5 - $2 = $3 toward the fixed rent. To cover $1,000 of rent, the bakery needs $1,000 / $3 = 334 loaves a month. Below that it loses money; above it, profit grows by $3 a loaf.",
+        "Average total cost at 200 loaves: total cost = $1,000 + $400 = $1,400; average = $7.00 a loaf \u2014 above the $5 price, so the bakery loses money.",
+        "Average total cost at 1,000 loaves: total cost = $1,000 + $2,000 = $3,000; average = $3.00 a loaf \u2014 below the $5 price, so the bakery profits $2 a loaf.",
+        "Explain the fall: the $1,000 rent is spread over more loaves as output grows \u2014 that is the fixed-cost spreading that pulls average cost down at first.",
+        "Add the limit: if the bakery grows so much that it needs a second oven, a night shift, and a manager, marginal cost will rise and average cost will turn up again \u2014 the U-shape. The minimum point is the bakery's efficient scale."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A factory's rent is $10,000 a month whether it produces or not. Should the rent affect the decision to produce one more unit today?",
+        "a": "No. Rent is a fixed (sunk) cost in the short run \u2014 it is paid either way. The decision to produce one more unit depends only on marginal cost versus price. Fixed costs matter for whether to stay in business, not for how much to produce today."
+       },
+       {
+        "q": "Why does marginal cost eventually rise as a firm adds more workers to a fixed-size workshop?",
+        "a": "Diminishing marginal returns: with fixed capital, each extra worker has less equipment and space to work with, so each additional worker adds less output than the one before \u2014 and the cost of each extra unit of output rises."
+       }
+      ],
+      "takeaway": "Fixed costs are spread over output, marginal cost decides the next unit, and average cost is U-shaped \u2014 falling while fixed costs spread, rising when diminishing returns bite."
+     },
+     {
+      "title": "Perfect Competition",
+      "intro": "Perfect competition is economics' benchmark market: many buyers and sellers, identical products, free entry and exit, and perfect information. No single firm can set the price \u2014 it takes the market price as given. The model is unrealistic in its purity, but it is the standard every other market is judged against, and it explains why competition drives prices to cost and profits to zero in the long run.",
+      "concepts": [
+       "A perfectly competitive firm is a price taker: it can sell all it wants at the market price but nothing above it, because buyers would switch to an identical rival instantly. Its demand curve is flat (horizontal) at the market price, and marginal revenue equals price.",
+       "Profit maximization rule: produce where marginal revenue equals marginal cost (MR = MC). For a competitive firm, that is simply price = marginal cost \u2014 produce every unit whose cost is below the price, and stop at the first unit whose cost exceeds it.",
+       "Short-run profit is possible when price exceeds average total cost, and short-run losses happen when price falls below it. But a firm keeps producing in the short run as long as price covers average variable cost \u2014 closing would still leave the fixed costs to pay.",
+       "Long-run equilibrium: if firms earn profits, new firms enter, supply rises, and the price falls until profits are zero (normal profit only \u2014 owners earn exactly what their capital could earn elsewhere). If firms lose money, some exit, supply falls, and the price rises until losses end. Zero economic profit is the resting point.",
+       "Efficiency: perfect competition is allocatively efficient \u2014 price equals marginal cost, so the value buyers place on the last unit equals the cost of making it \u2014 and productively efficient \u2014 firms produce at minimum average total cost. Real markets rarely achieve this, which is why the model matters as a comparison."
+      ],
+      "example": {
+       "q": "Wheat farmers sell in a nearly perfectly competitive market at $6 a bushel. One farmer's marginal cost of the 1,000th bushel is $5, of the 1,100th is $6, and of the 1,200th is $7. How much should she produce, and what happens if the price rises to $7?",
+       "steps": [
+        "Apply MR = MC: the farmer is a price taker, so marginal revenue is $6 at every quantity. Produce while marginal cost is below $6, stop when it reaches $6.",
+        "The 1,000th bushel costs $5 to make and sells for $6 \u2014 produce it, profit $1. The 1,100th costs $6 and sells for $6 \u2014 break-even, the last unit worth producing. The 1,200th costs $7 and sells for $6 \u2014 a $1 loss, do not produce it.",
+        "Optimal output is about 1,100 bushels \u2014 the point where price equals marginal cost.",
+        "If the price rises to $7: marginal revenue is now $7, so the 1,200th bushel (cost $7) is now worth producing, and the farmer expands until marginal cost reaches $7. A higher price means more output \u2014 the firm's supply curve is its marginal cost curve above average variable cost.",
+        "Add the long-run point: if $7 lets farmers profit, new farmers will enter, supply will rise, and the price will be pushed back down toward cost. The profit is temporary; competition erodes it."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A competitive firm is losing money but its price still covers its average variable cost. Should it shut down immediately? Why or why not?",
+        "a": "No \u2014 it should keep producing in the short run. Closing would still leave fixed costs to pay, while producing covers all variable costs plus some of the fixed costs, so the loss is smaller than if it shut down. It should exit only in the long run, when fixed costs can be avoided."
+       },
+       {
+        "q": "Why do economists say long-run economic profit is zero under perfect competition, and is that a bad outcome for firms?",
+        "a": "Because profits attract entry and losses cause exit, driving price to average total cost. It is not bad \u2014 zero economic profit means firms earn a normal return, exactly what their capital and effort could earn elsewhere. Accounting profit is still positive."
+       }
+      ],
+      "takeaway": "A competitive firm takes the price as given, produces where price equals marginal cost, and earns zero economic profit in the long run as entry and exit compete it away."
+     },
+     {
+      "title": "Monopoly: Power and Regulation",
+      "intro": "A monopoly is the opposite of perfect competition: one seller, no close substitutes, and barriers that keep rivals out. The monopolist does not take the price \u2014 it chooses it, and it chooses a higher price and lower output than competition would deliver. This lesson explains where monopoly power comes from, what it costs society, and how governments respond.",
+      "concepts": [
+       "A monopolist faces the market demand curve, which slopes down: to sell more, it must cut the price \u2014 not just on the extra unit, but on all units. So marginal revenue is below price, and the profit-maximizing rule (MR = MC) lands at a smaller output and a higher price than competition.",
+       "Deadweight loss is the welfare cost of monopoly: units that buyers value above their cost are never produced, because the monopolist restricts output to keep the price up. The lost trades are value that vanishes for everyone \u2014 neither the firm nor the buyers get it.",
+       "Barriers to entry create and protect monopolies: control of a key resource, a patent or copyright, a government license or franchise, network effects (a product gets more valuable as more people use it), and economies of scale so large that one firm can serve the whole market cheapest \u2014 a natural monopoly.",
+       "Natural monopolies (water pipes, electricity grids) are cases where one firm is genuinely cheapest, because fixed costs are huge and marginal costs are low. The policy problem is not to break them up but to regulate their price \u2014 usually at average cost, so the firm survives without gouging.",
+       "Antitrust policy fights harmful monopoly: the Sherman Act (1890) and Clayton Act (1914) let the government break up monopolies or block mergers that would create them. But not all market power is illegal \u2014 a patent monopoly is deliberately granted to reward invention, and a firm that wins by being better is not punished for winning."
+      ],
+      "example": {
+       "q": "A patented drug costs $10 a pill to make. The monopolist sells 1 million pills a year at $100 each. A generic competitor would sell at $12. Explain the monopoly outcome, the deadweight loss, and the policy tension.",
+       "steps": [
+        "Monopoly pricing: the firm sets MR = MC ($10), but charges the price buyers will pay for that quantity \u2014 $100. The $90 gap is the markup that market power allows, because no rival can legally sell the drug while the patent lasts.",
+        "Deadweight loss: some patients value the pill at, say, $50 \u2014 far above its $10 cost \u2014 but cannot afford $100, so they go without. Those trades would have created $40 of value each, and they never happen. That lost value is the deadweight loss.",
+        "Consumer surplus transfer: patients who do buy at $100 pay $90 more than the competitive price \u2014 that money moves from patients to the firm. It is a transfer, not a loss, but it is why monopoly pricing feels unfair.",
+        "The policy tension: the patent is the reward that made the drug exist at all \u2014 without it, the firm would not have spent billions developing it. Breaking the patent early would help today's patients and discourage tomorrow's cures.",
+        "The compromise in practice: patents expire (typically 20 years), after which generics drive the price toward cost. Society accepts temporary monopoly as the price of innovation \u2014 the debate is only about how long 'temporary' should be."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does a monopolist produce less than a competitive industry would, even though it could sell more units at a profit?",
+        "a": "Because selling more requires cutting the price on all units, not just the extra ones. The monopolist maximizes total profit, not total sales: the extra revenue from more units is less than the revenue lost from cutting the price on units it already sells, so it stops short of the competitive output."
+       },
+       {
+        "q": "A city's water system is a natural monopoly. Why would breaking it into five competing water companies make water more expensive, not cheaper?",
+        "a": "Because each company would need its own pipes, treatment plants, and billing system \u2014 duplicating the huge fixed costs. One system spreads those costs over all customers; five systems each spread them over a fifth of the customers, so average cost per household rises."
+       }
+      ],
+      "takeaway": "A monopolist restricts output and raises price, creating deadweight loss \u2014 but the barriers behind it, from patents to natural monopoly, decide whether the right response is competition, regulation, or patience."
+     },
+     {
+      "title": "Oligopoly and Game Theory Basics",
+      "intro": "Most real markets are oligopolies: a few large firms that watch each other constantly. Each firm's best move depends on what its rivals do, so pricing becomes a strategic game \u2014 collude and share monopoly profits, or undercut and steal the market? This lesson explains oligopoly, the prisoner's dilemma, and why cartels usually collapse.",
+      "concepts": [
+       "Oligopoly means a small number of firms dominate a market \u2014 airlines, mobile carriers, car makers, breakfast cereal. Each firm is big enough that its choices change the market price, and each knows its rivals are watching and will react.",
+       "Game theory studies strategic interaction: each player's payoff depends on all players' choices. A Nash equilibrium is a set of choices where no player can do better by changing alone, given what the others are doing \u2014 the resting point of a game.",
+       "The prisoner's dilemma is the core model: two suspects are better off if both stay silent, but each has an incentive to confess regardless of what the other does \u2014 so both confess and both do worse. The dilemma is that individual rationality leads to a collectively bad outcome.",
+       "Cartels are prisoner's dilemmas in business: firms agree to restrict output and keep prices high, sharing monopoly profits \u2014 but each firm can earn even more by secretly cheating and selling extra at the high price. Since every member has the same incentive, cartels are unstable and usually collapse without outside enforcement.",
+       "Repeated games change the logic: when firms meet again and again, the threat of retaliation can sustain cooperation \u2014 'if you undercut me this month, I will undercut you next month.' That is why tacit collusion is common in stable oligopolies, and why antitrust law watches price-fixing, even when it is never written down."
+      ],
+      "example": {
+       "q": "Two gas stations across the street from each other can each charge $3.50 or $3.00 a gallon. If both charge $3.50, each earns $10,000 a month. If one undercuts to $3.00, it earns $15,000 and the other earns $4,000. If both charge $3.00, each earns $7,000. Find the Nash equilibrium and explain the outcome.",
+       "steps": [
+        "Check station A's best response: if B charges $3.50, A earns $10,000 by matching or $15,000 by undercutting \u2014 undercutting is better. If B charges $3.00, A earns $4,000 by staying high or $7,000 by matching low \u2014 matching low is better.",
+        "A's dominant strategy is to charge $3.00 in either case. B faces the identical payoffs, so B's dominant strategy is also $3.00.",
+        "The Nash equilibrium is both charging $3.00, each earning $7,000 \u2014 even though both would earn $10,000 at $3.50. Neither can improve by changing alone: if A raised its price while B stayed at $3.00, A would fall to $4,000.",
+        "This is the prisoner's dilemma: individual incentives push both to undercut, and the joint outcome is worse than cooperation \u2014 which is exactly why consumers benefit from competition between oligopolists.",
+        "Add the repeated-game twist: if the stations expect to face each other for years, one may keep its price at $3.50 and signal that it will match any cut \u2014 the threat of a price war can sustain the higher price, which is why regulators watch for patterns of matched prices."
+       ]
+      },
+      "practice": [
+       {
+        "q": "OPEC members agree to limit oil production to keep prices high. Why do members frequently produce more than their quota, and what does game theory predict will happen?",
+        "a": "Because each member earns more by cheating while the others restrict output \u2014 it sells extra barrels at the high cartel price. Every member has the same incentive, so quotas are routinely broken and the cartel's price power erodes unless the group can punish cheaters."
+       },
+       {
+        "q": "Two rival phone makers each spend heavily on advertising. If neither advertised, both would earn more. Why do both advertise anyway?",
+        "a": "It is a prisoner's dilemma: if one advertises and the other does not, the advertiser steals market share. Each firm's best response is to advertise whatever the rival does, so both advertise and both earn less than if they had cooperated \u2014 but neither can afford to stop unilaterally."
+       }
+      ],
+      "takeaway": "In an oligopoly each firm's best move depends on its rivals, and the prisoner's dilemma explains why cooperation is tempting, cheating is profitable, and cartels usually fall apart."
+     },
+     {
+      "title": "Monopolistic Competition and Advertising",
+      "intro": "Monopolistic competition is the market most consumers actually live in: many firms, but each selling a slightly different product \u2014 restaurants, coffee shops, clothing brands, apps. Each firm has a little monopoly power over its own variety, and none of them is big enough to move the market. This lesson explains product differentiation, why these firms advertise, and why the market gives us enormous variety at a small cost.",
+      "concepts": [
+       "Product differentiation is the defining feature: firms compete by making their product different \u2014 by quality, style, location, branding, or service \u2014 so that some buyers prefer theirs even at a higher price. Differentiation is what gives each firm its downward-sloping demand curve.",
+       "In the short run, a differentiated firm can earn profits, like a mini-monopolist: it sets MR = MC and charges above marginal cost. In the long run, those profits attract entry \u2014 new restaurants open, new brands launch \u2014 and each firm's demand curve shifts left until profits are zero.",
+       "Long-run equilibrium has a quirk: each firm produces less than its efficient scale (excess capacity) because its demand curve is downward-sloping and tangent to average total cost at a point above minimum cost. The economy pays for variety with slightly higher costs per unit \u2014 the price of having fifty kinds of cereal instead of one.",
+       "Advertising is the tool firms use to differentiate and to inform. Informative advertising (prices, features, locations) helps buyers find what they want and can intensify competition. Persuasive advertising (image, status, lifestyle) tries to make demand less elastic so the firm can charge more.",
+       "Brand loyalty is the payoff of successful differentiation: a customer who will pay more for her favorite coffee is a customer the firm can keep. Economists debate whether that loyalty reflects real quality differences or manufactured preference \u2014 but either way, it is the source of the firm's pricing power."
+      ],
+      "example": {
+       "q": "A neighborhood has 20 coffee shops, each slightly different \u2014 one roasts its own beans, one has the best wifi, one is open latest. Each charges $4.50 for a latte that costs $3 to make. Explain the market, the markup, and what happens when three new shops open.",
+       "steps": [
+        "Market structure: monopolistic competition \u2014 many sellers, differentiated products, free entry. Each shop's demand slopes down because some customers prefer its particular mix, but it is elastic because 19 substitutes sit nearby.",
+        "The $1.50 markup: each shop sets MR = MC and charges above marginal cost. The markup is the reward for differentiation \u2014 customers pay extra for the roast, the wifi, or the late hours, and the shop earns a short-run profit.",
+        "Entry: the profit attracts three new shops. Each existing shop loses some customers to the newcomers, so its demand curve shifts left and gets more elastic.",
+        "New equilibrium: entry continues until each shop's demand curve is tangent to its average total cost \u2014 profits fall to zero, but the $4.50 price may stay, because each shop still produces below its efficient scale with its fixed costs (rent, equipment) spread over fewer customers.",
+        "The verdict on variety: the neighborhood pays a bit more per latte than it would with one giant efficient coffee factory \u2014 but it gets twenty different experiences to choose from. That trade-off between cost and variety is the signature of monopolistic competition."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does a monopolistically competitive firm end up with excess capacity in the long run, while a perfectly competitive firm does not?",
+        "a": "Because its demand curve slopes down (its product is differentiated), the tangency with average total cost happens at a quantity below minimum average cost. A competitive firm's flat demand curve is tangent exactly at minimum average cost, so it produces at efficient scale."
+       },
+       {
+        "q": "A toothpaste ad says '9 out of 10 dentists recommend' but names no brand advantage. Is this informative or persuasive advertising, and why does the distinction matter?",
+        "a": "Mostly persuasive \u2014 it creates an impression of quality without giving a verifiable fact about price or performance. The distinction matters because informative advertising helps buyers choose well and sharpens competition, while purely persuasive advertising can soften competition by building loyalty to a name rather than a difference."
+       }
+      ],
+      "takeaway": "Monopolistic competition gives us differentiated products and zero long-run profit, with a small excess-capacity cost \u2014 the price we pay for variety."
+     }
     ]
    },
    {
     "module_title": "Market Failures and the Role of Government",
     "lessons": [
-     "Externalities: Pollution and Public Goods",
-     "Information Problems and Adverse Selection",
-     "Income Distribution and Poverty",
-     "International Trade: Winners and Losers",
-     "Final Project: Analyze a Real Market in the News"
+     {
+      "title": "Externalities: Pollution and Public Goods",
+      "intro": "Markets work well when the buyer and seller bear all the costs and enjoy all the benefits. But pollution harms people who never bought the product, and a lighthouse helps ships that never paid for it. These spillovers \u2014 externalities \u2014 are the main reason markets sometimes fail, and fixing them is the government's oldest economic job. This lesson explains externalities, public goods, and the tools that fix them.",
+      "concepts": [
+       "A negative externality is a cost imposed on a third party: a factory's smoke damages neighbors' health, a loud party keeps the street awake. The market overproduces the good, because the producer counts only its private cost, not the social cost \u2014 the price is too low and the quantity too high.",
+       "A positive externality is a benefit enjoyed by a third party: a neighbor's beautiful garden raises everyone's property values, a vaccinated person protects the unvaccinated. The market underproduces the good, because the buyer counts only the private benefit, not the social benefit.",
+       "Pigouvian taxes and subsidies fix the price: tax the polluter by the amount of the external cost, so its private cost equals the social cost, and output falls to the efficient level. Subsidize the activity with positive spillovers (vaccines, education) so its private benefit rises to match the social benefit.",
+       "The Coase theorem says that when property rights are clear and bargaining is cheap, private parties can negotiate the efficient outcome themselves \u2014 the factory pays the neighbors, or the neighbors pay the factory \u2014 regardless of who holds the right. The catch is transaction costs: with thousands of affected people, bargaining breaks down and government must step in.",
+       "Public goods are non-excludable (you cannot stop people using them) and non-rival (one person's use does not reduce another's): national defense, street lights, clean air. Markets underprovide them because of the free-rider problem \u2014 everyone wants the good, but each person hopes someone else will pay. That is why governments tax and provide them directly."
+      ],
+      "example": {
+       "q": "A paper mill earns $1 million a year dumping waste into a river, and the pollution costs downstream fishermen $600,000 a year in lost catch. A filter would cost the mill $400,000 a year. Use externality logic and the Coase theorem to find the efficient outcome and two ways to reach it.",
+       "steps": [
+        "Social cost: the mill's private profit is $1 million, but society loses $600,000 of fish \u2014 net social gain from polluting is only $400,000. Installing the filter costs $400,000 and saves $600,000 of fish \u2014 a net social gain of $200,000. Efficiency requires the filter.",
+        "The market alone fails: the mill will not pay $400,000 voluntarily, because the fish are not its problem. Its private calculation ignores the fishermen entirely, so pollution continues.",
+        "Coase solution 1 \u2014 fishermen hold the right to clean water: the mill must buy permission to pollute. It will pay up to $400,000 (the filter's cost) rather than install the filter... wait, check: the mill compares $400,000 for the filter against paying the fishermen. If the fishermen demand $600,000 (their loss), the mill installs the $400,000 filter instead. Either way, the fish are saved.",
+        "Coase solution 2 \u2014 the mill holds the right to pollute: the fishermen can pay the mill to install the filter. They will pay up to $600,000 (their loss) and the mill accepts anything above $400,000 (its cost). They settle somewhere in between, and the filter gets installed.",
+        "Both routes reach the same efficient outcome \u2014 the filter \u2014 because the rights are clear and only two parties bargain. With a thousand fishermen, bargaining would collapse, and a Pigouvian tax of $600,000 on the pollution (or a regulation requiring the filter) would be the practical fix."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A beekeeper's bees pollinate a neighboring orchard, raising the orchard's apple harvest. Is this a positive or negative externality, and does the market produce too many or too few bees?",
+        "a": "A positive externality \u2014 the orchard gains a benefit it did not pay for. The market produces too few bees, because the beekeeper counts only honey revenue, not the pollination benefit. A subsidy per hive would move output toward the efficient level."
+       },
+       {
+        "q": "Why can't a private company profitably provide national defense, even though everyone wants it?",
+        "a": "National defense is a public good \u2014 non-excludable and non-rival. A company could not stop non-payers from being protected, so everyone would free-ride and nobody would pay. Only taxation, which everyone must pay, can fund it."
+       }
+      ],
+      "takeaway": "Externalities make private and social costs diverge, so markets overproduce harms and underproduce benefits \u2014 taxes, subsidies, clear property rights, or direct provision can close the gap."
+     },
+     {
+      "title": "Information Problems and Adverse Selection",
+      "intro": "Markets assume buyers and sellers know what they are trading. Often they do not: the seller knows the used car is a lemon, the buyer does not; the insurance company cannot tell the careful driver from the reckless one. When one side knows more, the market can unravel \u2014 good products driven out, good risks driven away. This lesson explains asymmetric information, adverse selection, and moral hazard.",
+      "concepts": [
+       "Asymmetric information means one side of a deal knows more than the other. The informed side can exploit the gap, and the uninformed side, knowing it might be exploited, may refuse to trade at all \u2014 which is how a market can shrink or vanish even when both sides would benefit.",
+       "Adverse selection is the market for lemons: in a used-car market, buyers cannot tell good cars from bad ones, so they will only pay an average price. Owners of good cars refuse to sell at that average price and leave the market, leaving mostly lemons \u2014 which confirms buyers' fears and drives the price down further.",
+       "Signaling is how the informed side proves its quality: a warranty, a degree, a brand reputation. A good car seller offers a warranty because it costs a lemon-seller far more to do so; a degree signals ability because it is harder to earn for a low-ability worker. The signal must be costly to fake, or it proves nothing.",
+       "Screening is how the uninformed side extracts information: an insurer asks for a medical exam, a lender checks a credit score, an employer runs a probation period. Screening works when the test is correlated with the hidden quality and hard to game.",
+       "Moral hazard is the behavior change after a deal is struck: a driver with full insurance drives less carefully, a bank that expects a bailout takes bigger risks. Insurance and guarantees solve one problem (risk) and create another (recklessness), so contracts use deductibles, co-pays, and monitoring to keep incentives aligned."
+      ],
+      "example": {
+       "q": "A health insurer offers one policy at one price to everyone in a town. Healthy people expect $500 a year in medical costs; sick people expect $5,000. Half the town is healthy, half is sick. Trace the adverse-selection spiral.",
+       "steps": [
+        "Average cost: the insurer expects (0.5 x $500) + (0.5 x $5,000) = $2,750 per person, so it charges a premium of about $2,750 to break even.",
+        "Healthy people refuse: a healthy person expects $500 of care but is asked to pay $2,750 \u2014 a terrible deal. The healthy drop out.",
+        "The pool worsens: now only sick people remain, expecting $5,000 each. The insurer must raise the premium to $5,000 to break even.",
+        "Even some sick people may drop out at $5,000, and the market spirals toward covering almost nobody. The healthy \u2014 who most need cheap coverage to stay in \u2014 are the first to leave.",
+        "The fixes: mandate that everyone buy insurance (so the healthy stay in the pool), let insurers charge different prices by risk (screening), or have the government subsidize the healthy. Every real health system uses at least one of these \u2014 the spiral is why."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A car dealer offers a free 2-year warranty on every used car it sells. Why does this help solve the lemons problem, and why wouldn't a seller of bad cars copy it?",
+        "a": "The warranty is a signal: it is cheap for a seller of good cars (few repairs) and expensive for a seller of lemons (constant repairs). A lemon-seller who copied the warranty would lose money on repairs, so the signal is credible \u2014 buyers can trust that a warrantied car is likely a good one."
+       },
+       {
+        "q": "A bank lends to a business, which then takes a wild gamble with the borrowed money. What is this called, and how do lenders protect themselves?",
+        "a": "Moral hazard \u2014 the borrower risks the lender's money because it keeps the upside and the lender bears the downside. Lenders protect themselves with collateral, covenants that restrict the borrower's behavior, staged funding, and monitoring."
+       }
+      ],
+      "takeaway": "When one side knows more, markets can unravel \u2014 adverse selection drives out the good, moral hazard changes behavior after the deal. Signals, screening, and contract design restore trust."
+     },
+     {
+      "title": "Income Distribution and Poverty",
+      "intro": "Markets decide who gets what by willingness to pay, not by need \u2014 and the result can be a distribution that most people find unfair. This lesson explains how income is distributed, how poverty is measured, why inequality has grown, and what governments actually do about it \u2014 and what the trade-offs of each tool are.",
+      "concepts": [
+       "Income distribution is measured with tools like the Lorenz curve (the share of income earned by each share of the population) and the Gini coefficient (0 = perfect equality, 1 = one person has everything). The U.S. Gini for income is around 0.48 \u2014 high for a rich country.",
+       "Poverty is measured in two ways: absolute poverty (income below a fixed line, like the U.S. federal poverty line of about $15,000 for a single person) and relative poverty (income below a fraction of the median, common in Europe). The two measures tell different stories about progress.",
+       "Income depends on human capital (education and skills), wealth (assets that earn returns), luck and family background, and discrimination. Education is the biggest policy lever: the wage gap between college and high-school graduates has roughly doubled since 1980, driven by demand for skilled work.",
+       "Inequality has grown for several reasons: technology rewards high skills, globalization pressures low-skill wages, union membership fell, and top tax rates dropped. Economists disagree about how much each cause matters \u2014 and about how much inequality is a problem versus a price of growth.",
+       "Redistribution tools: progressive income taxes, transfers (Social Security, food assistance, housing support), the Earned Income Tax Credit (which tops up low wages), and a minimum wage. Each has a cost: taxes and transfers can blunt work incentives, and the equity-efficiency trade-off \u2014 how much growth to sacrifice for fairness \u2014 is the central value judgment of public economics."
+      ],
+      "example": {
+       "q": "A country considers two anti-poverty policies: (a) raise the minimum wage from $10 to $15, or (b) expand the Earned Income Tax Credit, topping up low wages with a tax refund. Compare who benefits, who pays, and the side effects.",
+       "steps": [
+        "Minimum wage: the benefit goes to low-wage workers who keep their jobs, and the cost is paid by employers (and by customers through higher prices) \u2014 plus by workers who lose jobs or hours when employers cut back. It helps workers in covered jobs and misses the unemployed entirely.",
+        "EITC: the benefit goes to low-wage workers who work, including those whose employers pay little \u2014 the cost is paid by taxpayers generally, spread across the whole population. It does not cost jobs, because it makes work pay more rather than making hiring cost more.",
+        "Efficiency: the EITC is usually judged more efficient \u2014 it targets low-income households (not teenagers from rich families working a first job, whom the minimum wage also helps) and it encourages work instead of discouraging hiring.",
+        "Politics and precision: the minimum wage is visible and simple, and it is paid by employers rather than the budget, which makes it popular. The EITC is more precise and less costly in jobs, but it requires a tax system to deliver it and is invisible to the public.",
+        "Conclude: economists generally prefer the EITC on efficiency grounds, but the minimum wage survives because it is easy to understand, needs no government spending, and expresses a social norm that work should pay a living wage. The choice is partly economics, partly values."
+       ]
+      },
+      "practice": [
+       {
+        "q": "The Gini coefficient in a country rises from 0.40 to 0.45. What does that mean, and does it prove the poor got poorer?",
+        "a": "It means income became more unequal \u2014 the distribution widened. It does not prove the poor got poorer: the poor could be earning more in absolute terms while the rich earn much more, faster. Inequality and poverty are different measures."
+       },
+       {
+        "q": "Why do economists say a cash transfer is usually better for a poor family than the same amount of money spent on a specific good, like food stamps?",
+        "a": "Because cash lets the family spend on whatever it values most \u2014 rent, medicine, or food \u2014 while in-kind aid forces a particular purchase. Cash respects the family's own priorities; in-kind aid is justified only when society wants to guarantee a specific outcome, like children being fed."
+       }
+      ],
+      "takeaway": "Income distribution is measured by tools like the Gini coefficient, poverty by absolute or relative lines, and redistribution always trades some efficiency for fairness \u2014 the balance is a value choice."
+     },
+     {
+      "title": "International Trade: Winners and Losers",
+      "intro": "Trade between countries follows the same logic as trade between people \u2014 comparative advantage \u2014 but at national scale, with bigger stakes and louder politics. This lesson explains the gains from trade, the instruments governments use to restrict it, and why economists and voters so often disagree about it.",
+      "concepts": [
+       "The gains from trade are the same as in the two-person case, scaled up: each country specializes where its opportunity cost is lowest, total world output rises, and consumers in both countries get cheaper goods and more variety. A country that exports software and imports clothing gets both more cheaply than by making both itself.",
+       "A tariff is a tax on imports. It raises the domestic price, helps domestic producers (who sell more at a higher price), hurts consumers (who pay more and buy less), and raises government revenue \u2014 but the consumer loss exceeds the producer gain plus revenue, so the net effect is a deadweight loss.",
+       "Quotas (limits on import quantities) work like tariffs but without the revenue: the price rises the same way, but the extra profit goes to whoever holds the import licenses, not to the government. Economists generally prefer tariffs to quotas for exactly that reason.",
+       "The politics of protection: the benefits of a tariff are concentrated (a few thousand steelworkers keep their jobs) while the costs are diffused (millions of consumers pay a few dollars more). Concentrated interests organize and lobby; diffused interests do not \u2014 which is why protection persists even when the total cost exceeds the total benefit.",
+       "Adjustment, not autarky: the standard economic answer to trade's losers is not to block trade but to compensate them \u2014 retraining, wage insurance, and relocation help \u2014 while keeping the gains. Trade Adjustment Assistance in the U.S. is the existing version of this idea, though economists broadly agree it has been too small and too slow."
+      ],
+      "example": {
+       "q": "The U.S. imposes a 25% tariff on imported steel. Domestic steel costs $800 a ton; imported steel costs $600 a ton before the tariff. Trace the effects on price, producers, consumers, and total welfare.",
+       "steps": [
+        "Price: the tariff adds $150 (25% of $600) to imported steel, so imports now cost $750. Domestic producers can raise their price toward $750 without losing customers \u2014 the domestic price rises from $600 toward $750.",
+        "Producers gain: U.S. steelmakers sell more steel at a higher price \u2014 their profits and output rise. Some steel jobs are saved.",
+        "Consumers lose: every buyer of steel \u2014 car makers, builders, appliance factories \u2014 pays more, buys less, and passes some of the cost to their own customers. The consumer loss is larger than the producer gain, because some steel is simply not bought at all.",
+        "Government gains revenue: $150 on every ton still imported. But total welfare falls: the consumer loss exceeds producer gain plus revenue, and the gap is deadweight loss \u2014 trades that would have benefited both sides and now do not happen.",
+        "The wider picture: the tariff saves steel jobs but costs jobs in steel-using industries, where higher input prices shrink output. Studies of the 2018 steel tariffs found more jobs lost downstream than saved in steel \u2014 the concentrated gain hid a larger diffused loss."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why do economists prefer tariffs to quotas, even though both restrict trade?",
+        "a": "Because a tariff raises government revenue \u2014 the tax on imports goes to the treasury, where it can fund services or cut other taxes. A quota creates the same price rise, but the extra profit goes to whoever holds the import licenses, a windfall for private license-holders instead of public revenue."
+       },
+       {
+        "q": "A small country opens to free trade and its clothing industry collapses because imports are cheaper. Is the country worse off? What should it do?",
+        "a": "As a whole it is better off \u2014 consumers gain more from cheaper clothing than producers lose, and resources shift to industries where the country has a comparative advantage. The displaced clothing workers are real losers, so the right response is adjustment help (retraining, income support) rather than blocking the trade that benefits everyone else."
+       }
+      ],
+      "takeaway": "Trade raises total welfare through comparative advantage, but tariffs and quotas create deadweight loss \u2014 and protection survives because its benefits are concentrated and its costs are spread thin."
+     },
+     {
+      "title": "Final Project: Analyze a Real Market in the News",
+      "intro": "This is the course's capstone: take everything you have learned and apply it to a real market making headlines right now. You will pick a market, gather the facts, draw the supply and demand picture, identify the market structure and any failures, and write an economic argument with a recommendation. This lesson is the project brief, the method, and the grading rubric \u2014 the work itself is yours.",
+      "concepts": [
+       "Pick a market with a live story: a price that spiked or crashed (eggs, housing, concert tickets, electricity), a policy that changed (a new tax, a rent cap, a tariff), or a firm in the news (a merger, a price-fixing case, a new competitor). The best projects have numbers you can actually find.",
+       "Step 1 \u2014 describe the market: who buys, who sells, what the product is, and what the current price and quantity look like. Use a real source (a news article, a government statistics page, a company report) and cite it.",
+       "Step 2 \u2014 draw the model: sketch the supply and demand curves, mark the equilibrium, and show what shifted and why \u2014 using the shifters from Modules 1 and 2. Name the elasticities that matter and estimate whether demand is elastic or inelastic, with reasons.",
+       "Step 3 \u2014 identify the structure and the failures: is it competitive, a monopoly, an oligopoly, or monopolistic competition? Is there an externality, an information problem, or a distributional concern? Name the market failure precisely, or argue there is none.",
+       "Step 4 \u2014 recommend and defend: propose a policy (or argue for leaving the market alone) and weigh its effects with the tools from Modules 3 and 4 \u2014 who gains, who loses, what the deadweight loss is, and what the equity-efficiency trade-off looks like. A good recommendation names its losers honestly."
+      ],
+      "example": {
+       "q": "Example project sketch: 'Why did egg prices double in 2025?' Walk through the four steps in brief, as a model for your own project.",
+       "steps": [
+        "Step 1 \u2014 facts: U.S. egg prices roughly doubled in early 2025. The driver was avian flu, which killed tens of millions of laying hens. Source: USDA reports and Bureau of Labor Statistics price data.",
+        "Step 2 \u2014 model: the flu is a supply shock \u2014 it shifts the supply curve sharply left (fewer hens, higher cost per egg). Demand for eggs is inelastic in the short run (few substitutes for baking), so the price rises a lot and quantity falls only a little. That is why the price doubled instead of sales collapsing.",
+        "Step 3 \u2014 structure and failures: the egg market is close to competitive (many producers, a homogeneous product), so the price rise is a market outcome, not monopoly power. There is an externality in the background \u2014 disease spreads between farms \u2014 but the price itself is doing its job: rationing a scarce good to those who value it most.",
+        "Step 4 \u2014 recommendation: price controls would create shortages (the rent-control lesson), so the better response is supply-side: vaccination and biosecurity investment, plus targeted help for low-income households facing higher food prices. Name the losers honestly: egg buyers pay more in the short run, and no policy can conjure hens back overnight.",
+        "Your project should follow this shape \u2014 facts first, model second, structure and failures third, recommendation with honest losers last \u2014 on a market you choose."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Your project market is concert tickets, where resale prices are ten times the face value. What is the first question to ask before recommending a policy?",
+        "a": "Whether the face-value price is below equilibrium \u2014 creating a shortage that resellers are arbitraging. If so, the high resale price is the market clearing, and capping resale prices would change who gets tickets (by luck or connections) without creating more of them."
+       },
+       {
+        "q": "A good project recommendation always names its losers. Why is that a requirement, not a courtesy?",
+        "a": "Because every policy creates losers, and hiding them is how bad policy gets passed. Naming them forces an honest cost-benefit comparison \u2014 if the losers' costs outweigh the winners' gains, the policy should not go ahead, and if it should, the losers deserve compensation or at least acknowledgment."
+       }
+      ],
+      "takeaway": "The capstone is economics in action: pick a real market, find the facts, draw the model, name the structure and failures, and recommend a policy that is honest about who gains and who loses."
+     }
     ]
    }
   ],
@@ -12519,7 +13139,7 @@
    "project": true
   },
   "mastery_rubric": "Use supply and demand to explain price changes, compare market structures, and evaluate a real policy or market event with economic reasoning. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-14)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-11-30)"
  },
  "ECON202": {
   "modules": [
