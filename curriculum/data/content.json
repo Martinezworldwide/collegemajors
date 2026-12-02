@@ -11457,41 +11457,661 @@
    {
     "module_title": "Native America and the Colonial World",
     "lessons": [
-     "Indigenous America Before Contact",
-     "European Motives and the Columbian Exchange",
-     "Spanish and French Colonies",
-     "English Colonization: Jamestown and Plymouth",
-     "Slavery and the Colonial Economy"
+     {
+      "title": "Indigenous America Before Contact",
+      "intro": "Long before any European ship reached the Americas, the continents were home to millions of people living in societies as varied as any in the world. From the farming cities of the Mississippi Valley to the fishing villages of the Pacific Northwest, Indigenous peoples had built governments, trade networks, religions, and technologies suited to their lands. This lesson explains who lived in North America before 1492, how they organized their societies, and why that history is the necessary starting point for the story of the United States.",
+      "concepts": [
+       "North America was densely populated before contact: historians estimate 7 to 10 million people lived north of Mexico in 1492, speaking hundreds of languages and belonging to hundreds of distinct nations. There was no single 'Indian' culture \u2014 there were many peoples, as different from one another as Europeans were from one another.",
+       "The Mississippian culture built the largest city north of Mexico at Cahokia, near modern St. Louis, which at its peak around 1200 had 10,000 to 20,000 residents, great earthen mounds, and trade links stretching from the Great Lakes to the Gulf of Mexico. Its decline by 1400, before Europeans arrived, shows that Indigenous history had its own rises and falls.",
+       "In the Southwest, the Ancestral Puebloans built cliff dwellings and great houses at Chaco Canyon, with roads and an astronomical calendar; in the Northeast, the Haudenosaunee (Iroquois) Confederacy bound five nations under the Great Law of Peace, a council system that later fascinated American founders.",
+       "Indigenous economies were adapted to place: maize agriculture in the East and Southwest, salmon fishing and woodworking in the Pacific Northwest, bison hunting on the Great Plains, and extensive trade networks that moved copper, shells, obsidian, and food across thousands of miles.",
+       "Indigenous societies had their own forms of government, law, and diplomacy \u2014 councils, chiefdoms, confederacies, and kinship systems \u2014 and their own histories of migration, war, alliance, and change. The arrival of Europeans did not begin American history; it interrupted and transformed histories already in progress."
+      ],
+      "example": {
+       "q": "A student says, 'Before Columbus, America was an empty wilderness waiting to be settled.' Using Cahokia and the Haudenosaunee Confederacy, explain what is wrong with that claim.",
+       "steps": [
+        "Start with Cahokia: a city of 10,000 to 20,000 people around 1200, with monumental mounds, planned streets, and long-distance trade. A wilderness does not build cities; a complex society does.",
+        "Add the Haudenosaunee Confederacy: five nations (later six) governed by a council under the Great Law of Peace, with a system for resolving disputes and making joint decisions \u2014 a working government, not an absence of one.",
+        "Note the scale: millions of people, hundreds of languages, farming, cities, trade networks, and diplomacy existed across the continent. 'Empty' describes the European imagination of the land, not the land itself.",
+        "Explain the consequence of the error: if you believe the land was empty, colonization looks like settlement of nothing; if you know it was inhabited, colonization becomes conquest, negotiation, and displacement \u2014 a very different story.",
+        "Conclude: the claim confuses 'unknown to Europeans' with 'uninhabited.' America before 1492 was full of peoples with histories of their own, and the United States begins in their world as much as in Europe's."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Name two ways Indigenous societies of North America differed from one another before European contact.",
+        "a": "By region and way of life: the Mississippians built farming cities like Cahokia, while Pacific Northwest peoples built wealth on salmon fishing and woodworking; by government: the Haudenosaunee used a confederacy council, while other peoples used chiefdoms or kinship-based councils. Hundreds of languages and distinct cultures existed."
+       },
+       {
+        "q": "Why do historians say Indigenous history before 1492 had its own 'rises and falls'?",
+        "a": "Because societies like Cahokia rose to great size and then declined centuries before Europeans arrived, showing that Indigenous peoples experienced change, migration, and collapse on their own \u2014 their history was not static, waiting for Europeans to start it."
+       }
+      ],
+      "takeaway": "America was not an empty wilderness in 1492: millions of Indigenous people lived in diverse, organized societies \u2014 cities, confederacies, farms, and trade networks \u2014 with histories of their own."
+     },
+     {
+      "title": "European Motives and the Columbian Exchange",
+      "intro": "In the late 1400s, European ships began crossing the Atlantic in search of wealth, souls, and a sea route to Asia. What they found instead was a new world \u2014 and what followed, the Columbian Exchange, moved people, plants, animals, diseases, and ideas between hemispheres on a scale never seen before. This lesson explains why Europeans sailed, what the exchange carried in both directions, and why disease, not guns, was the most devastating force of conquest.",
+      "concepts": [
+       "Europeans sailed for three overlapping motives, often summed up as 'God, gold, and glory': the search for Asian spices and trade routes after the Ottoman capture of Constantinople in 1453 choked overland routes; the desire for gold and silver; the spread of Christianity; and the prestige of empire for monarchs competing with one another.",
+       "New sailing technology made the voyages possible: the compass, the astrolabe, better maps, and the caravel \u2014 a ship that could sail against the wind \u2014 let Portuguese and Spanish sailors push down the African coast and then across the Atlantic.",
+       "The Columbian Exchange was the transfer of life between the Old World and the New: from the Americas to Europe came maize, potatoes, tomatoes, tobacco, and chocolate; from Europe to the Americas came wheat, sugar, horses, cattle, pigs, and sheep. Maize and potatoes transformed European diets and helped fuel population growth.",
+       "Disease moved in the most destructive direction: smallpox, measles, and influenza, to which Indigenous peoples had no immunity, killed an estimated 50 to 90 percent of the Native population in the century after contact \u2014 a catastrophe that emptied villages, shattered societies, and made conquest far easier than European weapons alone could have.",
+       "The exchange reshaped both worlds: American silver flooded into Europe and China, funding empires and inflation; African labor, enslaved and transported across the Atlantic, became the engine of the new plantation economies; and the global economy that resulted tied four continents together for the first time."
+      ],
+      "example": {
+       "q": "A textbook says the Spanish conquered the Aztec Empire mainly because they had guns and steel. Why is disease a better explanation for the scale of the collapse?",
+       "steps": [
+        "Compare the numbers: Cort\u00e9s landed with about 500 men; the Aztec Empire had millions of subjects and armies in the tens of thousands. Guns and steel alone cannot explain a conquest by a force that small.",
+        "Add the disease timeline: smallpox arrived in Mexico in 1520, during the siege of Tenochtitlan, and killed perhaps a third of the city's population \u2014 including the emperor Cuitlahuac \u2014 while the Spanish, who had childhood immunity, were untouched.",
+        "Note the pattern repeated across the Americas: epidemic after epidemic \u2014 smallpox, measles, typhus \u2014 struck Indigenous societies again and again, each wave killing people who had never been exposed and destroying the leadership, labor, and knowledge a society needed to resist.",
+        "Count the demographic collapse: an estimated 50 to 90 percent of the Indigenous population died in the century after contact. No empire survives losing half its people, whatever its weapons.",
+        "Conclude: European weapons and alliances mattered, but disease did the work of conquest on a scale no army could. The Spanish won a war against an empire that disease had already crippled."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Name one food that traveled from the Americas to Europe and one animal that traveled from Europe to the Americas, and explain why each mattered.",
+        "a": "The potato traveled to Europe, where it became a cheap, calorie-rich staple that fed population growth. The horse traveled to the Americas, where it transformed Plains Indigenous life \u2014 hunting, warfare, and trade \u2014 and reshaped whole cultures within a few generations."
+       },
+       {
+        "q": "Why is the Columbian Exchange called an 'exchange' when its effects were so unequal?",
+        "a": "Because the movement went both ways \u2014 crops, animals, and ideas crossed in both directions and changed both hemispheres. But the human cost was wildly unequal: disease devastated Indigenous peoples while Europeans gained land, wealth, and new foods."
+       }
+      ],
+      "takeaway": "Europeans crossed the Atlantic for wealth, faith, and glory, and the exchange they started moved crops, animals, and silver both ways \u2014 but disease, killing up to 90 percent of Indigenous peoples, was the force that made conquest possible."
+     },
+     {
+      "title": "Spanish and French Colonies",
+      "intro": "Spain and France built the first European empires in North America, but they built them very differently. Spain came for silver and souls, building missions, presidios, and a rigid racial hierarchy across a vast territory. France came for furs, building trading posts and alliances with Indigenous peoples along the St. Lawrence and the Mississippi. This lesson explains how each empire worked, why their colonies looked so different, and what both left behind.",
+      "concepts": [
+       "Spain's empire in the Americas was built on extraction: silver mines at Potos\u00ed and Zacatecas poured wealth into the Spanish crown, and the encomienda system gave Spanish settlers the right to demand labor and tribute from Indigenous peoples \u2014 a system of forced labor that was brutal even by the standards of the time.",
+       "Spanish missions were the other arm of empire: Franciscan and Jesuit missionaries built missions from Florida to California to convert Indigenous peoples, and the mission system became the main Spanish presence in places like Texas, New Mexico, and California, where soldiers were few.",
+       "Spain organized its colonies around a racial hierarchy, the casta system, which ranked people by ancestry \u2014 peninsulares (born in Spain) at the top, then criollos (Spanish-born in the Americas), then mestizos, Indigenous peoples, and enslaved Africans. That hierarchy shaped colonial society for centuries and still echoes in Latin America today.",
+       "France took a different path: with a small population and little interest in farming colonies, the French built their North American empire on the fur trade, sending coureurs de bois and voyageurs deep into the interior and allying with Indigenous nations \u2014 especially the Huron and later the Algonquians \u2014 against the Iroquois and the English.",
+       "The French presence was thin but vast: by the 1700s New France stretched from Quebec down the Mississippi to Louisiana, held together by rivers, trading posts, and alliances rather than by settlers \u2014 which is why, when Britain took Canada in 1763, the French colonial population was only about 70,000 against more than a million British colonists."
+      ],
+      "example": {
+       "q": "Why did the Pueblo Revolt of 1680 succeed in driving the Spanish out of New Mexico \u2014 and why did the Spanish return twelve years later?",
+       "steps": [
+        "Start with the grievance: for eighty years the Spanish in New Mexico had demanded labor and tribute, suppressed Pueblo religion, and punished traditional ceremonies \u2014 the Franciscan missions tried to stamp out Pueblo spiritual life entirely.",
+        "Add the leader: Pop\u00e9, a Pueblo religious leader who had been whipped for practicing his faith, organized a coordinated revolt across the Pueblos in 1680, killing some 400 Spaniards and forcing the survivors to flee south to El Paso.",
+        "Note why it worked: the Pueblos were united, the Spanish were few and far from help, and the revolt was carefully planned \u2014 runners carried knotted cords to coordinate the uprising on the same day across villages many miles apart.",
+        "Explain the return: after Pop\u00e9's death the Pueblos split into factions, and in 1692 Diego de Vargas retook Santa Fe with a mix of force and negotiation, promising the Pueblos more religious tolerance \u2014 a promise the Spanish mostly kept, which is why Pueblo culture survived.",
+        "Conclude: the revolt shows both Indigenous resistance and its limits. The Pueblos won a real victory, but Spain's empire was too large and too determined to be kept out forever; what changed was the terms \u2014 a more negotiated, less coercive Spanish rule."
+       ]
+      },
+      "practice": [
+       {
+        "q": "How did the French approach to Indigenous peoples differ from the Spanish approach, and why?",
+        "a": "The French depended on Indigenous allies and trade partners for the fur trade, so they intermarried, learned languages, and formed military alliances. The Spanish, with mines and missions to staff, imposed forced labor and conversion, and ranked people in a racial hierarchy. France needed partners; Spain needed workers."
+       },
+       {
+        "q": "What was the encomienda system, and who benefited from it?",
+        "a": "It gave Spanish settlers the right to demand labor and tribute from Indigenous communities, in theory in exchange for protection and Christian teaching. In practice the settlers benefited \u2014 getting labor for mines and farms \u2014 while Indigenous peoples were worked brutally, and the system became a byword for exploitation."
+       }
+      ],
+      "takeaway": "Spain built a mining-and-mission empire on forced labor and racial hierarchy; France built a fur-trade empire on alliances \u2014 thin, vast, and dependent on Indigenous partners."
+     },
+     {
+      "title": "English Colonization: Jamestown and Plymouth",
+      "intro": "England came late to American colonization and nearly failed at it. Jamestown, founded in 1607, lost most of its settlers in its first years; Plymouth, founded in 1620, survived only with Indigenous help. Yet the English colonies grew into something different from Spain's or France's \u2014 settler societies of families, farms, and eventually self-government. This lesson explains how the two first English colonies survived and what made English colonization distinct.",
+      "concepts": [
+       "Jamestown was a business venture: the Virginia Company of London sent settlers to find gold and a route to Asia, and they chose a swampy, mosquito-ridden site for defense. The 'starving time' of 1609\u20131610 killed most of the colonists, and the colony survived only when John Rolfe's tobacco made Virginia profitable and the company began granting land to attract settlers.",
+       "Tobacco changed Virginia completely: it gave the colony a cash crop that sold in England, but it demanded huge amounts of land and labor, which pushed the colony toward indentured servants and then enslaved Africans, and toward constant expansion into Indigenous land.",
+       "Plymouth was a religious venture: the Pilgrims \u2014 English Separatists who had fled to Holland \u2014 crossed on the Mayflower in 1620 seeking a place to worship as they chose. They signed the Mayflower Compact, an agreement to govern themselves, before landing \u2014 an early seed of American self-government.",
+       "Plymouth survived because of Indigenous help: Squanto (Tisquantum), a Patuxet man who had learned English after being kidnapped to Europe, taught the settlers to plant maize and fish, and Massasoit, leader of the Wampanoag, allied with them. Without that help the colony would likely have starved.",
+       "English colonization differed from Spanish and French in one decisive way: it was a settler colonization. England sent families who came to stay, farm, and build towns, and the colonies grew by immigration and natural increase until they dwarfed the French and Spanish populations in North America."
+      ],
+      "example": {
+       "q": "Jamestown nearly died in 1609\u20131610, yet by 1700 Virginia was England's richest American colony. What changed?",
+       "steps": [
+        "Start with the failure: the first settlers were mostly gentlemen and soldiers, not farmers; they searched for gold instead of growing food, and disease and hunger killed most of them in the 'starving time.'",
+        "Add the crop: John Rolfe's experiments with a sweeter tobacco strain produced a leaf English smokers wanted. By the 1620s tobacco was Virginia's export, and the colony finally had something to sell.",
+        "Add the land policy: the headright system gave 50 acres to anyone who paid for a settler's passage, which attracted immigrants and pushed settlement outward \u2014 and made labor, not land, the scarce resource.",
+        "Add the labor solution: first indentured servants, then \u2014 after Bacon's Rebellion in 1676 showed the danger of a large class of freed, landless men \u2014 enslaved Africans, whose numbers grew steadily through the century.",
+        "Conclude: tobacco made the colony pay, land grants made it grow, and enslaved labor made it rich \u2014 but at the cost of building Virginia's prosperity on slavery and on land taken from Indigenous peoples."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is the Mayflower Compact historically important even though it was a short, practical agreement?",
+        "a": "Because the settlers agreed to form a government by their own consent and to obey laws they made together \u2014 an early statement of self-government and the consent of the governed, ideas that later became central to American political thought."
+       },
+       {
+        "q": "What role did Indigenous peoples play in Plymouth's survival?",
+        "a": "A decisive one: Squanto taught the settlers to grow maize and where to fish, and Massasoit's Wampanoag alliance protected them and traded with them. Without that help the colony, like Jamestown, might have starved in its first winter."
+       }
+      ],
+      "takeaway": "Jamestown survived through tobacco and land; Plymouth survived through faith, self-government, and Indigenous help \u2014 and together they began England's settler colonies, which grew to dominate North America."
+     },
+     {
+      "title": "Slavery and the Colonial Economy",
+      "intro": "By 1700, slavery was becoming the foundation of the colonial economy in the South \u2014 and a presence in the North as well. It did not arrive all at once: the first Africans in Virginia in 1619 were treated much like indentured servants, and it took decades of laws to build the system of lifelong, hereditary, race-based slavery that defined American history. This lesson explains how that system was built, how the colonial economy depended on it, and how enslaved people resisted.",
+      "concepts": [
+       "Slavery grew out of a labor shortage: tobacco and rice planters needed workers, and indentured servants from England were expensive, served only a few years, and \u2014 after Bacon's Rebellion \u2014 were seen as dangerous when freed. Enslaved Africans, by contrast, could be held for life, and their children inherited their status.",
+       "The law made slavery racial and hereditary: Virginia's slave codes of the 1660s and 1705 declared that the child of an enslaved mother was enslaved for life, that conversion to Christianity did not free a person, and that enslaved people had almost no legal rights \u2014 turning a labor practice into a permanent caste.",
+       "The colonial economy ran on enslaved labor in different ways by region: tobacco in Virginia and Maryland, rice in South Carolina (where enslaved Africans brought knowledge of rice farming), and in the North, enslaved people worked as dockworkers, artisans, and domestic servants \u2014 slavery was a national institution, not only a Southern one.",
+       "The Middle Passage was the brutal heart of the system: millions of Africans were captured, marched to the coast, packed into slave ships where 10 to 20 percent died on the voyage, and sold in the Americas. The transatlantic slave trade made fortunes for merchants in Liverpool, Newport, and Charleston.",
+       "Enslaved people resisted constantly: they slowed work, broke tools, ran away, kept African traditions alive in music, religion, and family, and sometimes rebelled \u2014 as in the Stono Rebellion of 1739 in South Carolina, where enslaved people rose up, killed more than twenty whites, and were crushed, after which South Carolina tightened its slave code further."
+      ],
+      "example": {
+       "q": "In 1619 the first Africans arrived in Virginia and some later became free landowners. By 1705 Virginia law said their children were enslaved for life. What changed between those dates, and why?",
+       "steps": [
+        "Start with 1619: the first Africans were treated roughly like indentured servants \u2014 some served terms and were freed, and a few, like Anthony Johnson, became landowners and even held servants themselves.",
+        "Add the labor demand: tobacco boomed, and planters wanted a workforce that would not leave after four to seven years. Indentured servants left; enslaved workers did not.",
+        "Add the political fear: Bacon's Rebellion in 1676 was led by freed indentured servants. Virginia's elite learned that a large class of poor, armed, landless white men was dangerous \u2014 and that dividing laborers by race could prevent poor whites and enslaved Blacks from uniting again.",
+        "Add the laws: the slave codes of the 1660s declared slavery hereditary through the mother, and the 1705 code gathered these into a full legal system \u2014 enslaved people could not own property, testify against whites, or move freely. Status became fixed by birth and by race.",
+        "Conclude: slavery was not inevitable from the first arrival \u2014 it was built, law by law, because it solved the planters' labor problem and the elite's political problem. That is why historians say race and slavery were constructed, not natural."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why did South Carolina planters depend on enslaved Africans' knowledge, not just their labor?",
+        "a": "Because rice farming \u2014 dikes, flooding, and cultivation \u2014 was a West African skill. Enslaved Africans brought the expertise that made the Lowcountry rice economy work, and planters relied on it even while they denied the people who held it any freedom."
+       },
+       {
+        "q": "How did enslaved people resist even when open rebellion was nearly impossible?",
+        "a": "Through everyday resistance \u2014 working slowly, breaking tools, feigning illness \u2014 and through preserving family, religion, music, and African traditions; by running away; and occasionally through revolt, like the Stono Rebellion of 1739."
+       }
+      ],
+      "takeaway": "Slavery was built law by law in the 1600s \u2014 hereditary, racial, lifelong \u2014 because planters wanted permanent labor and elites wanted divided workers; it became the foundation of the colonial economy."
+     }
     ]
    },
    {
     "module_title": "Revolution and the New Republic",
     "lessons": [
-     "Causes of the American Revolution",
-     "The War and the Declaration",
-     "The Constitution: Compromise and Conflict",
-     "Federalists and Anti-Federalists",
-     "The Early Republic: Washington to Jefferson"
+     {
+      "title": "Causes of the American Revolution",
+      "intro": "The American Revolution did not begin with a single shot or a single tax. It grew out of a decade of arguments about who had the right to govern the colonies \u2014 arguments that turned a loyal British population into revolutionaries between 1763 and 1775. This lesson explains the taxes, the protests, and the ideas that made independence thinkable.",
+      "concepts": [
+       "The turning point was the French and Indian War (1754\u20131763): Britain won Canada and the Ohio Valley but ran up a huge war debt, and Parliament decided the colonies \u2014 which had benefited from the war \u2014 should help pay for their own defense through taxes.",
+       "The new taxes hit a nerve because of representation: the Stamp Act of 1765 taxed printed paper in the colonies, and colonists argued that Parliament could not tax people who had no representatives in it \u2014 'no taxation without representation.' The Stamp Act Congress and boycotts forced its repeal.",
+       "Parliament kept asserting its authority: the Townshend Acts taxed imported goods, the Tea Act of 1773 gave the East India Company a monopoly that undercut colonial merchants, and the Boston Tea Party answered by dumping 342 chests of tea into the harbor. Parliament's response \u2014 the Coercive (Intolerable) Acts \u2014 closed Boston's port and restricted Massachusetts self-government.",
+       "Colonial resistance was organized, not spontaneous: the Sons of Liberty, Committees of Correspondence, and the First Continental Congress (1774) coordinated boycotts and shared information across colonies, turning thirteen separate disputes into one American cause.",
+       "Ideas mattered as much as taxes: Enlightenment thinkers like John Locke argued that government rests on the consent of the governed and that people have natural rights to life, liberty, and property; Thomas Paine's pamphlet Common Sense (1776) made the case for independence in plain language that ordinary people could read."
+      ],
+      "example": {
+       "q": "The Stamp Act was repealed in 1766, yet ten years later the colonies declared independence. If the tax was gone, why did the crisis continue?",
+       "steps": [
+        "Note what Parliament said when it repealed the Stamp Act: the Declaratory Act of 1766 claimed Parliament had the right to legislate for the colonies 'in all cases whatsoever.' The tax was gone; the claim of power was not.",
+        "Add the pattern: every repeal was followed by a new assertion \u2014 the Townshend Acts, the Tea Act \u2014 so colonists concluded Parliament would keep trying until the principle was settled, not the tax.",
+        "Add the enforcement: British troops in Boston, the Coercive Acts closing the port, and the suspension of Massachusetts' charter made the abstract question of authority feel like a military occupation.",
+        "Add the organization: the First Continental Congress and the Committees of Correspondence turned each new act into a shared grievance across all thirteen colonies, so a Boston problem became an American problem.",
+        "Conclude: the crisis was never really about the money \u2014 the Stamp Act raised little. It was about who governed: Parliament claiming unlimited authority, colonists claiming rights as Englishmen. That question had no compromise, which is why repeal did not end it."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What did 'no taxation without representation' actually mean to the colonists?",
+        "a": "That only a legislature in which they were represented \u2014 their own colonial assemblies \u2014 could tax them. Parliament, in which no colonist sat, had no right to take their property by taxing it. It was a claim about consent, not about the size of the tax."
+       },
+       {
+        "q": "How did the Boston Tea Party lead to war?",
+        "a": "Parliament answered the tea dumping with the Coercive Acts, closing Boston's port and curtailing Massachusetts self-government. Other colonies saw this as an attack on all of them, and the First Continental Congress organized a united boycott \u2014 the step from protest to coordinated resistance that led to Lexington and Concord."
+       }
+      ],
+      "takeaway": "The Revolution grew from a question of authority, not a tax bill: Parliament claimed power over the colonies 'in all cases whatsoever,' and colonists answered that government needs the consent of the governed."
+     },
+     {
+      "title": "The War and the Declaration",
+      "intro": "The war began before anyone declared independence. At Lexington and Concord in April 1775, British troops marched to seize colonial weapons and were fired on by armed farmers; by the time the Second Continental Congress met, a war was already underway. This lesson explains how a rebellion became a revolution, why the Declaration of Independence said what it said, and how an unlikely army won.",
+      "concepts": [
+       "The war's first year was a near-disaster for the Americans: the Battle of Bunker Hill (June 1775) showed colonial militia could stand against regulars but cost them dearly, and the invasion of Canada failed. George Washington, appointed commander in 1775, spent the war holding a fragile army together more than winning battles.",
+       "The turning point was Saratoga (1777): the American victory convinced France to ally with the United States, bringing money, ships, and troops \u2014 and turning a colonial rebellion into a world war that stretched Britain across the globe.",
+       "The war was also a civil war: roughly a fifth of the colonists remained Loyalists, and the fighting in the South \u2014 and against Indigenous allies of Britain \u2014 was bitter and personal, with neighbors fighting neighbors and whole communities torn apart.",
+       "The Declaration of Independence (July 4, 1776), written mainly by Thomas Jefferson, did three things: it listed grievances against King George III, it asserted that all men are created equal with unalienable rights to life, liberty, and the pursuit of happiness, and it claimed that governments derive their power from the consent of the governed.",
+       "The war ended at Yorktown (1781), where Washington's army and a French fleet trapped Lord Cornwallis's army; the Treaty of Paris (1783) recognized American independence and gave the United States the land to the Mississippi. The victory owed as much to French help, British overextension, and Washington's persistence as to any single battle."
+      ],
+      "example": {
+       "q": "The Declaration says 'all men are created equal,' yet it was written in a country where slavery was legal. How should a historian handle that contradiction?",
+       "steps": [
+        "Start with the words themselves: the Declaration's claim of equality and unalienable rights was universal in language \u2014 it did not say 'all white men' or 'all free men.'",
+        "Add the author's own draft: Jefferson's original draft blamed the king for the slave trade, but the Continental Congress cut that passage out to keep the Southern colonies in the union \u2014 the contradiction was noticed and deliberately set aside.",
+        "Add the immediate effect: the words were used at once by people the founders had not meant to include \u2014 enslaved people petitioned for freedom citing the Declaration, and Northern states began gradual emancipation in the 1780s.",
+        "Add the long view: abolitionists, women's suffragists, and civil rights leaders all returned to the Declaration's words to argue that the promise had not been kept \u2014 the document became a weapon against the very system its signers tolerated.",
+        "Conclude: the contradiction is not a reason to dismiss the Declaration or to excuse slavery. It is the central tension of American history \u2014 a universal promise made by men who did not live up to it, which later generations used to demand that the promise be kept."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why was the Battle of Saratoga more important diplomatically than militarily?",
+        "a": "Because it convinced France that the Americans could win, so France signed an alliance and sent money, ships, and troops. Without French help the war would likely have been lost; Saratoga turned a rebellion into a war Britain could not win alone."
+       },
+       {
+        "q": "What did the Treaty of Paris (1783) actually give the United States?",
+        "a": "Recognition of independence, the territory between the Atlantic and the Mississippi River, and fishing rights off Newfoundland. Britain kept Canada, and the treaty left Indigenous peoples \u2014 who had fought on both sides \u2014 with no protections at all."
+       }
+      ],
+      "takeaway": "A rebellion became a revolution at Saratoga and Yorktown, and the Declaration's promise \u2014 that all are created equal with rights no government may take \u2014 outlived the men who wrote it and became the standard later generations used to judge them."
+     },
+     {
+      "title": "The Constitution: Compromise and Conflict",
+      "intro": "The Articles of Confederation, America's first constitution, gave the national government almost no power \u2014 it could not tax, could not regulate trade, and could not enforce its own laws. By 1787, the founders gathered in Philadelphia to fix it and instead wrote a new Constitution, built on a series of hard compromises. This lesson explains what was broken, what the Convention built, and what it left out.",
+      "concepts": [
+       "The Articles failed in practice: after the war, states printed their own money, taxed each other's goods, and refused to pay the national debt, while Shays' Rebellion in Massachusetts (1786\u201387) showed the government could not even put down an armed uprising. The founders concluded a stronger national government was needed.",
+       "The Great Compromise settled the fight over representation: large states wanted representation by population (the Virginia Plan), small states wanted equal representation (the New Jersey Plan), and the compromise gave the House seats by population and the Senate two seats per state \u2014 a structure that still shapes American politics.",
+       "The Three-Fifths Compromise counted each enslaved person as three-fifths of a person for representation and taxation. It gave slave states extra seats in the House, entrenched slavery in the new government, and was one of the Constitution's deepest moral compromises \u2014 it was about power, not about anyone's humanity.",
+       "The Constitution built a federal system with separated powers: a Congress to make laws, a President to execute them, and courts to interpret them, each checking the others, with powers divided between the national government and the states. The system was designed to prevent any one person or faction from taking over.",
+       "What the Constitution left out mattered as much as what it included: it said nothing about political parties, nothing about who could vote (leaving that to the states, which mostly limited it to white male property owners), and \u2014 until the Bill of Rights was added in 1791 \u2014 nothing explicit about individual rights."
+      ],
+      "example": {
+       "q": "Why did the Constitutional Convention agree to count enslaved people as three-fifths of a person, and who gained from the deal?",
+       "steps": [
+        "Start with the stakes: representation in the House \u2014 and therefore power \u2014 depended on population, so the South wanted enslaved people counted fully, while the North, which had few enslaved people, wanted them not counted at all.",
+        "Add the tax side: representation was tied to direct taxation, so the South wanted enslaved people counted for seats but not for taxes, and the North wanted the reverse \u2014 each side's position flipped depending on whether counting helped or hurt it.",
+        "Add the bargain: three-fifths was the split \u2014 enslaved people counted as 60 percent of a person for both representation and taxation. It was a number chosen to get the deal done, not a judgment about anyone's worth.",
+        "Count the gain: the South got roughly a dozen extra House seats and extra votes in the Electoral College for decades, giving slave states political power far beyond their free population \u2014 power they used to protect slavery.",
+        "Conclude: the compromise shows what the Constitution was \u2014 a political bargain that bought union at the price of entrenching slavery. The founders knew the contradiction and postponed it; the Civil War was the price of that postponement."
+       ]
+      },
+      "practice": [
+       {
+        "q": "How did the Great Compromise shape the structure of Congress?",
+        "a": "It created a bicameral legislature: the House of Representatives, with seats apportioned by population, and the Senate, with two seats per state regardless of size. Big states got their way in the House, small states in the Senate \u2014 and every bill must pass both."
+       },
+       {
+        "q": "Why did the founders leave voting qualifications to the states?",
+        "a": "Because the states had very different rules \u2014 some required property, some did not \u2014 and the Convention could not agree on a national standard without losing support. The result was that voting stayed narrow for decades, mostly limited to white male property owners."
+       }
+      ],
+      "takeaway": "The Constitution replaced a government too weak to govern with a federal system of separated powers \u2014 but it was built on compromises, above all the Three-Fifths Compromise, that bought union by entrenching slavery."
+     },
+     {
+      "title": "Federalists and Anti-Federalists",
+      "intro": "The Constitution was not adopted by acclamation \u2014 it was fought over, state by state, in the first great American political debate. Federalists argued the new government was necessary and safe; Anti-Federalists warned it would swallow the states and crush liberty. This lesson explains both sides, the Bill of Rights that settled the fight, and the party system that grew out of it.",
+      "concepts": [
+       "The Federalists \u2014 Madison, Hamilton, and Jay, writing as 'Publius' in The Federalist Papers \u2014 argued that a large republic could control factions, that separated powers and checks would prevent tyranny, and that the Articles had proven a weak government was more dangerous than a strong one.",
+       "The Anti-Federalists \u2014 including Patrick Henry, George Mason, and the 'Brutus' essayists \u2014 argued that a distant national government would be unaccountable, that the Constitution gave the President king-like powers, and that without a bill of rights the government could crush the very liberties the Revolution had been fought for.",
+       "The Bill of Rights was the price of ratification: to win over skeptical states, Federalists promised to add amendments protecting speech, religion, press, assembly, arms, trial by jury, and other rights, and limiting the government to its listed powers. The first ten amendments were ratified in 1791.",
+       "The debate did not end with ratification \u2014 it became the party system: Hamilton's Federalists favored a strong national government, a national bank, and trade with Britain, while Jefferson's Democratic-Republicans favored states' rights, farmers over merchants, and sympathy with revolutionary France.",
+       "The election of 1800 proved the system could work: Jefferson defeated the sitting president, John Adams, and power changed hands peacefully between rival parties \u2014 something almost unheard of in the world at the time, and the first test that the republic could survive its own disagreements."
+      ],
+      "example": {
+       "q": "The Anti-Federalists lost the ratification fight, yet historians say they won the argument in the long run. How?",
+       "steps": [
+        "Start with what they got: the Bill of Rights. The Anti-Federalists' central demand \u2014 explicit protections for individual liberty \u2014 was added as the first ten amendments, and it is the part of the Constitution Americans quote most today.",
+        "Add their ideas: their warnings about a distant government, the need for limits on power, and the importance of local self-government became core American political language, picked up by Jefferson's party and echoed ever since.",
+        "Add their party: the Democratic-Republicans, Jefferson's party, carried Anti-Federalist suspicion of centralized power into government \u2014 and won the election of 1800 on it.",
+        "Add the irony: the Federalists, who built the strong national government, faded as a party within a generation, while the Anti-Federalists' ideas \u2014 rights, limits, local control \u2014 stayed at the center of American politics.",
+        "Conclude: losing a vote is not the same as losing the argument. The Anti-Federalists lost ratification but shaped what the Constitution meant, because the Bill of Rights they forced into existence became its most beloved part."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What was the Federalists' strongest argument for a large republic?",
+        "a": "From Federalist No. 10: in a large republic, there are so many different interests and factions that no single one can dominate, and representatives filter popular passions. A small republic, Madison argued, is easier for one faction to capture \u2014 bigness protects liberty."
+       },
+       {
+        "q": "Why is the election of 1800 called the 'Revolution of 1800'?",
+        "a": "Because power passed peacefully from one party to its rival \u2014 Federalists to Democratic-Republicans \u2014 through an election, not a coup or a war. It proved the republic could survive a change of government, which was the great untested question of the new Constitution."
+       }
+      ],
+      "takeaway": "The ratification debate split Americans into Federalists and Anti-Federalists; the Bill of Rights settled it, and their argument \u2014 strong national government versus local liberty \u2014 became the party system itself."
+     },
+     {
+      "title": "The Early Republic: Washington to Jefferson",
+      "intro": "The first decades under the Constitution were an experiment with no instruction manual. Washington had to invent the presidency, Hamilton had to invent the Treasury, and Jefferson had to decide whether a president could buy Louisiana without asking anyone. This lesson explains how the early republic built its institutions, survived its first crises, and doubled its size.",
+      "concepts": [
+       "Washington set the precedents: he created the Cabinet, stayed neutral in the war between Britain and revolutionary France, gave a Farewell Address warning against permanent foreign alliances and political parties, and \u2014 most importantly \u2014 stepped down after two terms, establishing that presidents leave office.",
+       "Hamilton built the financial system: he had the federal government assume state debts, created the Bank of the United States, and imposed taxes including the whiskey tax \u2014 which provoked the Whiskey Rebellion of 1794, crushed by federal troops, proving the new government could enforce its laws.",
+       "The Alien and Sedition Acts (1798) tested the limits of liberty: the Federalists, fearing war with France, jailed newspaper editors who criticized the president. Jefferson and Madison answered with the Virginia and Kentucky Resolutions, arguing states could judge federal overreach \u2014 an idea that later fed nullification and secession.",
+       "The Louisiana Purchase (1803) doubled the country overnight: Jefferson, who believed in strict limits on federal power, bought 828,000 square miles from Napoleon for $15 million without a clear constitutional warrant \u2014 and then sent Lewis and Clark to explore it, opening the West to American expansion.",
+       "The War of 1812 was the republic's second test: fought against Britain over trade and impressment, it produced the burning of Washington, the defense of Fort McHenry (and 'The Star-Spangled Banner'), and Andrew Jackson's victory at New Orleans \u2014 and it ended with the Federalist Party destroyed and a new sense of American nationhood."
+      ],
+      "example": {
+       "q": "Jefferson believed the Constitution should be read strictly and that the federal government should do only what it explicitly authorized. Why did he buy Louisiana anyway?",
+       "steps": [
+        "Start with the opportunity: Napoleon, needing money for war in Europe, offered the entire Louisiana Territory \u2014 828,000 square miles \u2014 for $15 million, about three cents an acre. It was a once-in-a-generation bargain.",
+        "Add the problem: nothing in the Constitution says the president may buy foreign territory. Jefferson himself admitted the purchase went beyond his strict reading, and he drafted an amendment to authorize it \u2014 then never used it.",
+        "Add the politics: waiting for an amendment might have lost the deal, and the Senate ratified the treaty quickly. Jefferson chose the practical gain over his own theory.",
+        "Add the consequence: the purchase doubled the size of the United States, secured the Mississippi River for American trade, and set the stage for a century of westward expansion \u2014 and for the fight over whether slavery would spread into the new lands.",
+        "Conclude: Jefferson's choice shows that presidents govern by circumstance as much as by theory. The Louisiana Purchase was the first great example of the executive power growing because the moment demanded it \u2014 a pattern that would repeat throughout American history."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why was Washington's decision to step down after two terms so important?",
+        "a": "Because there was no law limiting a president to two terms, and a popular general could easily have stayed for life \u2014 as kings and emperors did. By leaving voluntarily, Washington proved the republic was not a monarchy in disguise and set a precedent that lasted until Franklin Roosevelt."
+       },
+       {
+        "q": "What did the Whiskey Rebellion prove about the new federal government?",
+        "a": "That it could enforce its laws: when Pennsylvania farmers refused to pay the whiskey tax, Washington personally led 13,000 troops to put the rebellion down. Unlike under the Articles, the national government now had the power \u2014 and the will \u2014 to act."
+       }
+      ],
+      "takeaway": "The early republic invented itself as it went: Washington set the presidency's precedents, Hamilton built its finances, and Jefferson's Louisiana Purchase doubled the nation \u2014 and showed that presidents act beyond their theories when the moment demands it."
+     }
     ]
    },
    {
     "module_title": "Expansion, Sectionalism and the Civil War",
     "lessons": [
-     "Westward Expansion and Manifest Destiny",
-     "The Market Revolution",
-     "Reform Movements: Abolition, Women's Rights",
-     "The Road to Secession",
-     "The Civil War: Causes, Course, Consequences"
+     {
+      "title": "Westward Expansion and Manifest Destiny",
+      "intro": "By the 1840s, many Americans believed the United States was destined by God to spread across the continent to the Pacific. That idea \u2014 Manifest Destiny \u2014 justified the annexation of Texas, the war with Mexico, and the settlement of Oregon, and it also sharpened the fight over slavery. This lesson explains how the country grew, who paid for that growth, and why expansion nearly tore the nation apart.",
+      "concepts": [
+       "Manifest Destiny was coined by journalist John L. O'Sullivan in 1845, who wrote that it was America's 'manifest destiny to overspread the continent allotted by Providence.' The phrase gave a religious and moral cover to what was also a land grab \u2014 and it was popular because it flattered Americans' sense of their own mission.",
+       "Texas was the first flashpoint: American settlers in Mexican Texas rebelled in 1836, won independence at San Jacinto, and were annexed by the United States in 1845 \u2014 a move Mexico never recognized and that slave-state politicians wanted because Texas would enter as a slave state.",
+       "The Mexican-American War (1846\u20131848) was a war of conquest: the United States invaded Mexico, captured Mexico City, and in the Treaty of Guadalupe Hidalgo took California and the Southwest \u2014 about half of Mexico's territory \u2014 for $15 million. The war was controversial at home, opposed by Whigs like Abraham Lincoln, who called it unjust.",
+       "The Oregon settlement was peaceful by comparison: the 1846 treaty with Britain split the Oregon Country at the 49th parallel, and the Oregon Trail brought thousands of families west in covered wagons \u2014 a migration driven by farmland, gold, and the promise of a fresh start.",
+       "Expansion came at a terrible cost to Indigenous peoples and to Mexico: the Cherokee and other nations had already been forced west on the Trail of Tears in the 1830s, and every new territory raised the same question \u2014 would slavery be allowed there? \u2014 which pushed the country toward civil war."
+      ],
+      "example": {
+       "q": "The Wilmot Proviso (1846) would have banned slavery in any territory taken from Mexico. It never became law, but why did it matter so much?",
+       "steps": [
+        "Start with the question it raised: the war with Mexico was about to add a huge new territory, and Congress had to decide whether slavery could exist there. The Proviso forced every politician to answer.",
+        "Add the vote: it passed the House, where free states had the majority, and failed in the Senate, where slave states could block it. The split was purely sectional \u2014 North versus South \u2014 not by party.",
+        "Add the reaction: Southern politicians called the Proviso an insult and a threat, and began talking about secession if the North tried to fence slavery in. Northern politicians learned that the slavery question could not be avoided.",
+        "Add the pattern: from 1846 on, every territorial question \u2014 the Compromise of 1850, the Kansas-Nebraska Act, Dred Scott \u2014 was the same fight in a new form, and each one made compromise harder.",
+        "Conclude: the Proviso mattered not because it passed but because it exposed the truth \u2014 that expansion and slavery were now one question, and the country had no answer both sides could accept."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What did the Treaty of Guadalupe Hidalgo (1848) give the United States, and what did it cost Mexico?",
+        "a": "It gave the United States California and the Southwest \u2014 about half of Mexico's territory, including modern California, Arizona, New Mexico, Nevada, Utah, and parts of Colorado and Wyoming \u2014 for $15 million. Mexico lost half its land and its northern frontier."
+       },
+       {
+        "q": "How was the Oregon settlement different from the Texas annexation?",
+        "a": "Oregon was settled by treaty with Britain in 1846, splitting the territory peacefully at the 49th parallel. Texas was annexed after a revolt against Mexico and a war, and Mexico never recognized the annexation \u2014 one was diplomacy, the other conquest."
+       }
+      ],
+      "takeaway": "Manifest Destiny gave a holy name to conquest: Texas, Oregon, and the Mexican Cession stretched the United States to the Pacific \u2014 and made the slavery question impossible to avoid."
+     },
+     {
+      "title": "The Market Revolution",
+      "intro": "Between 1800 and 1850, the American economy was transformed. Canals, railroads, and the telegraph tied the country together; factories replaced workshops; and farming became a business. This was the Market Revolution \u2014 and it changed how Americans worked, lived, and thought about themselves. This lesson explains what changed, who benefited, and who was left behind.",
+      "concepts": [
+       "Transportation was the revolution's engine: the Erie Canal (1825) cut the cost of moving goods from the Great Lakes to New York by 90 percent, railroads spread after 1830, and the telegraph (1844) let news and prices travel instantly. Distance, the great fact of American life, began to shrink.",
+       "Factories changed work: in Lowell, Massachusetts, young women from farm families worked in textile mills under strict rules and long hours, and the Lowell girls' strikes of the 1830s were among the first labor protests in America. Work moved from the home and the workshop into the factory, where the boss set the hours and the pace.",
+       "Farming became commercial: the cotton gin (1793) made short-staple cotton profitable, the steel plow and mechanical reaper let farmers work more land, and the Midwest began growing food for Eastern cities while the South grew cotton for British mills \u2014 the regions became economically linked and politically divided.",
+       "The market brought new anxieties: boom and bust cycles, panics in 1819, 1837, and 1857, and a growing gap between rich and poor. The self-sufficient farmer, the old American ideal, was replaced by the farmer who borrowed money, bought tools, and sold crops into a market he could not control.",
+       "The market also changed the family and the town: as production left the home, women's work was redefined as domestic, the middle class grew, and reformers began to worry about the new urban problems \u2014 poverty, drinking, and crime \u2014 that the market economy created."
+      ],
+      "example": {
+       "q": "The Erie Canal was just a ditch 363 miles long. Why do historians call it revolutionary?",
+       "steps": [
+        "Start with the cost: before the canal, moving a ton of freight from Buffalo to New York cost about $100 and took weeks by wagon; after the canal it cost about $10 and took days. A 90 percent cut in transport cost is a revolution in itself.",
+        "Add the direction of trade: the canal linked the Great Lakes to New York, so Midwestern farmers could sell grain in the East and buy Eastern goods \u2014 and New York became the nation's great port, outpacing Boston and Philadelphia.",
+        "Add the towns: canal towns like Rochester and Syracuse boomed, and the canal's success set off a canal-building craze across the country, followed by railroads that did the same thing faster.",
+        "Add the political effect: by tying the West to the East economically, the canal helped hold the Union together \u2014 the Midwest's trade flowed east, not down the Mississippi to New Orleans, which weakened the South's pull on the West.",
+        "Conclude: the canal was revolutionary because it changed the map of American commerce. It made the interior part of one national market, made New York the financial capital, and proved that government-built infrastructure could transform an economy."
+       ]
+      },
+      "practice": [
+       {
+        "q": "How did the cotton gin change the South \u2014 and slavery?",
+        "a": "It made short-staple cotton profitable by cleaning seeds quickly, so cotton spread across the South and demand for enslaved labor exploded. Instead of dying out, as many founders expected, slavery grew \u2014 and with it the political power of the slave states."
+       },
+       {
+        "q": "Who were the Lowell mill girls, and why do they matter?",
+        "a": "Young women from New England farm families who worked in Lowell's textile mills \u2014 the first large-scale factory workforce in America. Their strikes in the 1830s were early labor protests, and their letters and petitions show that factory workers were thinking about their rights from the very start."
+       }
+      ],
+      "takeaway": "Canals, railroads, and factories turned America into one national market \u2014 and the same revolution that made the country richer also made it more unequal and more divided."
+     },
+     {
+      "title": "Reform Movements: Abolition, Women's Rights",
+      "intro": "The 1830s and 1840s saw an explosion of reform: Americans, fired by religious revival and democratic ideals, set out to fix everything \u2014 slavery, drinking, prisons, schools, and the position of women. This lesson explains the Second Great Awakening that fueled reform, the abolition movement, and the women's rights movement that grew out of it.",
+      "concepts": [
+       "The Second Great Awakening (roughly 1800\u20131840) was a wave of religious revivals that taught ordinary people they could choose salvation and perfect society. Its message \u2014 that every person could be saved and that society could be improved \u2014 pushed thousands of Americans into reform work.",
+       "Abolitionism split from gradualism: earlier antislavery work had been cautious, but William Lloyd Garrison's newspaper The Liberator (1831) demanded immediate emancipation, and Frederick Douglass \u2014 who escaped slavery and became the movement's most powerful voice \u2014 argued that enslaved people were not objects of pity but citizens demanding rights.",
+       "The Underground Railroad was a network of safe houses and guides, many of them Black, that helped enslaved people escape to the North and Canada. Harriet Tubman, who escaped herself, returned to the South some thirteen times to lead others out \u2014 and became the railroad's most famous conductor.",
+       "Women's rights grew directly out of abolition: women like Lucretia Mott and Elizabeth Cady Stanton were barred from speaking at an antislavery convention in London in 1840, and in response they organized the Seneca Falls Convention of 1848, which issued a Declaration of Sentiments demanding equality \u2014 including the vote.",
+       "Reform also touched everyday life: temperance crusaders fought alcohol, Dorothea Dix campaigned for the humane treatment of the mentally ill, and Horace Mann pushed for free public schools \u2014 all driven by the belief that a democratic society had to educate and uplift its people."
+      ],
+      "example": {
+       "q": "Frederick Douglass's 1845 Narrative was a bestseller in the North. Why was a first-person account by a formerly enslaved man so powerful \u2014 and so threatening to slaveholders?",
+       "steps": [
+        "Start with the argument slaveholders made: that enslaved people were content, incapable of independence, and better off in slavery. The whole system rested on that claim.",
+        "Add what Douglass did: he wrote his own life in his own words \u2014 his intelligence, his learning to read in secret, his fight with the slave-breaker Covey \u2014 and the book proved the claim false on every page.",
+        "Add the danger: Douglass named names and places, which meant his former owner could try to reclaim him under the law. He had to flee to Britain after publication, and friends bought his freedom before he returned.",
+        "Add the effect: the Narrative let Northern readers hear slavery from inside it, not from a reformer's speech. It made abolition personal, and it made Douglass the movement's most effective speaker.",
+        "Conclude: the book was threatening because it destroyed the story slavery depended on. A man who could write that book could not be called a happy, helpless slave \u2014 and once that story fell, the whole defense of slavery had to be rebuilt."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What did the Seneca Falls Convention demand, and why did it grow out of abolitionism?",
+        "a": "It demanded equality for women, including the right to vote, in the Declaration of Sentiments (1848). It grew out of abolition because women activists, barred from full participation in the antislavery movement, realized they faced their own inequality \u2014 and applied abolition's language of rights to themselves."
+       },
+       {
+        "q": "How did the Second Great Awakening fuel reform movements?",
+        "a": "Its revivals taught that individuals could choose salvation and that society could be perfected, which turned religious energy into reform energy. Believers who felt called to save souls also felt called to end slavery, stop drinking, and build schools."
+       }
+      ],
+      "takeaway": "Religious revival fired a generation of reformers: abolition demanded immediate freedom, the Underground Railroad made it real, and women's rights grew from the same demand that all people hold equal rights."
+     },
+     {
+      "title": "The Road to Secession",
+      "intro": "From 1850 to 1860, the slavery question broke every compromise the country tried. The Compromise of 1850, the Kansas-Nebraska Act, Dred Scott, and John Brown's raid each made the divide wider, until Lincoln's election in 1860 convinced the South that the Union was no longer safe for slavery. This lesson explains how a political problem became a war.",
+      "concepts": [
+       "The Compromise of 1850 tried to settle the territories question: California entered as a free state, the rest of the Mexican Cession would decide by popular sovereignty, the slave trade (not slavery) was banned in Washington, D.C. \u2014 and the Fugitive Slave Act required Northerners to help return escaped enslaved people, which outraged the North and made the compromise feel like a Southern victory.",
+       "The Kansas-Nebraska Act (1854) repealed the Missouri Compromise's ban on slavery north of 36\u00b030' and let settlers vote on slavery \u2014 which led to 'Bleeding Kansas,' as pro- and antislavery settlers rushed in, fought, and killed each other, proving that popular sovereignty could not settle a moral question by vote.",
+       "The Dred Scott decision (1857) made it worse: the Supreme Court ruled that Black people could not be citizens, that Congress could not ban slavery in the territories, and that the Missouri Compromise had been unconstitutional \u2014 which told the North that slavery could spread everywhere and told the South that the Court was on its side.",
+       "John Brown's raid on Harpers Ferry (1859) terrified the South: Brown, a radical abolitionist, tried to seize a federal arsenal and start a slave uprising. He was hanged, but Southerners saw his raid \u2014 and Northern praise for him \u2014 as proof that the North wanted to destroy them.",
+       "Lincoln's election in 1860 was the trigger: he won without a single Southern electoral vote, on a platform of stopping slavery's expansion. South Carolina seceded in December 1860, followed by six more states, and the Confederacy was formed before Lincoln even took office."
+      ],
+      "example": {
+       "q": "The Fugitive Slave Act was part of the Compromise of 1850, which was supposed to calm the country. Why did it do the opposite?",
+       "steps": [
+        "Start with what it required: federal marshals and ordinary citizens in the North had to help capture people accused of being escaped slaves, and the accused had no right to a jury trial or to testify in their own defense.",
+        "Add the enforcement: commissioners were paid $10 for ruling someone a slave and $5 for ruling them free \u2014 an open incentive to send people south \u2014 and free Black people in the North were seized and sold, including Solomon Northup, whose memoir Twelve Years a Slave told the story.",
+        "Add the Northern reaction: states passed 'personal liberty laws' to obstruct the act, crowds rescued captured people, and the act made slavery visible in the North for the first time \u2014 it was no longer a Southern problem but a law Northerners were forced to enforce.",
+        "Add the Southern reaction: when the North resisted, Southerners called it a violation of the Compromise and proof that the North would not keep its bargains \u2014 the same act that angered the North also convinced the South it could not trust the North.",
+        "Conclude: the act failed because it tried to settle a moral conflict with a legal mechanism. It brought slavery into Northern streets and courthouses, radicalized thousands of Northerners, and convinced both sides the other was acting in bad faith."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What was 'Bleeding Kansas,' and what did it prove about popular sovereignty?",
+        "a": "After the Kansas-Nebraska Act let settlers vote on slavery, pro- and antislavery settlers flooded Kansas and fought \u2014 sacking towns, killing settlers, and holding rival governments. It proved that letting a territory vote could not settle slavery: the question was too deep for a ballot, and the result was violence, not a decision."
+       },
+       {
+        "q": "Why did Lincoln's election \u2014 not his policies \u2014 cause secession?",
+        "a": "Lincoln had promised only to stop slavery from expanding, not to end it where it existed. But Southerners believed a Republican president would use federal power against slavery anyway, and that the North's growing population meant the South would never win another national election. Secession was about the future, not about anything Lincoln had done."
+       }
+      ],
+      "takeaway": "Every compromise of the 1850s failed because it tried to settle slavery with a formula; by 1860 the country agreed on nothing \u2014 and Lincoln's election told the South its future in the Union was over."
+     },
+     {
+      "title": "The Civil War: Causes, Course, Consequences",
+      "intro": "The Civil War was the bloodiest war in American history \u2014 more than 600,000 dead \u2014 and it decided the questions the Constitution had postponed: whether the Union could be broken, and whether slavery would survive. This lesson explains why the war was fought, how the North won, and what the war changed forever.",
+      "concepts": [
+       "The war's cause was slavery: the seceding states said so themselves in their declarations \u2014 South Carolina, Mississippi, and others named the protection of slavery as their reason for leaving. States' rights was the argument; slavery was the right being defended.",
+       "The North's advantages were industrial and demographic: it had most of the factories, railroads, and population, plus a navy that blockaded Southern ports. The South's advantages were defensive \u2014 it only had to survive, not conquer \u2014 and its generals, above all Robert E. Lee, won stunning victories early in the war.",
+       "The Emancipation Proclamation (January 1, 1863) changed the war's meaning: Lincoln declared enslaved people in Confederate-held territory free, turning the war from a fight to save the Union into a fight to end slavery \u2014 and allowing nearly 180,000 Black men to enlist in the Union army and navy.",
+       "The turning points came in July 1863: Gettysburg, where Lee's invasion of the North was broken, and Vicksburg, where Grant took the Mississippi River and split the Confederacy. From then on, the North's superior resources ground the South down, and Sherman's march through Georgia in 1864 broke the Confederacy's will and economy.",
+       "The consequences were permanent: slavery was abolished by the 13th Amendment, the Union was preserved, and the federal government emerged far stronger than before \u2014 but at the cost of more than 600,000 lives, a devastated South, and a legacy of bitterness that Reconstruction would have to confront."
+      ],
+      "example": {
+       "q": "Lincoln insisted for two years that the war was about saving the Union, not ending slavery. Why did he change his mind with the Emancipation Proclamation?",
+       "steps": [
+        "Start with the politics of 1861: Lincoln needed the border slave states \u2014 Maryland, Kentucky, Missouri \u2014 to stay in the Union, and they would have left if the war became an abolition crusade. Saving the Union came first.",
+        "Add the military reality: by 1862 the war was going badly, enslaved people were fleeing to Union lines by the thousands, and generals were asking what to do with them. Lincoln realized the Union could not win without striking at slavery, the Confederacy's labor force.",
+        "Add the diplomacy: Britain and France were considering recognizing the Confederacy, and making the war about slavery made it politically impossible for them to support a slaveholding republic.",
+        "Add the timing: Lincoln waited for a Union victory \u2014 Antietam in September 1862 \u2014 so the Proclamation would look like strength, not desperation, and he limited it to Confederate-held territory, where he claimed war powers.",
+        "Conclude: the Proclamation was both moral and strategic. It freed no one on the day it was signed in territory the Union did not hold, but it made abolition the war's purpose, brought Black soldiers into the fight, and ensured that the Union's victory would mean slavery's end."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why did the North win the Civil War despite losing so many early battles?",
+        "a": "It had overwhelming advantages in population, industry, railroads, and money, plus a navy that blockaded the South. Once Grant took command and waged a war of attrition, the North could replace its losses and the South could not \u2014 and the Emancipation Proclamation added Black soldiers and made European intervention impossible."
+       },
+       {
+        "q": "What did the 13th Amendment do, and why was an amendment needed?",
+        "a": "It abolished slavery and involuntary servitude throughout the United States (except as punishment for a crime). An amendment was needed because the Emancipation Proclamation was a wartime measure that freed people only in Confederate territory \u2014 only a constitutional amendment could end slavery everywhere, permanently."
+       }
+      ],
+      "takeaway": "The Civil War was fought over slavery, won by the North's industrial power and the decision to make it a war of emancipation \u2014 and it ended slavery, saved the Union, and left a ruined South to rebuild."
+     }
     ]
    },
    {
     "module_title": "Reconstruction and Its Legacy",
     "lessons": [
-     "Reconstruction Plans and Politics",
-     "The Freedmen's Experience",
-     "The End of Reconstruction and Jim Crow",
-     "The Gilded Age: Industry and Inequality",
-     "Final Essay: What Changed, What Didn't, 1492-1877"
+     {
+      "title": "Reconstruction Plans and Politics",
+      "intro": "When the Civil War ended in 1865, the United States faced a question no country had ever answered: how do you rebuild a nation after a civil war, and what happens to four million newly freed people? Lincoln, Johnson, and Congress gave three different answers, and their fight shaped the next decade. This lesson explains the competing plans and the political war over Reconstruction.",
+      "concepts": [
+       "Lincoln's plan was lenient: his '10 percent plan' offered amnesty to Confederates who swore loyalty, and he wanted the Southern states back in the Union quickly, with freed people given the vote only in limited cases. He was assassinated in April 1865 before he could carry it out.",
+       "Johnson's plan was even more lenient toward white Southerners: Andrew Johnson, who became president after Lincoln's death, pardoned most Confederates, let Southern states write their own new constitutions, and did nothing when those states passed Black Codes restricting freed people's movement, work, and rights.",
+       "Congress's plan \u2014 Radical Reconstruction \u2014 was far tougher: the Republican Congress refused to seat Southern representatives, passed the Civil Rights Act of 1866 and the 14th Amendment (citizenship and equal protection), and in 1867 divided the South into military districts until the states ratified the 14th Amendment and gave Black men the vote.",
+       "The fight between Johnson and Congress was open warfare: Congress passed the Tenure of Office Act to stop Johnson from firing officials, Johnson fired Secretary of War Stanton anyway, and the House impeached him in 1868. The Senate acquitted him by one vote \u2014 the closest a president has ever come to removal.",
+       "The 15th Amendment (1870) completed the constitutional revolution: it forbade denying the vote on account of race. In five years, the Constitution had been rewritten to abolish slavery, guarantee citizenship and equal protection, and protect voting rights \u2014 the most radical change in American history."
+      ],
+      "example": {
+       "q": "The 14th Amendment says no state shall deny any person 'the equal protection of the laws.' Why did Congress think an amendment was necessary, and not just a law?",
+       "steps": [
+        "Start with the Black Codes: after the war, Southern states passed laws that kept freed people from voting, owning land, moving freely, or testifying against whites \u2014 a system that recreated slavery in all but name.",
+        "Add the first attempt: Congress passed the Civil Rights Act of 1866 to strike the Black Codes down, but Johnson vetoed it (Congress overrode him) \u2014 and everyone knew a future Congress could simply repeal a law.",
+        "Add the Court's power: the Supreme Court had already shown in Dred Scott that it could declare laws unconstitutional, so a mere statute was vulnerable. Only a constitutional amendment was beyond the Court's reach.",
+        "Add the politics: the 14th Amendment also punished states that denied the vote by reducing their representation, and it barred former Confederates from office \u2014 it was a weapon, not just a principle.",
+        "Conclude: the amendment was necessary because the problem was constitutional, not just legal. The South had used state law to deny rights, and only a change to the Constitution itself could make those rights permanent \u2014 which is why the 14th Amendment remains the foundation of civil rights law today."
+       ]
+      },
+      "practice": [
+       {
+        "q": "How did Lincoln's, Johnson's, and Congress's Reconstruction plans differ?",
+        "a": "Lincoln wanted quick, lenient readmission with limited Black voting. Johnson pardoned Confederates and let Southern states govern themselves, tolerating the Black Codes. Congress imposed military rule, required the 14th Amendment and Black male suffrage, and used constitutional amendments to make freed people's rights permanent."
+       },
+       {
+        "q": "Why was Johnson impeached, and why did the Senate acquit him?",
+        "a": "He was impeached for violating the Tenure of Office Act by firing Secretary of War Stanton, but the real cause was his obstruction of Reconstruction. The Senate acquitted him by one vote, partly because some senators feared removing a president would make the presidency too weak."
+       }
+      ],
+      "takeaway": "Reconstruction was a fight over who would rebuild the South: Johnson's leniency lost to Congress's radical plan, which rewrote the Constitution with the 13th, 14th, and 15th Amendments."
+     },
+     {
+      "title": "The Freedmen's Experience",
+      "intro": "For four million newly freed people, emancipation was not a gift delivered on a day \u2014 it was a struggle they fought themselves, in the fields, the churches, the schools, and the voting booth. This lesson explains what freedom meant in practice: land, labor, family, education, and politics, and the forces that tried to take them back.",
+      "concepts": [
+       "Land was the great promise and the great disappointment: General Sherman's Field Order No. 15 gave freed families 'forty acres and a mule' on confiscated land in 1865, but Johnson returned the land to its former owners, and most freed people ended up working the same plantations as sharecroppers \u2014 farming someone else's land for a share of the crop, and sinking into debt.",
+       "Sharecropping became a trap: freed families rented land, tools, and seed on credit from the landowner or the local store, and at harvest the debt often ate the whole crop. The system kept Black farmers poor and tied to the land, and by the 1880s most Southern Black farmers were sharecroppers.",
+       "Freedom meant family and faith: freed people searched for family members sold away under slavery, married legally for the first time, and built independent Black churches \u2014 the first institutions they fully controlled \u2014 which became the centers of community life, education, and politics.",
+       "Education was a revolution: freed people built schools with the Freedmen's Bureau and Northern missionaries, and by 1870 more than 150,000 Black children were in school. Black colleges like Howard, Fisk, and Hampton were founded, and literacy \u2014 forbidden under slavery \u2014 became a point of pride and power.",
+       "Politics was real and brief: Black men voted, held office, and shaped Reconstruction governments \u2014 some 2,000 Black men held public office, including 16 in Congress and Hiram Revels, the first Black U.S. senator. Their participation was the most radical democratic experiment in American history, and it was the first thing white supremacists set out to destroy."
+      ],
+      "example": {
+       "q": "A freed family in 1867 has no land, no money, and no tools. The plantation owner offers them a sharecropping contract. Why do they sign it \u2014 and why does it usually leave them poorer?",
+       "steps": [
+        "Start with the choices: without land, the family must work for someone who has it, or starve. The owner offers land, a cabin, tools, and seed \u2014 on credit, to be repaid from the harvest.",
+        "Add the terms: the family gets a share of the crop \u2014 often half \u2014 but the owner sets the prices for the supplies, and the family buys food and goods from the owner's store, also on credit.",
+        "Add the accounting: at harvest, the owner totals the debt \u2014 supplies, rent, interest \u2014 and subtracts it from the family's share. Because the owner controls the books, the debt often equals or exceeds the crop's value.",
+        "Add the law: if the family owes money at the end of the year, they must stay and work it off \u2014 and laws against 'enticement' made it illegal for another employer to hire them away. The debt binds them to the land.",
+        "Conclude: sharecropping was not slavery \u2014 families could not be bought or sold, and they controlled their own households \u2014 but it was designed to keep them poor and dependent. Freedom without land, the freed people learned, was a freedom that could be starved."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why did Black churches matter so much during Reconstruction?",
+        "a": "They were the first institutions freed people fully controlled \u2014 centers for worship, schooling, political organizing, and mutual aid. Denominations like the AME Church spread across the South, and churches produced the leaders, teachers, and voters of Reconstruction."
+       },
+       {
+        "q": "What was the Freedmen's Bureau, and what did it actually accomplish?",
+        "a": "A federal agency (1865\u20131872) that gave food and medical aid, settled labor disputes, helped freed people find family, and built schools \u2014 its greatest lasting success. But it was underfunded, short-lived, and could not deliver the land redistribution freed people needed most."
+       }
+      ],
+      "takeaway": "Freedom was a struggle, not a gift: freed people built churches, schools, and political power from nothing \u2014 and sharecropping, debt, and violence were the tools used to take that freedom back."
+     },
+     {
+      "title": "The End of Reconstruction and Jim Crow",
+      "intro": "Reconstruction ended not with a single decision but with a slow surrender \u2014 violence, court rulings, and political exhaustion that let white supremacists take back the South. By 1877, federal troops were gone, and the system that replaced Reconstruction \u2014 Jim Crow \u2014 would last nearly a century. This lesson explains how Reconstruction was defeated and what took its place.",
+      "concepts": [
+       "Violence was the first weapon: groups like the Ku Klux Klan, founded in 1866, terrorized Black voters, teachers, and officeholders \u2014 burning schools and churches, whipping and murdering activists \u2014 and the federal government, after passing the Enforcement Acts, gradually lost the will to prosecute.",
+       "The Supreme Court helped dismantle Reconstruction: in the Slaughter-House Cases (1873) it narrowed the 14th Amendment, in United States v. Cruikshank (1876) it said the federal government could not prosecute private violence, and in the Civil Rights Cases (1883) it struck down the Civil Rights Act of 1875 \u2014 each ruling pulled federal protection away from Black citizens.",
+       "The Compromise of 1877 ended it formally: after the disputed election of 1876, Republican Rutherford B. Hayes became president in exchange for withdrawing the last federal troops from the South. With the troops gone, the remaining Reconstruction governments collapsed.",
+       "Jim Crow was the system that followed: Southern states passed laws segregating trains, schools, parks, and restaurants, and used poll taxes, literacy tests, and the white primary to strip Black men of the vote \u2014 reducing Black voter registration in some states from over 90 percent to under 5 percent.",
+       "Plessy v. Ferguson (1896) gave Jim Crow the Supreme Court's blessing: the Court ruled that 'separate but equal' facilities were constitutional, and the doctrine held until Brown v. Board of Education in 1954 \u2014 nearly sixty years of legal segregation, built on the ruins of Reconstruction."
+      ],
+      "example": {
+       "q": "The 14th Amendment guarantees equal protection and the 15th protects voting rights. How could Southern states take the vote away from Black men without changing the Constitution?",
+       "steps": [
+        "Start with the trick: the new laws never mentioned race. A poll tax applied to everyone \u2014 but Black sharecroppers were far poorer than white farmers, so the tax fell hardest on them.",
+        "Add the literacy test: voters had to read and explain a passage of the state constitution, but the registrar \u2014 always white \u2014 chose the passage and decided whether the answer was good enough. White applicants got easy passages; Black applicants got impossible ones.",
+        "Add the grandfather clause: the law exempted anyone whose grandfather had voted before 1867 \u2014 which covered nearly all white men and almost no Black men, since Black men had only gained the vote in 1867.",
+        "Add the white primary: the Democratic Party declared itself a private club and barred Black voters from its primaries \u2014 and since the South was one-party Democratic, the primary was the only election that mattered.",
+        "Conclude: the system worked because each piece looked neutral on paper and was enforced with open bias. The amendments were not repealed \u2014 they were evaded, and the Supreme Court, which had gutted federal enforcement, let the evasion stand."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What was the Compromise of 1877, and why is it called a compromise?",
+        "a": "After the disputed 1876 election, Democrats agreed to accept Republican Rutherford B. Hayes as president in exchange for the withdrawal of federal troops from the South and other concessions. It was a bargain between Northern and Southern white politicians \u2014 and Black Southerners, whose protection the troops provided, paid the price."
+       },
+       {
+        "q": "How did Plessy v. Ferguson (1896) shape the next sixty years?",
+        "a": "It ruled that racial segregation was constitutional as long as facilities were 'separate but equal' \u2014 which they almost never were. The ruling legalized Jim Crow segregation in every part of Southern life until Brown v. Board of Education overturned it in 1954."
+       }
+      ],
+      "takeaway": "Reconstruction was defeated by violence, court rulings, and political exhaustion \u2014 and Jim Crow, blessed by Plessy, replaced it for nearly a century."
+     },
+     {
+      "title": "The Gilded Age: Industry and Inequality",
+      "intro": "After Reconstruction, America became an industrial giant \u2014 railroads, steel, oil, and electricity transformed the economy and made fortunes that dwarfed anything before. But the Gilded Age, named by Mark Twain, was gilded, not golden: glittering on the surface, corrupt and unequal underneath. This lesson explains the industrial boom, the robber barons and the reformers, and the labor movement that fought back.",
+      "concepts": [
+       "Railroads were the engine: by 1900, more than 200,000 miles of track tied the country together, and railroad corporations \u2014 the first big businesses \u2014 invented modern management, the stock market, and the holding company. They also received enormous land grants from the government and bribed politicians to keep them.",
+       "Steel and oil made the fortunes: Andrew Carnegie's steel mills used the Bessemer process to make steel cheap, and John D. Rockefeller's Standard Oil controlled 90 percent of American oil refining. Both men were called 'robber barons' for their ruthless tactics \u2014 and later praised as philanthropists for giving their fortunes away.",
+       "The Gilded Age was an age of staggering inequality: the richest 1 percent owned more than half the nation's wealth, while industrial workers labored 12-hour days, six days a week, in dangerous factories and mines. The contrast between the Vanderbilts' mansions and the tenements of New York was the defining image of the era.",
+       "Labor fought back and was crushed: the Great Railroad Strike of 1877, the Haymarket affair of 1886, the Homestead Strike of 1892, and the Pullman Strike of 1894 all ended with federal troops or Pinkerton detectives breaking the strike \u2014 and with workers killed. The labor movement survived, but it took decades to win basic rights.",
+       "Politics was corrupt and competitive: the era's elections had the highest voter turnout in American history, but the parties were machines \u2014 Tammany Hall in New York traded jobs and favors for votes \u2014 and reformers, from the Mugwumps to the Populists, demanded civil service reform, railroad regulation, and an end to the spoils system."
+      ],
+      "example": {
+       "q": "The Homestead Strike of 1892 pitted Carnegie Steel against its own workers. The company won \u2014 so why do historians treat Homestead as a turning point for labor?",
+       "steps": [
+        "Start with the stakes: Carnegie Steel's Homestead mill was the most profitable steel plant in the world, and manager Henry Clay Frick cut wages and locked out the union, hiring 300 Pinkerton detectives to break the strike.",
+        "Add the battle: on July 6, 1892, the Pinkertons arrived by barge and a gunfight left ten dead. The state militia then occupied the town, the strike collapsed, and the union was destroyed.",
+        "Add the irony: Carnegie was in Scotland, publicly praising workers' rights, while Frick did the dirty work \u2014 and the public, which had once admired Carnegie, turned against him.",
+        "Add the pattern: Homestead was one of a series of defeats \u2014 the Great Strike of 1877, Haymarket in 1886, Pullman in 1894 \u2014 that taught labor a hard lesson: the government would use troops against workers, and the courts would side with employers.",
+        "Conclude: Homestead matters not because labor won but because it showed the system's shape. The defeat pushed the labor movement toward political organization \u2014 and toward the reforms of the Progressive Era, when the government finally began regulating business instead of protecting it."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why did Mark Twain call the period the 'Gilded Age' rather than the 'Golden Age'?",
+        "a": "Because gilding is a thin layer of gold over cheap metal: the era looked prosperous and glittering \u2014 mansions, railroads, fortunes \u2014 but underneath was corruption, poverty, and exploitation. The name captures the gap between the surface and the reality."
+       },
+       {
+        "q": "What did the railroads invent besides trains?",
+        "a": "Modern big business itself: the railroad corporations were the first enterprises too large for one owner to run, so they invented professional management, middle managers, cost accounting, the stock market, and the holding company \u2014 the organizational tools of the entire industrial economy."
+       }
+      ],
+      "takeaway": "The Gilded Age built an industrial giant on railroads, steel, and oil \u2014 and on staggering inequality, corrupt politics, and a labor movement that was beaten down but never destroyed."
+     },
+     {
+      "title": "Final Essay: What Changed, What Didn't, 1492-1877",
+      "intro": "This final lesson is not a new topic \u2014 it is a reckoning. From first contact in 1492 to the end of Reconstruction in 1877, America was transformed: a continent of Indigenous nations became a continental republic, slavery rose and fell, and the Constitution was rewritten. Yet much did not change at all. This lesson gives you the framework for the final essay: what changed, what didn't, and how to argue it with evidence.",
+      "concepts": [
+       "What changed most is power: in 1492, power in North America belonged to Indigenous nations; by 1877, it belonged to a federal government that spanned a continent, with an industrial economy, a standing army, and a Constitution that (on paper) promised citizenship to everyone born here. The transfer of power was the story of these four centuries.",
+       "What changed in the economy is scale: from subsistence farming and trade networks to a market economy, then an industrial economy, the United States learned to produce at a scale no earlier society could imagine \u2014 and to move goods, people, and information across a continent.",
+       "What changed in ideas is the promise: the Revolution's claim that all men are created equal, and Reconstruction's amendments, gave Americans a language of rights that later generations \u2014 women, workers, Black Americans \u2014 would use to demand what was promised. The promise outlived the men who made it.",
+       "What did not change is who paid: Indigenous peoples lost land in every century, enslaved people built the wealth they never shared, and the poor \u2014 whether sharecroppers or factory workers \u2014 bore the costs of every boom. Progress and exploitation ran together through the whole period.",
+       "What did not change is the argument: from the Constitutional Convention to the Compromise of 1877, Americans argued about the same questions \u2014 how much power the federal government should have, who counts as a citizen, and whether the promise of equality applies to everyone. The essay's job is to show that the argument never ended; it only changed form."
+      ],
+      "example": {
+       "q": "Your final essay argues: 'By 1877, the United States had changed everything about power and almost nothing about who paid for it.' How do you build that argument in three paragraphs?",
+       "steps": [
+        "Paragraph one \u2014 power changed: trace the transfer from Indigenous nations in 1492, through colonial governments and the Revolution, to a continental federal state by 1877, with the 13th, 14th, and 15th Amendments as the proof that the Constitution itself had been remade.",
+        "Paragraph two \u2014 the payers did not change: show that at each stage, the costs fell on the same groups \u2014 Indigenous peoples losing land to every expansion, enslaved people building the cotton economy, and sharecroppers and factory workers carrying the Gilded Age's growth on their backs.",
+        "Paragraph three \u2014 the argument continued: end by showing that the questions of 1787 \u2014 federal power, citizenship, equality \u2014 were still open in 1877, because Reconstruction's promises were being abandoned even as they were written. The essay's conclusion: the United States remade its institutions but not its bargains, and the next century would be spent keeping \u2014 or breaking \u2014 the promises made in the 1860s.",
+        "Add the evidence rule: every claim needs a specific example \u2014 Cahokia for Indigenous power, the Three-Fifths Compromise for the slavery bargain, the Freedmen's Bureau schools for Black agency, Plessy for the betrayal \u2014 not a general statement.",
+        "Conclude: the strongest essays do not list facts; they argue a thesis with evidence, acknowledge the counterargument (that real progress was made), and answer it (that progress and exploitation were the same story, not two stories)."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Give one example of a promise made in this period that was kept, and one that was broken.",
+        "a": "Kept: the Declaration's promise of equality was used by abolitionists and civil rights leaders to win real change, and the 13th Amendment did end slavery permanently. Broken: the promise of 'forty acres and a mule' was withdrawn, and the 14th and 15th Amendments' guarantees were evaded by Jim Crow for nearly a century."
+       },
+       {
+        "q": "Why is 1877 a good endpoint for this course, even though American history continued?",
+        "a": "Because by 1877 the great questions of the founding era had been decided and then reopened: the Union was saved, slavery was ended, and the Constitution was rewritten \u2014 but Reconstruction was abandoned, so the promises of the 1860s were left unfulfilled. It is the moment where the first American story ends and the second one begins."
+       }
+      ],
+      "takeaway": "From 1492 to 1877, America remade who held power and what the Constitution promised \u2014 but the costs kept falling on the same people, and the argument over equality never ended."
+     }
     ]
    }
   ],
@@ -11502,7 +12122,7 @@
    "project": true
   },
   "mastery_rubric": "Explain major turning points from contact to Reconstruction using primary sources, distinguish causes from triggers, and write a sourced historical argument. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-14)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-12-01)"
  },
  "HIST102": {
   "modules": [
