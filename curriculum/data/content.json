@@ -14615,41 +14615,642 @@
    {
     "module_title": "The Developing Person: Beginnings",
     "lessons": [
-     "Methods for Studying Development",
-     "Prenatal Development and Birth",
-     "Infancy: Sensation, Perception, Attachment",
-     "Theories of Development: Piaget, Vygotsky, Erikson",
-     "Language Development"
+     {
+      "title": "Methods for Studying Development",
+      "intro": "Developmental psychology asks how people change \u2014 and stay the same \u2014 from conception to old age. That question is harder than it looks: you cannot watch one person for eighty years in a single study, and you cannot run experiments on children's lives the way you can on rats in a maze. So developmental researchers have built a toolkit of designs, each with its own strengths and traps. Understanding these methods matters because almost every claim in this course \u2014 about attachment, about adolescence, about aging \u2014 rests on one of them, and knowing how the evidence was gathered tells you how much to trust it.",
+      "concepts": [
+       "Longitudinal design \u2014 the same people are followed and measured repeatedly over months or years. It shows real change within individuals and the order in which changes happen, but it is slow, expensive, and people drop out, which can bias the results.",
+       "Cross-sectional design \u2014 people of different ages are compared at one point in time. It is fast and cheap, but it confuses age effects with cohort effects: a 70-year-old and a 20-year-old differ in life experience and history, not just in age.",
+       "Sequential design \u2014 combines the two: several age groups are followed over time, so researchers can separate age changes from cohort differences. It is the strongest design, and also the most expensive.",
+       "Experiments vs observations \u2014 experiments manipulate a variable to show causation, but in development many variables (age, genes, poverty) cannot be assigned, so researchers often rely on natural experiments and careful observation instead.",
+       "Cross-cultural research \u2014 comparing development across cultures tests whether a pattern is universal or specific to one way of life. A finding that holds in only one culture is not a law of human nature."
+      ],
+      "example": {
+       "q": "A headline says, 'Today's 20-year-olds are more anxious than 20-year-olds were in 1990.' A researcher wants to check this properly. Why is a simple comparison of today's 20-year-olds with today's 60-year-olds NOT the right test, and what design should she use instead?",
+       "steps": [
+        "First, spot the confound: comparing today's 20-year-olds with today's 60-year-olds mixes up age and cohort. The 60-year-olds grew up in a different era \u2014 different technology, economy, and norms \u2014 so any difference could be about when they were born, not how old they are.",
+        "Second, name the design that fits: to compare 20-year-olds across eras, she needs either repeated cross-sectional surveys (measure 20-year-olds in 1990 and again today, with the same anxiety scale) or a sequential design that follows several cohorts over time.",
+        "Third, check the measurement: the anxiety scale must mean the same thing in both eras \u2014 if people today are simply more willing to report anxiety, the scores will rise without any real change in anxiety.",
+        "Conclusion: the right design separates age from cohort, and the right measurement separates real change from changing willingness to report it. Without both, the headline is a guess."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the main advantage of a longitudinal study over a cross-sectional study, and what is its main cost?",
+        "a": "A longitudinal study follows the same people over time, so it shows real change within individuals and the order of changes. Its main costs are time, expense, and participant dropout, which can bias who remains in the study."
+       },
+       {
+        "q": "A study finds that 8-year-olds score higher on a memory test than 5-year-olds. Why can the researcher not conclude that memory improves with age from this result alone?",
+        "a": "Because it is cross-sectional: the two groups are different children from different cohorts, so the difference could reflect cohort differences (schooling, experience) rather than age itself. A longitudinal or sequential design would be needed to show change with age."
+       }
+      ],
+      "takeaway": "Development is studied with longitudinal, cross-sectional, and sequential designs: follow the same people to see change, compare ages to see differences fast, and combine them to separate age from cohort \u2014 and always ask how the evidence was gathered before trusting the claim."
+     },
+     {
+      "title": "Prenatal Development and Birth",
+      "intro": "Human development begins before birth, in a nine-month journey from a single fertilized cell to a newborn with billions of neurons. The prenatal period is divided into three stages \u2014 germinal, embryonic, and fetal \u2014 and each has its own vulnerabilities. The developing organism is protected by the womb, but it is not sealed off from the world: what a pregnant person eats, drinks, breathes, and experiences can reach the fetus, sometimes with lifelong consequences. Understanding prenatal development is the foundation for everything that follows, because the brain and body built in these months are the ones a person carries for life.",
+      "concepts": [
+       "The three stages \u2014 the germinal stage (weeks 1\u20132) is rapid cell division and implantation; the embryonic stage (weeks 3\u20138) is when the major organs and body systems form; the fetal stage (week 9 to birth) is growth, refinement, and brain development.",
+       "Teratogens \u2014 substances or conditions that can harm prenatal development, such as alcohol, tobacco, certain drugs, infections, and severe malnutrition. Their effect depends on timing, dose, and the genetic vulnerability of the fetus.",
+       "Critical periods \u2014 windows when a developing system is most vulnerable to disruption. The same exposure can be harmless at one stage and devastating at another: the embryonic stage, when organs are forming, is the most sensitive.",
+       "Fetal alcohol spectrum disorders \u2014 alcohol crosses the placenta and can cause facial differences, growth problems, and lasting learning and behavior difficulties. There is no known safe amount of alcohol during pregnancy.",
+       "Birth and the newborn \u2014 birth is itself a transition: the baby must breathe, regulate temperature, and feed. Newborn reflexes (rooting, sucking, grasping, Moro) show a nervous system already working, and the Apgar score quickly checks the baby's condition."
+      ],
+      "example": {
+       "q": "A pregnant person takes a medication in week 5 of pregnancy and worries about the baby. Another person takes the same medication in week 30. Why might a doctor be much more concerned about the first case than the second?",
+       "steps": [
+        "First, check the stage: week 5 is in the embryonic stage, when the heart, limbs, eyes, and other major organs are forming from scratch. Week 30 is in the fetal stage, when those structures already exist and are mainly growing.",
+        "Second, apply the critical-period idea: damage during organ formation can change the structure itself \u2014 a heart that forms wrong stays wrong \u2014 while the same exposure later is more likely to affect size or function than structure.",
+        "Third, note that timing is not the whole story: dose, duration, and the specific drug matter too, and the doctor will weigh the risk of the drug against the risk of the untreated condition.",
+        "Conclusion: the same exposure has different consequences at different times, which is why prenatal care asks not just 'what did you take?' but 'when?'"
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is the embryonic stage (weeks 3\u20138) the most vulnerable period for teratogens?",
+        "a": "Because that is when the major organs and body systems are forming; disrupting formation can cause structural defects, while later exposures mainly affect growth and function of structures that already exist."
+       },
+       {
+        "q": "A newborn turns its head and opens its mouth when its cheek is touched. What is this called, and why does it matter?",
+        "a": "It is the rooting reflex. It matters because it helps the newborn find the nipple and feed, and because intact reflexes tell doctors the nervous system is working \u2014 a missing reflex can signal a problem."
+       }
+      ],
+      "takeaway": "Development starts before birth in three stages \u2014 germinal, embryonic, fetal \u2014 and the embryonic stage is the most vulnerable window: what reaches the fetus, and when, can shape the body and brain for life."
+     },
+     {
+      "title": "Infancy: Sensation, Perception, Attachment",
+      "intro": "A newborn arrives with surprisingly capable senses and a brain that is learning at a speed it will never match again. In the first two years, babies go from seeing blurry shapes to recognizing faces, from crying as their only language to first words, and from total dependence to their first steps \u2014 and, just as importantly, they form their first emotional bonds. The most famous of those bonds is attachment: the deep emotional connection between infant and caregiver that Bowlby and Ainsworth showed is as basic a human need as food. How attachment forms, and what it looks like when it goes wrong, shapes how a person approaches relationships for years.",
+      "concepts": [
+       "Newborn senses \u2014 vision is the least developed sense at birth (newborns see best at about 8\u201312 inches, roughly the distance to a caregiver's face), while hearing, smell, and touch are already strong. Babies prefer their mother's voice and the smell of her milk within days.",
+       "Perceptual development \u2014 babies quickly learn to track moving objects, distinguish faces, and judge depth. By a few months they show size constancy and can recognize familiar faces, which is the perceptual groundwork for social life.",
+       "Motor development \u2014 movement follows a predictable sequence (roll over, sit, crawl, stand, walk), driven by brain maturation and practice. The sequence is universal, but the timing varies widely and is not a race.",
+       "Attachment theory \u2014 Bowlby argued that infants are biologically prepared to attach to a caregiver, because a baby who stays close to an adult survives. The attachment system shows in separation anxiety and stranger anxiety, which peak around 8\u201314 months.",
+       "Ainsworth's Strange Situation \u2014 a laboratory procedure that classifies attachment as secure (distressed by separation, comforted on return), avoidant (ignores the caregiver), or resistant/ambivalent (distressed and hard to comfort). Secure attachment, linked to sensitive caregiving, predicts better social and emotional outcomes."
+      ],
+      "example": {
+       "q": "In the Strange Situation, a one-year-old cries when her mother leaves, greets her warmly when she returns, and is quickly comforted. Another child barely reacts when his mother leaves and avoids her when she returns. What attachment style is each showing, and what does research say about what predicts each one?",
+       "steps": [
+        "First, classify: the first child shows secure attachment \u2014 distress at separation plus easy comfort on reunion, which is the pattern of a child who trusts the caregiver will respond.",
+        "Second, classify the second child: minimal reaction to separation and avoidance on reunion is avoidant attachment \u2014 the child has learned that showing distress does not reliably bring comfort, so the child suppresses it.",
+        "Third, connect to caregiving: Ainsworth found secure attachment is most common when caregivers respond sensitively and consistently to the baby's signals; avoidant attachment is linked to caregivers who are rejecting or consistently unresponsive.",
+        "Conclusion: the Strange Situation does not measure how much a child loves the caregiver \u2014 it measures the child's learned expectations about whether the caregiver will be there when needed."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why do newborns see best at about 8\u201312 inches, and why is that distance significant?",
+        "a": "Because their visual system is still immature and can only focus at close range. That distance is roughly the distance to a caregiver's face during feeding, so it helps the baby learn faces and bond early."
+       },
+       {
+        "q": "What is the difference between separation anxiety and stranger anxiety, and when does each typically appear?",
+        "a": "Separation anxiety is distress when a familiar caregiver leaves; stranger anxiety is wariness of unfamiliar people. Both typically emerge around 8\u201314 months, once the baby can tell familiar from unfamiliar faces and has formed an attachment."
+       }
+      ],
+      "takeaway": "Infancy is a race of firsts \u2014 senses sharpen, movement unfolds, and above all the baby forms an attachment: a secure bond built on sensitive, reliable caregiving becomes the template for relationships later on."
+     },
+     {
+      "title": "Theories of Development: Piaget, Vygotsky, Erikson",
+      "intro": "Three theorists dominate how we think about development, and they disagree in useful ways. Piaget saw the child as a little scientist, building understanding stage by stage through exploration. Vygotsky saw the child as an apprentice, learning through social interaction and language with more skilled partners. Erikson saw life as a series of psychosocial crises \u2014 trust, identity, intimacy, generativity \u2014 each of which must be faced at the right age. None of the three is right about everything, but together they give you three different lenses for almost every fact in this course, and the exam will ask you to use all three.",
+      "concepts": [
+       "Piaget's stages \u2014 sensorimotor (0\u20132, learning through senses and action, object permanence), preoperational (2\u20137, symbols and pretend play, but egocentrism and no conservation), concrete operational (7\u201311, logical thinking about concrete things), formal operational (11+, abstract and hypothetical reasoning). Development is driven by assimilation (fitting new experience into old schemas) and accommodation (changing the schema).",
+       "Vygotsky's sociocultural theory \u2014 learning is fundamentally social. The zone of proximal development is the gap between what a child can do alone and what they can do with help; scaffolding is the temporary support a skilled partner provides, withdrawn as the child becomes able. Language, for Vygotsky, is first social, then becomes private speech, then inner thought.",
+       "Erikson's psychosocial stages \u2014 eight crises across the lifespan: trust vs mistrust (infancy), autonomy vs shame (toddlerhood), initiative vs guilt (preschool), industry vs inferiority (school age), identity vs role confusion (adolescence), intimacy vs isolation (young adulthood), generativity vs stagnation (middle adulthood), integrity vs despair (old age). Each stage's outcome shapes the next.",
+       "Stage vs continuous change \u2014 Piaget and Erikson describe development as stages (qualitative jumps), while Vygotsky and modern research emphasize gradual, continuous change. Most developmental scientists now accept both: some abilities change gradually, others shift abruptly.",
+       "What each theory explains best \u2014 Piaget explains how children's thinking changes; Vygotsky explains how culture and teaching accelerate it; Erikson explains how identity and relationships develop across the whole lifespan."
+      ],
+      "example": {
+       "q": "A 4-year-old insists that a tall thin glass holds more juice than a short wide glass, even after watching the same juice poured from one to the other. Explain this with Piaget, and then explain how Vygotsky would approach teaching the child.",
+       "steps": [
+        "First, Piaget's reading: the child is in the preoperational stage and fails conservation \u2014 she centers on one dimension (height) and cannot yet mentally reverse the pouring or consider both height and width at once.",
+        "Second, note the mechanism: the child's schema for 'more' is still tied to how tall the liquid looks. Accommodation \u2014 changing that schema \u2014 takes time and experience, not just being told the answer.",
+        "Third, Vygotsky's approach: the teacher would work inside the zone of proximal development \u2014 pouring the juice back and forth with the child, asking guiding questions, and providing scaffolding (pointing out the width, letting the child pour) until the child can conserve without help.",
+        "Conclusion: Piaget tells you why the child cannot yet do it alone; Vygotsky tells you how a skilled partner can help her get there sooner than she would on her own."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the zone of proximal development, and how does scaffolding work within it?",
+        "a": "The zone of proximal development is the gap between what a learner can do alone and what they can do with help. Scaffolding is the temporary support a more skilled partner provides inside that zone, gradually removed as the learner becomes independent."
+       },
+       {
+        "q": "A teenager is struggling with the question 'Who am I?' Which Erikson stage is this, and what is at stake?",
+        "a": "Identity vs role confusion, the adolescent stage. What is at stake is forming a coherent sense of self \u2014 values, goals, and roles \u2014 rather than drifting into confusion about who one is and what one stands for."
+       }
+      ],
+      "takeaway": "Piaget shows the child building knowledge in stages, Vygotsky shows learning happening with others inside the zone of proximal development, and Erikson maps the psychosocial crises of the whole lifespan \u2014 three lenses, each catching what the others miss."
+     },
+     {
+      "title": "Language Development",
+      "intro": "Language is the most complex thing humans learn, and children learn it with no lessons, no grammar book, and almost no correction \u2014 just by listening and talking. By age five, a typical child commands thousands of words and the grammar of their language, including rules they were never taught. How that happens has been one of psychology's great debates: Chomsky argued for an innate language acquisition device, Skinner argued for learning through reinforcement, and modern research says both are partly right. Whatever the mechanism, language development follows a predictable path, and its milestones are among the most useful things a developmental psychologist can check.",
+      "concepts": [
+       "The milestones \u2014 cooing (2\u20134 months), babbling (6\u201310 months, including sounds from languages the baby never hears), first words (around 12 months), two-word combinations (around 18\u201324 months, telegraphic speech like 'more juice'), and rapid vocabulary growth (the vocabulary spurt) plus grammar by age 3\u20135.",
+       "Phonological development \u2014 babies can distinguish the sounds of every human language at birth, but by about 10\u201312 months they lose the ability to hear contrasts that do not occur in their own language. Babbling narrows to the sounds of the home language.",
+       "Chomsky and the language acquisition device \u2014 Chomsky argued that children learn language too fast, and from too little evidence, for pure learning to explain it. He proposed an innate device that lets children extract the grammar of any language from what they hear.",
+       "Skinner and learning \u2014 Skinner argued language is learned like any other behavior, through imitation and reinforcement. This explains vocabulary learning well, but struggles with the fact that children produce sentences they never heard and make systematic errors (like 'goed' instead of 'went').",
+       "Bilingual development \u2014 children exposed to two languages from birth learn both, with some mixing early on, and show no delay in total language ability. Early bilingualism is linked to advantages in attention and perspective-taking."
+      ],
+      "example": {
+       "q": "A three-year-old says 'I goed to the park' and 'He runned fast.' Her parents correct her every time, but she keeps making the same errors for months. What do these errors reveal about how language is learned?",
+       "steps": [
+        "First, note that the errors are not imitation: the child has never heard an adult say 'goed' or 'runned'. She is creating these forms herself, which means she is applying a rule, not copying a phrase.",
+        "Second, identify the rule: she has learned the regular past-tense rule (add -ed) and is overgeneralizing it to irregular verbs \u2014 overregularization. That shows she has extracted a grammatical pattern from the language she hears.",
+        "Third, explain why correction does not fix it quickly: the child's grammar is developing on its own timetable. Explicit correction has little effect because the child is not learning grammar by memorizing corrections but by building an internal system that will eventually sort regular from irregular verbs.",
+        "Conclusion: the 'mistakes' are evidence of learning, not failure \u2014 a child who says 'goed' understands more grammar than a child who only repeats memorized phrases."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is the fact that babies babble sounds from languages they never hear important evidence in the language debate?",
+        "a": "Because it shows babies start with the capacity to produce the full range of human speech sounds, which then narrows to their own language \u2014 consistent with an innate capacity that experience shapes, rather than pure imitation of what they hear."
+       },
+       {
+        "q": "What is telegraphic speech, and what does it show about early grammar?",
+        "a": "Telegraphic speech is two-word utterances that leave out function words, like 'more juice' or 'daddy go.' It shows children are already combining words by meaning and word order, the beginnings of grammar, even before they use full sentences."
+       }
+      ],
+      "takeaway": "Children master language without lessons, following a predictable path from cooing to full sentences \u2014 and their systematic errors, like 'goed,' prove they are building grammar from rules, not just copying what they hear."
+     }
     ]
    },
    {
     "module_title": "Childhood and Adolescence",
     "lessons": [
-     "Cognitive Development in Childhood",
-     "Social and Emotional Development",
-     "Play, Peers and School",
-     "Adolescence: Identity and the Teen Brain",
-     "Parenting Styles and Their Effects"
+     {
+      "title": "Cognitive Development in Childhood",
+      "intro": "Between ages 2 and 11, children's thinking changes more dramatically than at any other time of life. A two-year-old believes the moon follows them home; an eleven-year-old can argue about whether a rule is fair and work out a logic puzzle. Piaget mapped this journey in stages, but modern research has refined his picture: children are more capable, earlier, than Piaget thought \u2014 and their thinking is shaped by the culture and schooling around them. This lesson tracks what changes, what stays the same, and why a seven-year-old can suddenly do things a five-year-old cannot.",
+      "concepts": [
+       "Preoperational thinking (ages 2\u20137) \u2014 children use symbols and pretend play, but their thinking is egocentric (they struggle to see another's point of view), they center on one feature at a time, and they lack conservation and reversibility.",
+       "Concrete operations (ages 7\u201311) \u2014 children can think logically about concrete objects and events: they conserve number, mass, and volume, classify objects into hierarchies, and order things by size (seriation). Abstract and hypothetical reasoning is still out of reach.",
+       "Theory of mind \u2014 the understanding that other people have beliefs, desires, and knowledge different from one's own. The classic false-belief test (Sally puts a marble in a basket; Anne moves it; where will Sally look?) is passed by most children around age 4\u20135, marking a major cognitive milestone.",
+       "Executive function \u2014 the set of skills that manage thinking: working memory, inhibition (stopping yourself), and cognitive flexibility (switching rules). These develop through childhood, driven by maturation of the prefrontal cortex, and predict school success better than IQ alone in some studies.",
+       "Piaget's underestimation \u2014 later research showed children can conserve earlier when the task is simplified, can take another's perspective earlier in familiar situations, and develop gradually rather than in sharp jumps. Piaget's stages remain a useful map, but the ages are approximate and the transitions are gradual."
+      ],
+      "example": {
+       "q": "A 3-year-old hides by covering her own eyes and thinks nobody can see her. A 6-year-old, playing the same game, hides behind a curtain. Explain the difference, and say what the 6-year-old can do that the 3-year-old cannot.",
+       "steps": [
+        "First, identify the 3-year-old's thinking: it is egocentric. She assumes that if she cannot see others, they cannot see her \u2014 she cannot yet separate her own perspective from theirs.",
+        "Second, note what changed by age 6: the child has developed theory of mind \u2014 she understands that other people see the world from their own position, so hiding means being out of their line of sight, not just out of her own.",
+        "Third, add the executive-function piece: the 6-year-old can also inhibit the impulse to giggle, wait quietly, and keep the plan in working memory, all of which the 3-year-old finds much harder.",
+        "Conclusion: hiding is a cognitive test in disguise \u2014 it requires theory of mind, inhibition, and planning, which is why the same game looks so different at 3 and at 6."
+       ]
+      },
+      "practice": [
+       {
+        "q": "In the false-belief test, Sally puts her marble in a basket, Anne moves it to a box while Sally is away, and Sally returns. Where will a child who has theory of mind say Sally will look, and why?",
+        "a": "In the basket, because Sally did not see the marble moved and therefore still believes it is in the basket. A child with theory of mind understands that Sally's belief can differ from reality."
+       },
+       {
+        "q": "What is conservation, and why does a preoperational child fail a conservation task?",
+        "a": "Conservation is understanding that quantity stays the same when appearance changes \u2014 for example, the same water poured into a taller glass is still the same amount. A preoperational child fails because they center on one dimension (height) and cannot mentally reverse the pouring."
+       }
+      ],
+      "takeaway": "Childhood thinking moves from egocentric, appearance-bound reasoning to logical thought about concrete things \u2014 and theory of mind, the realization that others have minds of their own, is the milestone that unlocks social life."
+     },
+     {
+      "title": "Social and Emotional Development",
+      "intro": "Children do not just learn to think \u2014 they learn to feel, to manage those feelings, and to get along with other people. Emotional development starts with basic emotions present at birth (joy, anger, fear, surprise) and builds toward self-conscious emotions (pride, shame, guilt, embarrassment) that require a sense of self and an understanding of social rules. Alongside emotions comes temperament \u2014 the biologically based style of reacting to the world \u2014 and the slow growth of self-regulation. By the end of childhood, a child who once screamed when frustrated can pause, name the feeling, and choose what to do about it. That transformation is one of development's greatest achievements.",
+      "concepts": [
+       "Basic vs self-conscious emotions \u2014 basic emotions (happiness, anger, fear, sadness) appear in the first year; self-conscious emotions (pride, shame, guilt) appear around age 2\u20133, once the child has a self-concept and understands social standards.",
+       "Temperament \u2014 a child's characteristic style of reacting, present from infancy, with dimensions like activity level, adaptability, and emotional intensity. Thomas and Chess identified easy, difficult, and slow-to-warm-up temperaments; temperament is partly inherited and partly shaped by experience.",
+       "Goodness of fit \u2014 development goes best when parenting and environment match the child's temperament. A slow-to-warm-up child does better with patient introductions to new situations than with being pushed in, while a highly active child needs outlets, not constant restraint.",
+       "Emotion regulation \u2014 the ability to manage feelings and their expression, developing from caregiver soothing in infancy, to language and distraction in early childhood, to cognitive strategies (reframing a situation) in middle childhood and adolescence.",
+       "Self-concept and self-esteem \u2014 the self-concept is what children believe about themselves ('I am good at drawing'); self-esteem is how they evaluate it. In early childhood the self-concept is concrete and unrealistically positive; in middle childhood it becomes more realistic and comparative, based on peer comparison."
+      ],
+      "example": {
+       "q": "Two 4-year-olds are told they cannot have a cookie until after dinner. One screams and throws herself on the floor; the other says, 'Okay, I'll wait,' and goes back to playing. A parent asks why the two children react so differently. What should a developmental psychologist say?",
+       "steps": [
+        "First, consider temperament: the children may differ in emotional intensity and adaptability from birth \u2014 one may be a 'difficult' temperament child who reacts strongly to frustration, the other an 'easy' child who adapts readily.",
+        "Second, consider emotion regulation: the second child may have learned strategies \u2014 distraction, self-talk, reframing ('dinner comes soon') \u2014 that the first child has not yet developed. Regulation grows with age, language, and practice.",
+        "Third, consider goodness of fit: the same parenting can work differently for different temperaments. The screaming child may need a calm, patient response and help naming the feeling, not a punishment that raises the emotional temperature further.",
+        "Conclusion: the difference is not one child being 'good' and the other 'bad' \u2014 it is temperament plus regulation skill plus the fit between child and environment, all of which can change with time and support."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the difference between the self-concept and self-esteem?",
+        "a": "The self-concept is the set of beliefs a person holds about themselves (what they are like); self-esteem is the evaluation of those beliefs (whether they feel good about them). A child can know they are bad at math (self-concept) and either accept it calmly or feel bad about it (self-esteem)."
+       },
+       {
+        "q": "What does 'goodness of fit' mean, and why does it matter for parenting?",
+        "a": "Goodness of fit is the match between a child's temperament and the demands and expectations of their environment. When the fit is good \u2014 for example, a shy child given time to warm up \u2014 development goes better than when a child is constantly pushed against their nature."
+       }
+      ],
+      "takeaway": "Emotions start basic and grow self-conscious, temperament sets the starting style, and regulation is learned: children move from being soothed by others to soothing themselves, and the best environments fit the child's temperament rather than fighting it."
+     },
+     {
+      "title": "Play, Peers and School",
+      "intro": "Play looks like the opposite of work, but for children it is the main job. Through play, children practice social rules, try on adult roles, test physical limits, and learn to negotiate \u2014 and through peers, they learn lessons adults cannot teach: how to join a group, how to handle rejection, how to lead and follow. School then adds a formal structure to all of this: new expectations, new comparisons with peers, and the first sustained experience of being judged by standards outside the family. Together, play, peers, and school are where social development happens in practice.",
+      "concepts": [
+       "Types of play \u2014 solitary play, parallel play (playing alongside but not with others), associative play, and cooperative play (playing together toward a shared goal). Parten's sequence describes how play becomes more social with age, though children of all ages use every type.",
+       "Pretend play \u2014 the signature play of early childhood, in which children use objects symbolically (a block becomes a phone) and take on roles. Pretend play exercises imagination, language, self-regulation, and theory of mind \u2014 and Vygotsky argued it is the leading edge of development.",
+       "Peer status \u2014 sociometric research classifies children as popular, rejected, neglected, controversial, or average. Rejected children (especially aggressively rejected ones) are at risk for later problems, while neglected children often do fine.",
+       "Friendship \u2014 in early childhood, friendship is about shared activities; in middle childhood it becomes about loyalty, trust, and shared secrets. Friends provide companionship, support, and a safe place to practice social skills.",
+       "School as a social world \u2014 school introduces formal evaluation, comparison with peers, and the teacher's expectations. It can build competence and confidence, but it can also label children early: the self-fulfilling prophecy, in which a teacher's expectation shapes a child's performance, is a real risk."
+      ],
+      "example": {
+       "q": "A teacher notices that one 8-year-old, Marco, is consistently left out of games at recess and says other children 'don't like him.' The teacher considers telling the class to include him. What does the research on peer status suggest, and what would be a better approach?",
+       "steps": [
+        "First, diagnose the status: Marco appears to be a rejected child, and rejection at this age is usually driven by specific behaviors \u2014 aggression, or awkward social entry (hovering, interrupting, dominating) \u2014 rather than by fixed unpopularity.",
+        "Second, note the limits of a direct order: telling the class to include him can backfire, marking him as the teacher's project and making peers resent the forced inclusion. Peer status is earned in the peer group, not granted by adults.",
+        "Third, choose an evidence-based approach: social-skills coaching (how to join a game, read cues, take turns) in small, structured settings, plus cooperative activities where Marco can contribute something peers value \u2014 and a check for whether the rejection is tied to something else, like a learning difficulty or bullying.",
+        "Conclusion: rejected status is a behavior problem to coach, not a popularity verdict to override. The goal is to change what Marco does in the peer group, not to order the peer group to change its mind."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why did Vygotsky consider pretend play the leading edge of development in early childhood?",
+        "a": "Because in pretend play children act 'a head taller than themselves': they follow rules (a doctor must act like a doctor), delay gratification, and use symbols \u2014 practicing self-regulation and abstract thinking before they can do those things in real life."
+       },
+       {
+        "q": "What is the difference between a rejected child and a neglected child in sociometric research?",
+        "a": "A rejected child is actively disliked and excluded by peers, often because of aggressive or awkward behavior; a neglected child is simply not noticed much \u2014 neither liked nor disliked. Rejected children are at greater risk for later problems, while neglected children usually do fine."
+       }
+      ],
+      "takeaway": "Play is children's work: pretend play builds imagination and self-control, peers teach the social rules adults cannot, and school adds formal evaluation \u2014 so a child's social standing is built in the peer group, and it is changed by coaching behavior, not by decree."
+     },
+     {
+      "title": "Adolescence: Identity and the Teen Brain",
+      "intro": "Adolescence is the most misunderstood stage of life. Teenagers are often described as reckless, moody, and irrational \u2014 but the science tells a more interesting story. The teen brain is not broken; it is under construction. The limbic system, which drives emotion and reward, matures years before the prefrontal cortex, which handles planning and self-control. That mismatch explains a lot: why teens can ace a logic test yet take risks in front of friends, why peer approval matters so intensely, and why adolescence is also a period of remarkable learning, creativity, and idealism. Add Erikson's identity crisis, and you have the most dynamic decade of development.",
+      "concepts": [
+       "Puberty \u2014 the biological changes of adolescence, driven by hormones: growth spurts, primary sex characteristics (reproductive organs) and secondary sex characteristics (breast development, facial hair, voice change). Timing varies widely and is influenced by genes, nutrition, and stress; early maturation carries different risks for girls and boys.",
+       "The dual-systems model \u2014 the socioemotional system (limbic areas, reward sensitivity) matures early in adolescence, while the cognitive control system (prefrontal cortex) matures into the mid-20s. Teens are therefore more sensitive to rewards and peer presence than adults, even when they know the risks.",
+       "Identity formation \u2014 Erikson's stage of identity vs role confusion. Marcia described four identity statuses: diffusion (no exploration, no commitment), foreclosure (commitment without exploration), moratorium (exploring without yet committing), and achievement (exploration followed by commitment).",
+       "Peer influence and risk \u2014 adolescents take more risks when peers are watching, partly because the brain's reward system responds more strongly to social approval. This is not simply peer pressure; it is a brain that is built to care deeply about social standing.",
+       "Adolescent strengths \u2014 the same brain changes that create risk also create opportunity: teens learn faster, are more sensitive to social information, and are more open to new ideas. Adolescence is a sensitive period for learning, identity, and moral development, not just a period of danger."
+      ],
+      "example": {
+       "q": "A 16-year-old who is a careful, sensible driver alone with his parents starts speeding and showing off when his friends are in the car. His parents say he 'knows better.' What does the dual-systems model say is actually happening?",
+       "steps": [
+        "First, separate knowing from doing: the teen's cognitive control system can reason about risk perfectly well in a calm setting \u2014 he knows speeding is dangerous, which is why he drives carefully with his parents.",
+        "Second, add the peer context: when friends are present, the socioemotional system \u2014 the brain's reward circuitry \u2014 becomes highly active. Social approval feels intensely rewarding, and that reward signal can outweigh the abstract knowledge of risk.",
+        "Third, remember the timing: the reward system matures years before the prefrontal cortex finishes developing, so the brakes are weaker than the accelerator during adolescence. This is a normal developmental mismatch, not a character flaw.",
+        "Conclusion: 'he knows better' is true and beside the point. The question is not what he knows, but what his brain values most in that moment \u2014 and in front of friends, social reward often wins. The practical fix is to change the situation (limit teen passengers), not just repeat the lecture."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the difference between identity moratorium and identity foreclosure in Marcia's statuses?",
+        "a": "Moratorium is active exploration without yet committing to an identity (trying out values, careers, beliefs); foreclosure is committing to an identity \u2014 often a parent's \u2014 without ever exploring alternatives."
+       },
+       {
+        "q": "Why does the dual-systems model predict that teens take more risks with peers present than when alone?",
+        "a": "Because the socioemotional reward system matures early and is highly sensitive to peer approval, while the prefrontal control system is still developing. Peers amplify the reward signal, which can override the teen's knowledge of the risk."
+       }
+      ],
+      "takeaway": "The teen brain is not broken but unfinished: the reward system matures before the control system, so peers and social approval can outweigh known risks \u2014 and the same mismatch makes adolescence a powerful window for learning and identity."
+     },
+     {
+      "title": "Parenting Styles and Their Effects",
+      "intro": "Parents are a child's first environment, and the way they parent \u2014 how much warmth they show and how much control they exercise \u2014 shapes development for years. Diana Baumrind's classic research identified three styles, and later work added a fourth. The findings are among the most replicated in psychology: children of authoritative parents tend to do best, on measures from school performance to social skills to mental health. But the story has grown more complicated since Baumrind: parenting styles work differently in different cultures, children influence their parents as much as parents influence them, and the 'best' style depends on the child and the context.",
+      "concepts": [
+       "Authoritative \u2014 high warmth and high control, with clear rules explained by reasons. Children of authoritative parents tend to be self-reliant, socially competent, and high-achieving.",
+       "Authoritarian \u2014 low warmth and high control, with strict rules enforced without explanation ('because I said so'). Children tend to be anxious, withdrawn, or rebellious, and less socially skilled.",
+       "Permissive (indulgent) \u2014 high warmth and low control, with few rules or limits. Children tend to be impulsive, demanding, and poor at self-regulation.",
+       "Neglectful (uninvolved) \u2014 low warmth and low control, with little engagement at all. This is consistently linked to the worst outcomes: attachment problems, poor school performance, and behavior difficulties.",
+       "Bidirectional influence \u2014 children shape their parents too: an easy baby invites warmth, a difficult child can push a parent toward harshness. Parenting effects are partly a two-way street, and genes shared by parent and child complicate the picture.",
+       "Culture and context \u2014 authoritative parenting is linked to the best outcomes in many cultures, but the meaning of control differs: in some cultures, strictness is experienced as care rather than harshness, and its effects are less negative."
+      ],
+      "example": {
+       "q": "Two families have a rule that their 10-year-old must be home by 6 p.m. In one family the parents explain the rule (safety, dinner together, homework time), listen to the child's objections, and adjust the rule on special occasions. In the other, the rule is enforced with 'because I said so' and punishment for asking why. What styles are these, and what outcomes would research predict?",
+       "steps": [
+        "First, classify: the first family is authoritative \u2014 high warmth (listening, explaining) plus high control (a clear rule). The second is authoritarian \u2014 high control with low warmth and no explanation.",
+        "Second, predict the outcomes: research predicts the authoritative child will be more likely to internalize the rule (follow it because it makes sense, even unsupervised), show better self-regulation, and negotiate rather than rebel. The authoritarian child may obey while watched but is more likely to rebel or become anxious, because the rule was never explained and questioning was punished.",
+        "Third, add the nuance: the rule itself is identical \u2014 what differs is the process. Warmth and reasoning do not mean the rule is soft; authoritative parents are often stricter than permissive ones, but their strictness comes with respect.",
+        "Conclusion: it is not the rule that matters most, but the combination of warmth and reasoned control. The same bedtime can build self-discipline or build resentment, depending on how it is set."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the key difference between authoritative and authoritarian parenting, given that both set firm rules?",
+        "a": "Warmth and reasoning: authoritative parents are warm, explain their rules, and listen to the child; authoritarian parents are cold and demand obedience without explanation ('because I said so'). Both are strict, but only authoritative parenting combines control with warmth."
+       },
+       {
+        "q": "Why can't a study that finds children of authoritative parents do better prove that authoritative parenting causes those outcomes?",
+        "a": "Because of bidirectional influence and shared genes: well-adjusted children may invite authoritative parenting, and parents and children share genes that influence both parenting and child outcomes. Correlation alone cannot rule those out \u2014 experiments that train parents in authoritative techniques help, but the picture is complex."
+       }
+      ],
+      "takeaway": "Parenting style is warmth plus control: authoritative (high both) predicts the best outcomes, authoritarian and permissive each trade one for the other, neglectful is worst \u2014 and children shape their parents too, so influence runs both ways."
+     }
     ]
    },
    {
     "module_title": "Adulthood and Aging",
     "lessons": [
-     "Early Adulthood: Work, Love, Identity",
-     "Middle Adulthood: Generativity and Change",
-     "Late Adulthood: Cognition and Memory",
-     "Aging, Health and Well-Being",
-     "Death, Dying and Grief"
+     {
+      "title": "Early Adulthood: Work, Love, Identity",
+      "intro": "Early adulthood, roughly ages 18 to 40, is when the possibilities of adolescence must become choices. Erikson called its crisis intimacy versus isolation: can you form close, committed relationships, or do you withdraw into loneliness? At the same time, young adults must find work, often while still forming an identity, and the modern path is less predictable than it used to be \u2014 education stretches longer, marriage and children come later, and careers change more often. Developmental psychologists call the 18\u201325 stretch 'emerging adulthood,' a distinct period of exploration before adult roles lock in. This lesson covers how love, work, and identity are negotiated in these years, and what helps people get it right.",
+      "concepts": [
+       "Emerging adulthood \u2014 Jeffrey Arnett's term for ages 18\u201325 in industrialized societies: a period of identity exploration, instability, self-focus, feeling in-between, and optimism about possibilities, before the commitments of full adulthood.",
+       "Intimacy vs isolation \u2014 Erikson's early-adulthood crisis. Intimacy means forming close, committed relationships (romantic and platonic); failure to do so leads to isolation and loneliness. Intimacy requires a reasonably secure identity first.",
+       "Adult attachment styles \u2014 the patterns from infancy continue: secure adults trust and commit; anxious adults worry about abandonment; avoidant adults keep distance. Attachment style predicts relationship satisfaction and how couples handle conflict.",
+       "Sternberg's triangular theory of love \u2014 love has three components: intimacy (closeness), passion (physical attraction and excitement), and commitment (the decision to stay). Different combinations produce liking, infatuation, romantic love, companionate love, and consummate love (all three together).",
+       "Work and identity \u2014 early career choices are shaped by interests, abilities, and opportunity, and by the match between person and environment (Holland's vocational types). Job satisfaction in early adulthood predicts well-being later, and career changes are normal, not failures."
+      ],
+      "example": {
+       "q": "A 23-year-old has changed majors twice, works part-time, is dating someone seriously but not ready to marry, and says she feels 'not quite an adult yet.' Her parents worry she is behind. What would Arnett and Erikson each say about her situation?",
+       "steps": [
+        "First, Arnett's reading: she is in emerging adulthood, and what looks like drifting is actually the norm for this period in modern societies \u2014 exploration of identity, work, and love before commitments lock in. Feeling 'in-between' is a defining feature of the stage, not a failure.",
+        "Second, Erikson's reading: she is working on intimacy versus isolation, and doing it in the right order \u2014 exploring relationships and identity before committing. A premature commitment (foreclosure) would be the riskier path, not a slower one.",
+        "Third, check the markers: the traditional markers of adulthood (finished education, full-time job, marriage, children) arrive later now than they did for her parents' generation, largely because education and career paths are longer. Comparing her timeline to her parents' is comparing two different economies.",
+        "Conclusion: she is not behind; she is on the modern timetable. The useful question is whether her exploration is active and purposeful, not whether it is fast."
+       ]
+      },
+      "practice": [
+       {
+        "q": "According to Sternberg, what kind of love has intimacy and commitment but no passion, and what is it often called?",
+        "a": "Companionate love \u2014 the deep affection and commitment often found in long-term partnerships and close friendships, where passion has faded but closeness and dedication remain."
+       },
+       {
+        "q": "What is emerging adulthood, and why do developmental psychologists treat it as a distinct stage?",
+        "a": "Emerging adulthood (about ages 18\u201325) is a period of identity exploration, instability, and feeling in-between, before the stable commitments of adulthood. It is treated as distinct because in modern societies the transition to full adult roles now takes years, with its own psychological features."
+       }
+      ],
+      "takeaway": "Early adulthood is for choosing: Arnett's emerging adulthood gives room to explore, Erikson's intimacy crisis asks whether you can commit, and Sternberg's triangle shows love is intimacy plus passion plus commitment \u2014 with timing that looks very different today than a generation ago."
+     },
+     {
+      "title": "Middle Adulthood: Generativity and Change",
+      "intro": "Middle adulthood, roughly ages 40 to 65, is the longest and least studied stage of life \u2014 and also one of the most consequential. It is the era of peak career responsibility, of raising children and then watching them leave, of caring for aging parents, and of the first serious confrontations with mortality. Erikson called its crisis generativity versus stagnation: will you contribute to the next generation \u2014 through parenting, mentoring, work, or community \u2014 or turn inward and feel stuck? The popular image of middle age is the 'midlife crisis,' but the research tells a quieter story: most people do not have a crisis, and many report their highest life satisfaction in these years.",
+      "concepts": [
+       "Generativity vs stagnation \u2014 Erikson's middle-adulthood crisis. Generativity is the concern for guiding the next generation and leaving something behind; stagnation is self-absorption and a sense of not mattering. Generativity predicts well-being and life satisfaction.",
+       "The midlife crisis \u2014 the idea that middle age triggers a dramatic crisis of identity. Research finds it is uncommon: most midlife adults are stable, and distress in midlife is more often tied to specific stressors (divorce, job loss, health) than to age itself.",
+       "Fluid vs crystallized intelligence \u2014 fluid intelligence (solving new problems, processing speed) begins to decline in middle adulthood; crystallized intelligence (knowledge, vocabulary, expertise) keeps growing. Experience compensates for speed, which is why experts stay expert.",
+       "The sandwich generation \u2014 middle-aged adults squeezed between caring for children and caring for aging parents, often while working full-time. The load is real, but research shows caregiving also brings meaning and closeness for many.",
+       "Empty nest and the marriage rebound \u2014 contrary to the stereotype of empty-nest misery, marital satisfaction often rises after children leave, as couples regain time and privacy. The transition is hardest when identity was built entirely around parenting."
+      ],
+      "example": {
+       "q": "A 52-year-old manager says she feels 'invisible' at work \u2014 younger colleagues get the new projects \u2014 and at home her youngest just left for college. She wonders if she is having a midlife crisis. What should a developmental psychologist tell her, and what would generativity look like for her?",
+       "steps": [
+        "First, normalize: a full-blown midlife crisis is uncommon. What she describes \u2014 questioning purpose as roles shift \u2014 is a normal developmental transition, and many people navigate it without a crisis.",
+        "Second, name the two changes: at work she is losing a role (being the go-to person for new projects) and at home she is losing one too (daily parenting). Both are role transitions, and role transitions prompt identity questions at any age.",
+        "Third, apply Erikson: generativity is the way forward \u2014 mentoring younger colleagues (turning her experience into their growth), volunteering, or deepening a project that outlasts her. Generativity does not require a new career; it requires contributing to what comes next.",
+        "Conclusion: the feeling is real and common, but it is a signal, not a sentence. The remedy is not to reclaim youth but to find the next form of contribution \u2014 and research says that is exactly what predicts well-being in middle age."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the difference between fluid and crystallized intelligence, and how do they change in middle adulthood?",
+        "a": "Fluid intelligence is solving novel problems and thinking quickly; it begins to decline in middle adulthood. Crystallized intelligence is accumulated knowledge and expertise; it keeps growing. Experts stay effective because knowledge compensates for slower processing."
+       },
+       {
+        "q": "Why does research say the 'midlife crisis' is rarer than popular culture suggests?",
+        "a": "Because most midlife adults are stable and report high life satisfaction; distress in midlife is usually tied to specific stressors (divorce, job loss, illness) rather than to age itself, and longitudinal studies find no spike in crisis at a particular age."
+       }
+      ],
+      "takeaway": "Middle adulthood is the generativity years: fluid intelligence slows while expertise grows, the midlife crisis is mostly a myth, and well-being comes from contributing to the next generation \u2014 not from reliving youth."
+     },
+     {
+      "title": "Late Adulthood: Cognition and Memory",
+      "intro": "Old age is the stage most burdened by stereotypes: decline, forgetfulness, irrelevance. Some decline is real \u2014 processing speed slows, and some kinds of memory get harder \u2014 but the picture is far more balanced than the stereotype. Vocabulary and knowledge keep growing, emotional regulation often improves, and many older adults report greater well-being than younger ones. The key distinction is between normal aging and disease: Alzheimer's is not normal aging, and much of what people fear about old age is preventable, treatable, or simply wrong. This lesson separates the real changes from the myths.",
+      "concepts": [
+       "Normal cognitive aging \u2014 processing speed and working memory decline gradually; long-term memory for facts and events is mostly preserved; vocabulary and general knowledge (crystallized intelligence) continue to grow into old age.",
+       "Selective optimization with compensation \u2014 Baltes's model of successful aging: older adults focus on the goals that matter most (selection), practice them (optimization), and find workarounds for losses (compensation, like using lists or hearing aids). Aging well is active management, not passive decline.",
+       "Dementia vs normal aging \u2014 dementia is a syndrome of serious cognitive decline that interferes with daily life; Alzheimer's disease is its most common cause. Normal aging involves occasional forgetfulness; dementia involves losing the ability to function independently.",
+       "Memory and aging \u2014 older adults are worse at recalling new information and at source memory (remembering where they learned something), but recognition memory and memory for meaningful material hold up much better. Prospective memory (remembering to do something later) can be helped with external cues.",
+       "Wisdom \u2014 often defined as expertise in the conduct of life: good judgment about complex, uncertain human problems. Wisdom is not automatic with age, but it is more common among older adults, especially those who have reflected on their experience."
+      ],
+      "example": {
+       "q": "A 74-year-old retired teacher forgets where she put her keys twice in a week and worries she has Alzheimer's. Her daughter, who has taken this course, is not immediately alarmed. Why not \u2014 and what signs WOULD be cause for concern?",
+       "steps": [
+        "First, distinguish normal from pathological: occasionally misplacing keys is normal aging \u2014 the information is stored but the retrieval cue is missing, and she will find them or remember later. Normal aging does not interfere with daily functioning.",
+        "Second, note what stays intact: her vocabulary, knowledge, judgment, and ability to manage her life are all fine, which is the pattern of normal aging, where crystallized abilities are preserved.",
+        "Third, list the warning signs that would matter: forgetting how to do familiar tasks (not just where the keys are), getting lost in familiar places, repeating the same question many times in one conversation, struggling with language or judgment, or withdrawing from activities she used to enjoy.",
+        "Conclusion: worry is understandable, but the right response is to watch for functional impairment and get a proper assessment if it appears \u2014 not to assume every lapse is dementia. And staying active, social, and mentally engaged is the best-known protection."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is selective optimization with compensation, and give one example of each part.",
+        "a": "It is Baltes's model of successful aging: selection (focusing on the goals that matter most, like keeping up with grandchildren rather than learning every new app), optimization (practicing those goals), and compensation (using workarounds like a hearing aid or written reminders for abilities that have declined)."
+       },
+       {
+        "q": "Why is Alzheimer's disease not considered a normal part of aging?",
+        "a": "Because it is a disease process \u2014 progressive brain damage that destroys memory, reasoning, and the ability to function independently \u2014 whereas normal aging involves gradual, modest changes that do not prevent independent living."
+       }
+      ],
+      "takeaway": "Late-life cognition is a balance, not a collapse: speed and working memory fade, knowledge and judgment endure, and successful aging is selective optimization with compensation \u2014 while dementia is a disease, not a normal part of growing old."
+     },
+     {
+      "title": "Aging, Health and Well-Being",
+      "intro": "How long we live, and how well we live those years, is one of the great success stories of modern life \u2014 and one of its great challenges. Life expectancy has risen dramatically in the last century, mostly because of public health, medicine, and nutrition. But extra years are only a gift if they are healthy years, and health in old age is shaped by a lifetime of choices and circumstances: exercise, diet, smoking, social connection, and socioeconomic status. The good news is that well-being in old age is often higher than people expect. The 'paradox of aging' \u2014 that older adults report greater happiness despite more losses \u2014 is one of the most robust findings in the field.",
+      "concepts": [
+       "Life expectancy and lifespan \u2014 life expectancy is the average number of years a newborn can expect to live; lifespan is the maximum possible. Life expectancy has risen mainly through reduced infant and childhood mortality, and now through longer old age; the maximum lifespan has changed little.",
+       "Healthspan \u2014 the number of years lived in good health. The goal of aging research is not just longer life but a longer healthspan, compressing illness into a shorter period at the end of life.",
+       "Theories of aging \u2014 the wear-and-tear theory (the body simply wears out), the cellular clock theory (cells can divide only a limited number of times, the Hayflick limit), and the free-radical theory (damage from metabolic byproducts accumulates). No single theory explains aging; it is a mix of genetics and accumulated damage.",
+       "Socioemotional selectivity theory \u2014 as people sense their remaining time shrinking, they prioritize emotionally meaningful goals and relationships over acquiring new information. That is why older adults often prune their social circles to the closest relationships and report better emotional well-being.",
+       "Predictors of healthy aging \u2014 regular exercise, not smoking, a healthy diet, strong social ties, continued mental engagement, and a sense of purpose. Socioeconomic status matters enormously: poverty shortens life and healthspan across the lifespan."
+      ],
+      "example": {
+       "q": "A 70-year-old man has fewer friends than he did at 40, spends more time with his grandchildren than at new social events, and says he is happier now than he was at 50. His son worries he is withdrawing. What does socioemotional selectivity theory say, and is the son right to worry?",
+       "steps": [
+        "First, apply the theory: as people perceive their remaining time as limited, they shift their goals from information-seeking to emotional meaning \u2014 they prune acquaintances and invest in the closest relationships. Fewer friends is not withdrawal; it is selection.",
+        "Second, check the emotional outcome: the man says he is happier, which fits the theory \u2014 prioritizing emotionally rewarding relationships improves well-being. This is the paradox of aging: fewer contacts, better feelings.",
+        "Third, distinguish selection from isolation: the warning sign would be losing all contact, loneliness, or giving up activities he values. He is not doing that \u2014 he is spending more time with grandchildren, his closest ties.",
+        "Conclusion: the son is mistaking a healthy, purposeful narrowing for decline. The right response is to support the relationships that matter to his father, not to push him to collect more acquaintances."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the difference between life expectancy and healthspan, and why do researchers care about the gap between them?",
+        "a": "Life expectancy is how long people live on average; healthspan is how many of those years are lived in good health. Researchers care about the gap because extra years spent sick or disabled are a burden, not a benefit \u2014 the goal is to compress illness into a short period at the end of life."
+       },
+       {
+        "q": "According to socioemotional selectivity theory, why do older adults often have smaller social networks than younger adults?",
+        "a": "Because as remaining time feels shorter, people prioritize emotionally meaningful relationships over new contacts and information. They prune peripheral ties and invest in their closest relationships, which improves emotional well-being."
+       }
+      ],
+      "takeaway": "Aging well is about healthspan, not just lifespan: the body ages through wear, cellular limits, and accumulated damage, but well-being often rises in old age because people invest in what matters most \u2014 close relationships and meaningful goals."
+     },
+     {
+      "title": "Death, Dying and Grief",
+      "intro": "Death is the one developmental event everyone faces, and psychology has studied it seriously only in the last fifty years. How people die, how they cope with knowing they are dying, and how survivors grieve are all shaped by culture, religion, age, and personality \u2014 and by the medical system around them. K\u00fcbler-Ross's five stages are the most famous model, but also the most misunderstood: they were never meant to be a fixed order that everyone follows. Modern research emphasizes that grief is individual, that dying people often want honesty and presence more than false hope, and that how we talk about death shapes how we live.",
+      "concepts": [
+       "K\u00fcbler-Ross's stages \u2014 denial, anger, bargaining, depression, and acceptance. Originally described for dying patients, they are often misapplied as a rigid sequence. In reality people move back and forth, skip stages, and many never experience all five.",
+       "The dying process \u2014 physical decline is usually gradual; psychological responses vary. Many dying people want to settle relationships, say goodbyes, and maintain control over their care. Hospice and palliative care focus on comfort, dignity, and quality of life rather than cure.",
+       "Grief and bereavement \u2014 grief is the emotional response to loss; bereavement is the state of having lost someone; mourning is the culturally shaped expression of grief. Grief is not a disorder; prolonged, disabling grief (complicated grief) is a diagnosable condition.",
+       "The dual-process model of coping with loss \u2014 Stroebe and Schut: grieving people oscillate between loss-oriented coping (feeling the grief, remembering) and restoration-oriented coping (dealing with practical changes, building a new life). Healthy grieving involves both, not just 'letting go.'",
+       "Death across the lifespan \u2014 children understand death gradually (universality, irreversibility, and non-functionality are grasped at different ages); adolescents often feel invulnerable; adults fear leaving dependents; older adults are often more accepting of death than younger people are."
+      ],
+      "example": {
+       "q": "A woman whose husband died three months ago is told by a relative that she 'should be over it by now' and that she is 'stuck in the depression stage.' She still cries some days but has returned to work, sees friends, and is sorting out the house. What does the research on grief say about her relative's judgment?",
+       "steps": [
+        "First, reject the timetable: there is no normal schedule for grief. Three months is early, and grief commonly lasts a year or more; the idea that one should be 'over it' by a set date has no scientific basis.",
+        "Second, reject the stage reading: K\u00fcbler-Ross's stages were not a fixed sequence, and sadness after a loss is not a stage to get stuck in \u2014 it is a normal part of grieving. Moving back and forth between sadness and functioning is exactly what healthy grief looks like.",
+        "Third, apply the dual-process model: she is oscillating between loss-oriented coping (crying, missing him) and restoration-oriented coping (working, seeing friends, sorting the house). That oscillation IS healthy grieving, not a failure of it.",
+        "Conclusion: the relative's judgment is based on a myth. The useful response is support and patience \u2014 and concern only if grief becomes completely disabling and unchanging over a long period, which is complicated grief, not ordinary grief."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the main misunderstanding about K\u00fcbler-Ross's five stages, and what does research actually show?",
+        "a": "The misunderstanding is that everyone passes through denial, anger, bargaining, depression, and acceptance in that order. Research shows people move back and forth, skip stages, and many never experience all of them \u2014 the stages describe common reactions, not a fixed sequence."
+       },
+       {
+        "q": "What is the difference between grief, bereavement, and mourning?",
+        "a": "Grief is the emotional response to a loss; bereavement is the state of having lost someone; mourning is the outward, culturally shaped expression of grief, such as rituals and funerals."
+       }
+      ],
+      "takeaway": "Death and grief have no timetable: K\u00fcbler-Ross's stages are common reactions, not a fixed order, and healthy grieving oscillates between feeling the loss and rebuilding life \u2014 with support and honesty mattering more than any stage."
+     }
     ]
    },
    {
     "module_title": "Development in Context",
     "lessons": [
-     "Culture and Development",
-     "Poverty, Stress and Resilience",
-     "Developmental Disorders in Brief",
-     "Lifespan Research: What Holds Up?",
-     "Final Project: A Lifespan Case Study"
+     {
+      "title": "Culture and Development",
+      "intro": "Most developmental psychology was built by studying children in Western, educated, industrialized, rich, democratic societies \u2014 WEIRD societies \u2014 and for decades its findings were treated as universal laws of human nature. They are not. Culture shapes when children walk and talk, how they are disciplined, what counts as intelligence, and even how emotions are expressed. A child raised in a farming village in Kenya, a favela in Brazil, and a suburb of Ohio grows up in different developmental worlds, and each world produces a competent adult \u2014 just a competent adult of a different kind. This lesson is about what is universal, what is cultural, and why the distinction matters.",
+      "concepts": [
+       "The WEIRD problem \u2014 most psychology research uses participants from Western, Educated, Industrialized, Rich, Democratic societies, who are a small and unusual minority of humanity. Findings from WEIRD samples may not generalize.",
+       "Individualism vs collectivism \u2014 individualist cultures value independence, self-expression, and personal achievement; collectivist cultures value interdependence, harmony, and group loyalty. The difference shapes parenting, self-concept, and even how children describe themselves.",
+       "Cultural variations in parenting \u2014 in some cultures, co-sleeping is normal; in others, children sleep alone from infancy. In some, children are expected to be quiet and obedient; in others, to speak up and negotiate. Each pattern is adaptive in its own context.",
+       "Developmental niches \u2014 Super and Harkness's idea that development happens inside a niche made of the physical setting, the customs of care, and the caregiver's beliefs (ethnotheories). Change the niche and you change development.",
+       "Universals vs cultural specifics \u2014 some things are universal (attachment, language milestones, the sequence of motor development), while others are cultural (the age of weaning, the timing of schooling, the expression of emotion). The job of cross-cultural research is to tell them apart."
+      ],
+      "example": {
+       "q": "A researcher finds that children in a rural Guatemalan village can weave complex patterns by age 8, while children in a U.S. suburb cannot \u2014 but the U.S. children can read by age 7, while many Guatemalan children cannot. What should the researcher conclude about intelligence in the two groups?",
+       "steps": [
+        "First, reject a ranking: the difference is not that one group is smarter. Each group has developed the skills its culture values and practices \u2014 weaving in one niche, reading in the other.",
+        "Second, apply the niche idea: the Guatemalan children's developmental niche includes early participation in weaving, with observation and guided participation as the teaching method; the U.S. niche includes years of formal schooling in reading.",
+        "Third, note the test bias: a test of weaving would make the Guatemalan children look brilliant and the U.S. children look delayed; a test of reading reverses the result. The test measures the niche, not the child.",
+        "Conclusion: intelligence is not one thing that cultures have more or less of \u2014 it is the set of skills a culture cultivates. Cross-cultural research must compare practices, not rank peoples."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What does WEIRD stand for, and why is it a problem for developmental psychology?",
+        "a": "Western, Educated, Industrialized, Rich, Democratic. It is a problem because most research participants come from these societies, which are a small minority of humanity \u2014 so findings treated as universal laws may actually describe only one kind of culture."
+       },
+       {
+        "q": "How do individualist and collectivist cultures tend to differ in what they teach children about the self?",
+        "a": "Individualist cultures teach children to see themselves as independent, to express their own opinions, and to pursue personal goals; collectivist cultures teach children to see themselves as part of a group, to value harmony and duty, and to consider the group's needs before their own."
+       }
+      ],
+      "takeaway": "Development happens inside a culture: some milestones are universal, but parenting, schooling, and the skills children master are shaped by the niche \u2014 so compare practices across cultures, never rank peoples by one culture's test."
+     },
+     {
+      "title": "Poverty, Stress and Resilience",
+      "intro": "Poverty is one of the most powerful forces in development \u2014 not because poor parents care less, but because poverty loads families with stress and strips away resources at the same time. Children in poverty face more noise, crowding, instability, and exposure to toxins; their parents face more financial worry, which makes sensitive parenting harder; and their schools and neighborhoods often have less to offer. The effects show up in health, language, school readiness, and later earnings. But the story is not only about damage. Many children in poverty do well \u2014 and studying why, the science of resilience, tells us what protects development even under hardship.",
+      "concepts": [
+       "How poverty harms development \u2014 through material deprivation (poor nutrition, unsafe housing, less access to books and healthcare) and through stress: chronic stress raises cortisol, which can impair brain development, especially in the prefrontal cortex and hippocampus.",
+       "The family stress model \u2014 economic hardship increases parents' stress and depression, which disrupts warm, consistent parenting, which in turn affects children's behavior and learning. The pathway runs through the family, not just through money itself.",
+       "Toxic stress \u2014 prolonged, intense stress without adequate adult support, which can change brain architecture and stress regulation for life. It is different from ordinary, manageable stress, which is a normal part of development.",
+       "Resilience \u2014 positive adaptation despite serious adversity. Resilience is not a rare trait but a common process, built from protective factors: at least one caring adult, self-regulation skills, a sense of mastery, and community support.",
+       "Protective factors \u2014 the strongest is a stable, caring relationship with an adult. Others include good schools, safe neighborhoods, routines, and the child's own problem-solving and emotion-regulation skills. Interventions that strengthen these factors work."
+      ],
+      "example": {
+       "q": "Two children grow up in the same low-income neighborhood. One thrives in school and goes on to college; the other struggles and drops out. A policymaker asks what made the difference. What does resilience research say, and what should the policymaker NOT conclude?",
+       "steps": [
+        "First, look for protective factors: the thriving child likely had at least one stable, caring adult relationship, plus routines, school support, or a skill (like self-regulation) that buffered the stress. Resilience is built from ordinary protective factors, not from superhuman toughness.",
+        "Second, note what the difference does NOT prove: it does not prove the struggling child lacked effort or character, and it does not prove poverty is harmless. The same stress can overwhelm one child and be buffered for another, depending on support.",
+        "Third, consider the policy lesson: the factors that helped the thriving child \u2014 a caring adult, a good school, stable routines \u2014 are things policy can strengthen for all children, through early-childhood programs, home visiting, and school funding.",
+        "Conclusion: resilience research is optimistic and practical \u2014 it shows that development under adversity can be protected, and it points to the supports that do the protecting."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is toxic stress, and how is it different from ordinary stress?",
+        "a": "Toxic stress is prolonged, intense stress without adequate adult support, which can change brain development and stress regulation. Ordinary stress is brief and buffered by a caring adult, and it is a normal, even useful, part of learning to cope."
+       },
+       {
+        "q": "According to the family stress model, how does economic hardship affect children?",
+        "a": "Economic hardship increases parents' stress and depression, which makes warm, consistent parenting harder, which in turn affects children's behavior and learning. The effect of poverty runs partly through the family, not just through the lack of money itself."
+       }
+      ],
+      "takeaway": "Poverty harms development through deprivation and chronic stress, but resilience is common: one caring adult, routines, and good schools protect children \u2014 and those are supports policy can provide."
+     },
+     {
+      "title": "Developmental Disorders in Brief",
+      "intro": "Most children develop along typical paths, but some develop differently \u2014 and understanding those differences is one of developmental psychology's most practical jobs. Developmental disorders are not a single thing: some are present from birth, some emerge in early childhood, and they range from specific learning difficulties to broad conditions like autism and intellectual disability. What they share is that early identification and support change outcomes dramatically. This lesson surveys the major conditions, what causes them, and what helps \u2014 without turning children into labels.",
+      "concepts": [
+       "Intellectual disability \u2014 significantly below-average intellectual functioning (IQ roughly below 70) plus limitations in adaptive behavior, beginning in childhood. Causes include genetic conditions (such as Down syndrome), prenatal exposures, and birth complications. Support focuses on skills, independence, and inclusion.",
+       "Autism spectrum disorder \u2014 a neurodevelopmental condition marked by differences in social communication and interaction plus restricted, repetitive patterns of behavior or interests. It is a spectrum: support needs range from minimal to substantial. Early intervention improves outcomes; vaccines do not cause autism.",
+       "ADHD \u2014 attention-deficit/hyperactivity disorder: a persistent pattern of inattention, hyperactivity, and impulsivity that interferes with functioning. It has a strong genetic component and involves differences in executive function and dopamine regulation. Treatment combines behavioral strategies and, often, medication.",
+       "Specific learning disorders \u2014 difficulties in a specific area, such as dyslexia (reading), dyscalculia (math), or dysgraphia (writing), despite normal intelligence. They reflect differences in how the brain processes that kind of information, and they respond to targeted teaching, not to more of the same instruction.",
+       "The label and the child \u2014 a diagnosis should open doors to support, not close them. Labels can help (access to services, understanding) and harm (lowered expectations, stigma). Good practice treats the diagnosis as information about needs, not as a definition of the person."
+      ],
+      "example": {
+       "q": "A 7-year-old reads far below grade level despite normal intelligence, good teaching, and effort. His teacher suggests dyslexia; his parents worry the label will make teachers expect less of him. What should a developmental psychologist say about both the diagnosis and the parents' worry?",
+       "steps": [
+        "First, assess the pattern: dyslexia is a specific difficulty with reading (often with phonological processing \u2014 connecting letters to sounds) in a child whose intelligence and other abilities are normal. A proper assessment would test reading, phonological skills, and IQ to see if the profile fits.",
+        "Second, explain the value of the label: a diagnosis is not a verdict \u2014 it is a key. It unlocks targeted teaching (structured phonics, extra practice with sound-letter mapping) that works for dyslexia, and it explains why 'try harder' has not helped.",
+        "Third, take the parents' worry seriously: labels CAN lower expectations, and that is a real risk. The safeguard is to treat the diagnosis as information about what teaching the child needs, not as a limit on what the child can achieve \u2014 and to keep expectations high while changing the method.",
+        "Conclusion: the diagnosis is worth pursuing because it changes the teaching, not because it changes the child. The child is the same either way; the support is what differs."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the difference between autism spectrum disorder and intellectual disability?",
+        "a": "Autism spectrum disorder is defined by differences in social communication and restricted, repetitive behavior; intellectual disability is defined by below-average intellectual functioning plus limited adaptive behavior. They can co-occur, but they are different conditions \u2014 many autistic people have average or above-average intelligence."
+       },
+       {
+        "q": "Why is early identification of a developmental disorder so important?",
+        "a": "Because the brain is most plastic early in life, so early intervention has the biggest effect \u2014 and because early support prevents secondary problems, like a child with dyslexia falling behind in every subject because reading blocks all learning."
+       }
+      ],
+      "takeaway": "Developmental disorders are specific differences, not verdicts: intellectual disability, autism, ADHD, and learning disorders each have their own pattern \u2014 and early identification plus targeted support changes outcomes, while the label should open doors, not close them."
+     },
+     {
+      "title": "Lifespan Research: What Holds Up?",
+      "intro": "This course has covered a century of developmental research \u2014 from Piaget's stages to the dual-systems model of the teen brain. But science is not a collection of facts; it is a process of testing, revising, and sometimes discarding ideas. Some classic findings hold up beautifully; others have been qualified, corrected, or overturned. The replication crisis in psychology has made this especially clear: famous studies sometimes fail to replicate, and effects that seemed large turn out to be small. This lesson steps back and asks which ideas from this course you can trust, and how to judge the next developmental claim you meet.",
+      "concepts": [
+       "Replication \u2014 repeating a study to check whether the result holds. Findings that replicate across samples, labs, and cultures are trustworthy; findings that only appear once, or only in one lab, are not.",
+       "What holds up \u2014 attachment theory (secure attachment predicts later outcomes), the importance of early language exposure, the harmful effects of chronic stress and poverty, the teen brain's reward-control mismatch, and the benefits of authoritative parenting are all well-replicated.",
+       "What has been revised \u2014 Piaget's stage ages (children are more capable earlier than he thought), the idea that attachment in infancy determines everything (later relationships matter too), the claim that daycare harms children (high-quality daycare is fine or beneficial), and the size of some classic effects.",
+       "Effect sizes and nuance \u2014 most developmental effects are modest and depend on context. A finding like 'breastfeeding improves IQ' or 'screen time harms attention' is usually small, confounded, and easy to exaggerate in headlines. Ask how big the effect is, and what else could explain it.",
+       "How to judge a claim \u2014 ask: was it replicated? How big was the sample? Was it an experiment or a correlation? Who was studied (WEIRD or diverse)? And does it fit with what else is known? A single study is a clue, not a conclusion."
+      ],
+      "example": {
+       "q": "A parenting book claims that a single study proves that children who are read to for 20 minutes a day score 30 points higher on IQ tests, and that parents who do not do this are 'damaging' their children. How should a student of developmental psychology evaluate this claim?",
+       "steps": [
+        "First, ask about replication and size: is this one study or many? A single study with a small sample can produce a large result by chance, and a 30-point IQ difference is implausibly large for any single parenting practice \u2014 most real effects are a few points.",
+        "Second, check for confounds: families who read to their children for 20 minutes a day also tend to have more books, more education, more income, and less stress. The reading may be a marker of a richer environment, not the cause of the IQ difference.",
+        "Third, check the design: unless families were randomly assigned to read or not read, this is correlational. The claim that not reading 'damages' children is a causal claim that the design cannot support.",
+        "Conclusion: shared reading is genuinely good for language and bonding \u2014 the evidence for that is strong \u2014 but the 30-point claim is exaggerated and the guilt is unjustified. The right response is to read with children because it helps, not because a headline threatened you."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is a single study, even a well-done one, not enough to establish a developmental claim?",
+        "a": "Because a single study can be a fluke, use an unusual sample, or have a hidden confound. A claim is trustworthy when it replicates across different samples, labs, and methods \u2014 that convergence is what separates real effects from accidents."
+       },
+       {
+        "q": "Give one classic developmental finding that has held up well and one that has been revised, and say why each changed or did not.",
+        "a": "Attachment theory has held up: secure attachment predicts later social and emotional outcomes across many studies and cultures. Piaget's stage ages have been revised: later research with simpler tasks showed children can conserve and take perspectives earlier than Piaget's tests suggested, so the stages remain useful but the ages are approximate."
+       }
+      ],
+      "takeaway": "Judge developmental claims like a scientist: trust findings that replicate across samples and methods, distrust single-study headlines and huge effect sizes, and remember that most real effects are modest, contextual, and confounded \u2014 which makes them interesting, not useless."
+     },
+     {
+      "title": "Final Project: A Lifespan Case Study",
+      "intro": "This course ends where developmental psychology begins: with a real person, across a whole life. Your final project is a lifespan case study \u2014 you will take one person (real, with their permission, or a detailed fictional case) and trace their development from prenatal life to old age, using the theories and evidence from every module. The goal is not to retell a biography. It is to explain a life with developmental science: to show how biology, family, culture, and history interacted at each stage, and to say what the evidence predicts \u2014 and what it cannot. This lesson tells you how to build that case study, step by step.",
+      "concepts": [
+       "Choosing a case \u2014 pick someone whose life you can document: family stories, interviews, records, and your own observation. A grandparent is an excellent choice. Get permission, protect privacy, and change identifying details if the case will be shared.",
+       "Structure by stage \u2014 organize the case chronologically: prenatal and infancy, childhood, adolescence, early and middle adulthood, late adulthood. For each stage, describe what happened and then analyze it with theory: attachment, Piaget or Vygotsky, Erikson, and the relevant research.",
+       "Using theory well \u2014 a good case study does not force the person into a theory. It tests the theory against the person: where does Erikson fit this life, and where does it not? Where does the person's culture change what the textbook predicts?",
+       "Evidence and honesty \u2014 distinguish what you know from what you infer. Mark guesses as guesses, note where evidence is thin, and consider alternative explanations. A case study that admits uncertainty is stronger than one that pretends to certainty.",
+       "What a good project shows \u2014 that you can apply developmental concepts to a real life, connect stages into a coherent story, and evaluate the science critically. The best projects find something surprising: a theory that fails, a resilience factor nobody expected, or a turning point that changed the trajectory."
+      ],
+      "example": {
+       "q": "A student writes a case study of her grandmother, who grew up poor, left school at 14 to work, married at 19, raised five children, and at 80 says she is 'the happiest I have ever been.' Her draft says: 'She had a hard childhood, so Erikson predicts she should be unhappy, but she is happy, so Erikson is wrong.' What is wrong with this reasoning, and how should she fix it?",
+       "steps": [
+        "First, correct the theory: Erikson does not predict that a hard childhood dooms a person to unhappiness. Each stage offers a crisis to resolve, and people can resolve later stages well even if earlier ones were difficult \u2014 development is not a one-way ratchet.",
+        "Second, look for the missing analysis: the grandmother's generativity (raising five children, guiding grandchildren), her resilience factors (a caring relationship, a sense of purpose), and socioemotional selectivity in old age (investing in close ties) all predict exactly the happiness she reports.",
+        "Third, fix the structure: instead of 'theory vs person,' the case study should ask how the theories explain her life \u2014 where attachment, parenting, culture, and poverty shaped her, and where she changed her own trajectory.",
+        "Conclusion: the best case studies do not defeat theories; they use theories to see the person more clearly \u2014 and the person, in turn, to see the limits of the theories."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is it important to distinguish what you know from what you infer in a case study?",
+        "a": "Because a case study is only as strong as its evidence. Marking guesses as guesses, noting thin evidence, and considering alternative explanations keeps the analysis honest \u2014 and a case study that admits uncertainty is more credible, not less."
+       },
+       {
+        "q": "What makes a lifespan case study a good final project for this course, rather than just a biography?",
+        "a": "Because it requires applying the course's theories and evidence to a real life \u2014 analyzing each stage with attachment, Piaget, Vygotsky, Erikson, and the research \u2014 and evaluating where the theories fit and where they do not, which is the real skill of developmental psychology."
+       }
+      ],
+      "takeaway": "A lifespan case study turns a life into evidence: trace one person through every stage, analyze each stage with theory, admit what you do not know, and let the person test the theories as much as the theories explain the person."
+     }
     ]
    }
   ],
@@ -14660,7 +15261,7 @@
    "project": true
   },
   "mastery_rubric": "Trace physical, cognitive and social development from prenatal life to old age, compare classic developmental theories, and evaluate a lifespan case with evidence. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-15)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-12-02)"
  },
  "PSY210": {
   "modules": [
