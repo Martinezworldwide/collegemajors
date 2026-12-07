@@ -14563,41 +14563,641 @@
    {
     "module_title": "Evolution and the Diversity of Life",
     "lessons": [
-     "Evidence for Evolution",
-     "Natural Selection and Adaptation",
-     "Speciation and the Tree of Life",
-     "The History of Life on Earth",
-     "Classification and the Domains of Life"
+     {
+      "title": "Evidence for Evolution",
+      "intro": "Evolution is not a guess \u2014 it is one of the best-supported explanations in all of science, backed by evidence from fossils, DNA, anatomy, embryos, and living populations observed changing in real time. The power of the case is not any single piece of evidence but the way independent lines of evidence all point to the same conclusion: species change over generations, and all life shares common ancestors. This lesson walks through the strongest evidence and shows how each kind of evidence tests the same idea in a different way.",
+      "concepts": [
+       "The fossil record \u2014 fossils appear in rock layers in a consistent order, from simple single-celled life in the oldest rocks to complex animals and plants in younger ones. Transitional fossils, like Archaeopteryx (part dinosaur, part bird) and early whales with legs, show intermediate forms exactly where evolution predicts them.",
+       "Homologous structures \u2014 different species share the same underlying anatomy because they inherited it from a common ancestor: the human arm, bat wing, whale flipper, and mole forelimb all have the same bones arranged the same way, even though they do different jobs.",
+       "Analogous structures \u2014 similarities that come from similar lifestyles, not shared ancestry: bird and insect wings both fly but are built differently, and the streamlined bodies of dolphins and sharks are convergent solutions, not inherited ones.",
+       "Molecular evidence \u2014 DNA and protein sequences are more similar between closely related species and more different between distant ones. Humans and chimpanzees share about 98\u201399% of their DNA; humans and yeast share the same basic genetic code and many of the same genes.",
+       "Biogeography and direct observation \u2014 species on isolated islands (like Darwin's finches on the Gal\u00e1pagos) resemble nearby mainland species more than species elsewhere; and evolution has been watched directly, as when bacteria evolve antibiotic resistance in a laboratory dish."
+      ],
+      "example": {
+       "q": "A scientist finds fossils of a land animal with four legs in rock layers below fossils of a whale-like animal with small hind legs, which sit below fossils of fully aquatic whales. What does this sequence suggest, and why is the order of the layers important?",
+       "steps": [
+        "First, use the principle that deeper rock layers are older: the land animal lived first, then the animal with small legs, then the fully aquatic whale \u2014 the sequence is a timeline.",
+        "Second, look at the anatomy: the middle fossil is intermediate, with traits of both the land animal (hind legs) and the whale (streamlined, aquatic body), exactly what descent with modification predicts.",
+        "Third, check for independent support: modern whales still have tiny vestigial hip bones inside their bodies, and whale DNA is closest to hippos \u2014 both point to a land-dwelling ancestor.",
+        "Conclusion: the fossils, the vestigial bones, and the DNA all agree on the same history \u2014 whales evolved from land mammals \u2014 which is why layered fossils in sequence are powerful evidence, not isolated curiosities."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why do homologous structures support common ancestry, while analogous structures do not?",
+        "a": "Homologous structures share the same underlying anatomy (same bones in the same arrangement) because they were inherited from one ancestor and then modified for different jobs. Analogous structures only look similar because they solve the same problem \u2014 they are built differently, showing convergent evolution rather than shared ancestry."
+       },
+       {
+        "q": "If humans and chimpanzees share 98\u201399% of their DNA, why do the two species look and behave so differently?",
+        "a": "A small fraction of the genome controls when, where, and how much genes are turned on during development. Differences in gene regulation \u2014 especially in the brain and in development timing \u2014 produce large differences from a nearly identical set of genes."
+       }
+      ],
+      "takeaway": "Fossils in ordered layers, homologous anatomy, DNA comparisons, biogeography, and observed change all converge on the same conclusion: life has changed over time, and all species descend from common ancestors."
+     },
+     {
+      "title": "Natural Selection and Adaptation",
+      "intro": "Natural selection is evolution's engine, and it works on a beautifully simple logic: within any population, individuals vary; some of that variation is inherited; and some variants leave more offspring than others in a given environment. Over generations, the traits that help survival and reproduction become more common, and the population adapts. Nothing in this process requires a plan or a goal \u2014 the environment simply filters variation, generation after generation.",
+      "concepts": [
+       "Variation \u2014 individuals in a population differ in traits like size, color, speed, and disease resistance. Mutation, sexual reproduction, and gene shuffling create this raw material; without variation, selection has nothing to act on.",
+       "Heritability \u2014 for selection to change a population, traits must be passed from parents to offspring. The heritable part of a trait is carried in genes; acquired changes, like a scar or a muscle built by exercise, are not inherited.",
+       "Differential reproductive success \u2014 individuals with traits that fit their environment better tend to survive longer and leave more offspring. Fitness is measured in offspring, not strength or size \u2014 a small mouse that leaves ten pups is fitter than a big one that leaves none.",
+       "Adaptation \u2014 a heritable trait that improves survival or reproduction in a particular environment, such as camouflage coloring, a beak shape that cracks local seeds, or an enzyme that detoxifies a local poison. Adaptations are tuned to environments, not perfect in general.",
+       "Natural selection vs artificial selection \u2014 in nature, the environment does the selecting; in artificial selection, humans choose which individuals breed, as with dogs bred from wolves or corn bred from wild teosinte. The mechanism \u2014 selecting heritable variation \u2014 is the same."
+      ],
+      "example": {
+       "q": "Before the Industrial Revolution, light-colored peppered moths were common in England and dark moths rare. Near soot-blackened industrial towns, dark moths became common. Explain this shift with natural selection, step by step.",
+       "steps": [
+        "First, note the variation: the moth population already contained both light and dark individuals, produced by genetic differences in wing color.",
+        "Second, identify the selective pressure: soot darkened the tree trunks, so light moths resting on dark bark were easy for birds to spot, while dark moths were camouflaged.",
+        "Third, follow the fitness difference: dark moths survived more often and left more dark offspring; light moths were eaten more often, so the light color gene became rarer in those towns.",
+        "Conclusion: the population adapted to the polluted environment in a few generations \u2014 not because individual moths changed color, but because the frequency of the dark trait increased. When pollution later fell, the process reversed, which is exactly what selection predicts."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A farmer sprays a field with insecticide. At first almost all insects die, but a few survive and within a few seasons the insecticide stops working. What happened, and why does stopping the spraying not bring the old susceptible insects back immediately?",
+        "a": "A few insects carried a heritable resistance gene; they survived and passed it on, so the population became mostly resistant. Stopping the spray removes the selection pressure, but the resistance gene does not vanish instantly \u2014 it only declines slowly if it carries a cost, or stays if it costs nothing."
+       },
+       {
+        "q": "Why is 'survival of the fittest' misleading if 'fittest' is read as strongest or fastest?",
+        "a": "Fitness in evolution means reproductive success, not physical power. A slow, weak animal that leaves many offspring is fitter than a strong one that leaves none, and traits like cooperation, camouflage, or good parenting can raise fitness more than strength does."
+       }
+      ],
+      "takeaway": "Natural selection is variation plus heritability plus differential reproduction: the environment filters the traits a population already has, and over generations the population's makeup shifts toward what works where it lives."
+     },
+     {
+      "title": "Speciation and the Tree of Life",
+      "intro": "If natural selection changes populations gradually, how do we get entirely new species \u2014 and how do scientists reconstruct the history that connects them all? Speciation happens when one population splits into two that can no longer interbreed, often because a barrier stops gene flow between them long enough for their gene pools to diverge. The result, repeated over billions of years, is the tree of life: every species alive today is a twig on a branching tree whose trunk reaches back to a single common ancestor.",
+      "concepts": [
+       "Species concepts \u2014 the biological species concept defines a species as a group that can interbreed and produce fertile offspring; it works well for animals but poorly for bacteria and fossils, so scientists also use morphological and genetic definitions where needed.",
+       "Reproductive isolation \u2014 the barriers that split gene pools: geographic isolation (a river or mountain divides a population), behavioral isolation (different mating songs or seasons), and genetic incompatibility (hybrids that are sterile, like mules).",
+       "Allopatric speciation \u2014 speciation driven by a geographic barrier: two separated populations face different environments and accumulate different changes until they can no longer interbreed even if the barrier disappears. Darwin's finches on different Gal\u00e1pagos islands are the classic case.",
+       "Sympatric speciation \u2014 speciation without a geographic barrier, rarer and usually driven by a new ecological niche, such as insects that switch to a different host plant and mate only on that plant.",
+       "Phylogenetic trees \u2014 diagrams of evolutionary relationships built from shared traits and DNA: species that share a recent node are close relatives, and the tree is a hypothesis that new data can revise. A clade is a group that includes an ancestor and all of its descendants."
+      ],
+      "example": {
+       "q": "A river changes course and splits a population of ground squirrels into a north-bank group and a south-bank group. The north side is dry scrub, the south side is damp forest. After 100,000 years the two groups meet again but cannot produce fertile offspring. Explain how speciation happened.",
+       "steps": [
+        "First, the river created geographic isolation: gene flow between the two groups stopped, so each group's gene pool evolved independently.",
+        "Second, each side faced different selection pressures \u2014 dry scrub favored water conservation and pale camouflage, damp forest favored disease resistance and dark camouflage \u2014 so different traits spread in each population.",
+        "Third, over thousands of generations the two populations accumulated genetic differences, including changes in mating behavior and chromosome structure, so their gametes no longer combined into fertile offspring.",
+        "Conclusion: one species became two by allopatric speciation \u2014 isolation plus different environments plus time produced reproductive isolation, which is the definition of separate species."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Two bird species look almost identical and live in the same forest, but one sings at dawn and the other at dusk, and they never mate. What kind of reproductive isolation is this, and why does it matter for speciation?",
+        "a": "This is behavioral (temporal) isolation \u2014 a difference in mating behavior or timing that prevents gene flow. It matters because without gene flow the two groups' gene pools stay separate, allowing them to diverge into distinct species even while living side by side."
+       },
+       {
+        "q": "On a phylogenetic tree, humans and chimpanzees share a more recent node with each other than either does with gorillas. What does that tell you, and what would it mean if the tree placed gorillas as the closest relative of humans instead?",
+        "a": "It tells you humans and chimpanzees share a more recent common ancestor with each other than with gorillas \u2014 they are more closely related. If the tree placed gorillas closest to humans, it would mean the data were re-analyzed and the hypothesis of relationships changed, which is how science works: trees are revised as new DNA evidence arrives."
+       }
+      ],
+      "takeaway": "Speciation is what happens when gene flow stops and populations diverge until they can no longer interbreed \u2014 and the tree of life is the map of those splits, built from shared traits and DNA, with every living species connected to one ancient common ancestor."
+     },
+     {
+      "title": "The History of Life on Earth",
+      "intro": "Earth is about 4.6 billion years old, and life has occupied most of that time \u2014 but for the first two billion years it was single-celled, and the familiar plants and animals are newcomers. The history of life is written in rocks: the oldest fossils are chemical traces and microscopic cells, the first complex animals appear in the Cambrian explosion, and the story since then is a series of innovations (photosynthesis, sex, multicellularity, land) punctuated by mass extinctions that cleared the way for new groups. Knowing this timeline turns today's diversity into a story with causes, not a static list.",
+      "concepts": [
+       "The geologic timescale \u2014 Earth's history is divided into eons, eras, and periods, dated by radiometric dating of rocks. The Precambrian covers the first ~4 billion years; the Phanerozoic eon, the last ~541 million years, holds almost all visible animal and plant life.",
+       "First life and photosynthesis \u2014 life appeared by about 3.8 billion years ago, probably in warm shallow water; cyanobacteria evolved oxygen-producing photosynthesis around 2.4 billion years ago, slowly filling the atmosphere with oxygen and making aerobic respiration possible.",
+       "The Cambrian explosion \u2014 about 541 million years ago, most major animal body plans appeared in the fossil record within a few tens of millions of years, including the first arthropods, mollusks, and chordates \u2014 the lineage that includes vertebrates.",
+       "Colonization of land \u2014 plants moved onto land around 470 million years ago, followed by arthropods and then vertebrates (amphibians around 370 million years ago). Each move required new adaptations: waterproofing, support against gravity, and reproduction away from water.",
+       "Mass extinctions \u2014 five major extinctions reset the course of life, most famously the asteroid impact 66 million years ago that ended the non-avian dinosaurs and opened the way for mammals, including primates, to diversify."
+      ],
+      "example": {
+       "q": "A student says: 'Dinosaurs ruled for over 160 million years and then just died out, and mammals took over immediately.' Correct the story with the timeline and the mechanism.",
+       "steps": [
+        "First, get the dates right: dinosaurs dominated the Mesozoic era for about 165 million years, while early mammals were small and mostly nocturnal for most of that time.",
+        "Second, identify the event: about 66 million years ago an asteroid roughly 10 km across struck the Yucat\u00e1n, throwing dust into the atmosphere, blocking sunlight, collapsing photosynthesis, and starving food chains.",
+        "Third, note the pattern: the extinction was selective \u2014 large animals that needed a lot of food died, while small mammals, birds, and many plants survived by sheltering, hibernating, or living on seeds and detritus.",
+        "Conclusion: mammals did not win a contest with dinosaurs; they inherited an emptied world after a catastrophe, and their diversification over the next 66 million years \u2014 including primates and eventually humans \u2014 was an opportunistic radiation into niches the dinosaurs had occupied."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why did oxygen-producing photosynthesis change the history of life so dramatically, even though it happened billions of years before animals existed?",
+        "a": "It filled the atmosphere with oxygen, which made aerobic respiration possible \u2014 a far more efficient way to release energy from food. That energy surplus later supported larger, more active, multicellular bodies, and the ozone layer formed from oxygen also shielded land from UV radiation, making land colonization possible."
+       },
+       {
+        "q": "If the fossil record is incomplete, how can scientists be confident about the order of major events like the Cambrian explosion or the origin of land plants?",
+        "a": "Confidence comes from many independent sources agreeing: fossils in dated rock layers worldwide, radiometric dates, molecular clocks that estimate divergence times from DNA differences, and the physical chemistry of ancient rocks. No single fossil carries the case; the convergence of many lines does."
+       }
+      ],
+      "takeaway": "Life's story spans 3.8 billion years \u2014 single cells first, then oxygen, then complex animals in the Cambrian, then land, then a series of extinctions that cleared the way for the groups that dominate today, mammals among them."
+     },
+     {
+      "title": "Classification and the Domains of Life",
+      "intro": "There are millions of species on Earth, and naming them is not bookkeeping \u2014 it is a hypothesis about how they are related. Modern classification (taxonomy) groups organisms by shared ancestry, not just by looks, which is why DNA has reshuffled the tree repeatedly. The biggest split of all is the three domains \u2014 Bacteria, Archaea, and Eukarya \u2014 a division discovered only when scientists compared the molecular machinery of cells and found that some 'bacteria' are more closely related to us than to other bacteria.",
+      "concepts": [
+       "Binomial nomenclature \u2014 every species gets a two-part Latin name, genus + species (Homo sapiens), invented by Linnaeus. The genus is capitalized, the species is lowercase, and the name is italicized; it gives every organism one unambiguous label worldwide.",
+       "Taxonomic hierarchy \u2014 from broad to specific: domain, kingdom, phylum, class, order, family, genus, species. Organisms in the same genus are close relatives; those sharing only a domain are distant cousins.",
+       "The three domains \u2014 Bacteria (single-celled prokaryotes, the most common organisms on Earth), Archaea (prokaryotes with distinctive membranes and molecular machinery, often in extreme environments), and Eukarya (organisms with a nucleus \u2014 animals, plants, fungi, protists).",
+       "Why Archaea are separate \u2014 Archaea look like bacteria under a microscope, but their ribosomal RNA and membrane chemistry are closer to eukaryotes. Carl Woese discovered this by comparing rRNA sequences in 1977, splitting the old two-kingdom view.",
+       "Cladistics and monophyly \u2014 modern groups should be monophyletic: an ancestor plus ALL of its descendants. That is why birds are now classified as a branch of dinosaurs \u2014 excluding them would leave the dinosaur group paraphyletic, an artificial grouping."
+      ],
+      "example": {
+       "q": "A newly discovered single-celled organism lives in a boiling acidic hot spring. Under a light microscope it looks exactly like a bacterium. How would a scientist decide whether it belongs in Bacteria or Archaea, and why would appearance alone be misleading?",
+       "steps": [
+        "First, recognize that appearance is a weak guide: both domains are single-celled prokaryotes with no nucleus, so a microscope cannot tell them apart.",
+        "Second, sequence its ribosomal RNA genes and compare them to known organisms \u2014 the same method Woese used in 1977. The rRNA sequence places it on the tree by ancestry, not by looks.",
+        "Third, check the membrane chemistry: archaeal membranes use ether-linked lipids (often branched), while bacterial membranes use ester-linked lipids \u2014 a molecular signature that confirms the domain.",
+        "Conclusion: if its rRNA and membrane chemistry match Archaea, it is an archaeon despite looking like a bacterium \u2014 classification follows evolutionary history, and the hot-spring habitat fits, since many archaea are extremophiles."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is 'fish' not a valid clade in modern classification, even though everyone knows what a fish is?",
+        "a": "Because 'fish' excludes some descendants of the fish ancestor \u2014 tetrapods (including us) evolved from lobe-finned fish, so a group containing all fish but not land vertebrates is paraphyletic. A true clade must include the ancestor and all its descendants, so either fish includes us or it is not a clade."
+       },
+       {
+        "q": "A student finds a mushroom and calls it a plant because it grows from the ground and does not move. What classification error is being made, and what is the correct kingdom?",
+        "a": "The student is classifying by habitat and appearance instead of ancestry and biology. Mushrooms are fungi: they are heterotrophs that absorb nutrients, have chitin in their cell walls, and are genetically closer to animals than to plants \u2014 so they belong in kingdom Fungi, not Plantae."
+       }
+      ],
+      "takeaway": "Classification is a map of ancestry: two Latin names per species, a hierarchy from domain to species, three domains discovered through DNA \u2014 and a group only counts if it includes an ancestor and all of its descendants."
+     }
     ]
    },
    {
     "module_title": "Plant Form and Function",
     "lessons": [
-     "Plant Anatomy: Roots, Stems, Leaves",
-     "Photosynthesis in Depth",
-     "Water and Nutrient Transport",
-     "Plant Responses and Hormones",
-     "Plant Reproduction and Life Cycles"
+     {
+      "title": "Plant Anatomy: Roots, Stems, Leaves",
+      "intro": "A plant is a solar-powered chemical factory that never moves, so its body is built around three jobs: anchoring and absorbing, supporting and transporting, and capturing light. Roots, stems, and leaves are the three organs that do these jobs, and each one is shaped by the problem it solves \u2014 roots spread through soil hunting water, stems hold leaves up to the light, and leaves are thin, flat solar panels packed with chloroplasts. Once you see the organs as solutions, the anatomy makes sense.",
+      "concepts": [
+       "Roots \u2014 anchor the plant and absorb water and minerals. A taproot system (one deep main root, like a carrot) reaches deep water; a fibrous system (many thin roots, like grass) grips topsoil and prevents erosion. Root hairs hugely increase the absorbing surface area.",
+       "Stems \u2014 support leaves and flowers and transport materials. Xylem carries water upward; phloem carries sugars. The stem grows from apical meristems at the tip and, in woody plants, thickens from lateral meristems (the vascular cambium).",
+       "Leaves \u2014 the main site of photosynthesis. The blade maximizes light capture; the cuticle and epidermis limit water loss; stomata (pores, usually on the underside) let CO\u2082 in and oxygen and water vapor out; mesophyll cells inside are packed with chloroplasts.",
+       "Meristems \u2014 regions of undifferentiated, dividing cells that let plants grow throughout their lives (indeterminate growth). Apical meristems lengthen shoots and roots; lateral meristems thicken woody stems and roots.",
+       "Dermal, ground, and vascular tissue \u2014 the three tissue systems: dermal tissue (epidermis) protects, ground tissue (parenchyma, collenchyma, sclerenchyma) fills and supports, and vascular tissue (xylem and phloem) transports. Every organ is a combination of the three."
+      ],
+      "example": {
+       "q": "A gardener moves a young tomato plant and accidentally tears off most of its root hairs. The plant wilts badly the same afternoon, even though the soil is wet. Why did losing the root hairs cause wilting when the main roots are still intact?",
+       "steps": [
+        "First, identify what root hairs do: they are tiny extensions of root epidermal cells that multiply the root's surface area many times over \u2014 nearly all water absorption happens through them.",
+        "Second, trace the water balance: the leaves keep losing water through transpiration, and the plant replaces it from the soil; with the root hairs gone, uptake drops far below the rate of loss.",
+        "Third, explain the wilt: cells lose turgor pressure \u2014 the internal water pressure that keeps stems and leaves stiff \u2014 so the plant droops even though water is available in the soil.",
+        "Conclusion: the main root is mostly a pipeline and an anchor; the root hairs are the actual intake surface. The plant will recover only when new root hairs grow, which is why transplanting is best done with the root ball intact."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why are most leaves thin and flat, and what would go wrong if a leaf were thick and round like a ball?",
+        "a": "Thin and flat maximizes surface area for light capture while keeping the distance short for gases to diffuse to the chloroplasts. A ball-shaped leaf would have little surface for light relative to its volume, and CO\u2082 would take too long to diffuse to the cells in the middle."
+       },
+       {
+        "q": "A tree's trunk grows wider each year. Which tissue is responsible, and what does it produce on each side?",
+        "a": "The vascular cambium, a lateral meristem. Each growing season it produces secondary xylem (wood) toward the inside and secondary phloem (inner bark) toward the outside, which is why the trunk thickens year after year."
+       }
+      ],
+      "takeaway": "Roots absorb and anchor, stems support and transport, leaves capture light \u2014 three organs, three tissue systems, and a lifetime of growth from meristems that never stop dividing."
+     },
+     {
+      "title": "Photosynthesis in Depth",
+      "intro": "Photosynthesis is the process that feeds nearly all life on Earth: plants, algae, and cyanobacteria take sunlight, water, and carbon dioxide and turn them into sugar and oxygen. The equation looks simple \u2014 6CO\u2082 + 6H\u2082O + light \u2192 C\u2086H\u2081\u2082O\u2086 + 6O\u2082 \u2014 but inside a chloroplast it happens in two linked stages, and the details explain everything from why leaves are green to why a plant in a dark closet dies. This lesson goes inside the chloroplast to see how light energy becomes chemical energy, and then becomes sugar.",
+      "concepts": [
+       "Chloroplast structure \u2014 photosynthesis happens in chloroplasts: the light reactions run on the thylakoid membranes (stacked into grana), and the Calvin cycle runs in the surrounding fluid, the stroma. Chlorophyll pigments sit in the thylakoids.",
+       "The light reactions \u2014 sunlight excites electrons in chlorophyll; the energy is used to split water (releasing O\u2082), pump protons, and make ATP and NADPH. These are the energy-carrying products the next stage needs.",
+       "The Calvin cycle \u2014 in the stroma, the enzyme rubisco fixes CO\u2082 onto a 5-carbon molecule, and the resulting sugars are built using ATP and NADPH from the light reactions. It takes three turns of the cycle to make one 3-carbon sugar (G3P) that can leave to build glucose.",
+       "Why leaves are green \u2014 chlorophyll absorbs red and blue light best and reflects green, which is why leaves look green. Accessory pigments (carotenoids) absorb other wavelengths and protect the leaf from excess light.",
+       "Photorespiration and C4/CAM plants \u2014 in hot, dry conditions rubisco grabs oxygen instead of CO\u2082, wasting energy (photorespiration). C4 plants (corn, sugarcane) fix carbon in a separate step first; CAM plants (cacti) open stomata at night, both reducing the waste."
+      ],
+      "example": {
+       "q": "A student puts a water plant in a test tube, shines light on it, and counts bubbles of oxygen. The bubble rate rises as the light gets brighter \u2014 then levels off even when the light is made much brighter. Why does the rate plateau?",
+       "steps": [
+        "First, identify the limiting factor at low light: light energy is scarce, so more light means more water split and more oxygen released \u2014 the light reactions set the pace.",
+        "Second, find what limits the rate at high light: the Calvin cycle can only fix CO\u2082 so fast, because rubisco works at a fixed maximum rate and the CO\u2082 supply from the water is limited.",
+        "Third, check the other inputs: if CO\u2082 runs low, the ATP and NADPH from the light reactions have nowhere to go, so extra light energy cannot be used and the oxygen rate stays flat.",
+        "Conclusion: photosynthesis is limited by whichever input is scarcest \u2014 light at low brightness, then CO\u2082 or enzyme speed at high brightness. This is the law of limiting factors, and it is why greenhouse growers add CO\u2082, not just more lamps."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A plant is kept in green light only. Will it photosynthesize well? Explain using what you know about chlorophyll.",
+        "a": "No \u2014 chlorophyll absorbs red and blue light and reflects green, so green light is mostly bounced off or transmitted rather than captured. The plant would photosynthesize poorly and grow slowly, if at all."
+       },
+       {
+        "q": "Why do desert cacti open their stomata at night instead of during the day, and what problem does that solve?",
+        "a": "Opening stomata during the hot day would lose huge amounts of water to evaporation. CAM plants open stomata at night when it is cool, store the CO\u2082 as an organic acid, and run the Calvin cycle during the day with stomata closed \u2014 trading a slower pace for water conservation."
+       }
+      ],
+      "takeaway": "Photosynthesis has two stages: the light reactions on the thylakoids make ATP and NADPH and release oxygen, and the Calvin cycle in the stroma uses them to fix carbon into sugar \u2014 with the whole process limited by whichever input (light, water, or CO\u2082) is scarcest."
+     },
+     {
+      "title": "Water and Nutrient Transport",
+      "intro": "A tall tree can lift hundreds of liters of water a day from its roots to leaves 30 metres up \u2014 with no pump and no moving parts. Plants move water with physics, not muscle: evaporation from the leaves pulls a continuous column of water upward through dead, hollow xylem cells, while sugars move through living phloem by a pressure difference between sources and sinks. Understanding these two transport systems explains wilting, why trees stop growing in drought, and why a girdled tree dies.",
+      "concepts": [
+       "Transpiration \u2014 water evaporates from leaves through stomata. This loss creates the pull that drives water uptake, and it also cools the leaf. A large tree can transpire hundreds of liters on a hot day.",
+       "Cohesion-tension theory \u2014 water molecules stick to each other (cohesion) through hydrogen bonds and to xylem walls (adhesion), so the evaporation pull at the top drags a continuous column of water up from the roots, like sucking through a very long straw with no air gaps.",
+       "Xylem \u2014 dead, hollow, lignin-reinforced cells (vessels and tracheids) that carry water and dissolved minerals upward. Because the cells are dead, transport costs the plant no energy \u2014 it runs on evaporation.",
+       "Phloem and pressure flow \u2014 living sieve-tube cells carry sugar from sources (leaves, where sugar is made) to sinks (roots, fruits, growing tips). Sugar is actively loaded into the phloem, water follows by osmosis, and the resulting pressure pushes the sap toward the sink.",
+       "Mineral nutrition \u2014 plants need macronutrients (nitrogen, phosphorus, potassium, and others) from the soil, absorbed as ions by roots. Nitrogen is usually the most limiting nutrient, which is why fertilizer works \u2014 and why excess fertilizer runs off and pollutes waterways."
+      ],
+      "example": {
+       "q": "A forester strips a ring of bark (including the phloem) from around a tree trunk \u2014 a practice called girdling. The tree's leaves stay green and healthy for weeks, but the roots die and the tree eventually falls. Explain both observations.",
+       "steps": [
+        "First, locate the tissues: the phloem sits just under the bark, while the xylem (wood) is deeper. Girdling removes the phloem but leaves the xylem intact.",
+        "Second, trace the water: xylem still carries water and minerals from the roots to the leaves, so the canopy stays hydrated and green for a while.",
+        "Third, trace the sugar: phloem carries sugar from the leaves down to the roots, and with the phloem cut, the roots receive no food \u2014 they cannot respire, grow, or absorb minerals, and they starve.",
+        "Conclusion: the leaves look fine because their supply line is intact, but the roots die because theirs is cut. Once the roots fail, water uptake stops and the whole tree dies \u2014 which is why girdling kills a tree from the bottom up."
+       ]
+      },
+      "practice": [
+       {
+        "q": "On a hot, dry, windy day, a plant's stomata close. What happens to its water uptake, and why does closing the stomata also slow photosynthesis?",
+        "a": "Water uptake falls because less evaporation means less transpiration pull dragging water up the xylem. Photosynthesis slows because closed stomata block CO\u2082 from entering, so the Calvin cycle runs short of its raw material \u2014 the plant trades food production for water conservation."
+       },
+       {
+        "q": "A plant's roots are in waterlogged, oxygen-poor soil. Why does it struggle to take up minerals even though the minerals are dissolved in the water around it?",
+        "a": "Mineral uptake is mostly active transport, which needs ATP from cellular respiration \u2014 and respiration needs oxygen. In waterlogged soil the roots cannot respire, so they cannot power the pumps that pull minerals in, even when minerals are plentiful."
+       }
+      ],
+      "takeaway": "Water rises through dead xylem pulled by evaporation (cohesion-tension), sugars move through living phloem pushed by pressure from source to sink, and both systems depend on energy, water, and the soil's mineral supply."
+     },
+     {
+      "title": "Plant Responses and Hormones",
+      "intro": "Plants cannot run from danger or walk toward food, so they respond to their environment by growing \u2014 toward light, away from gravity, around obstacles, and with the seasons. These responses are controlled by hormones, chemical signals that travel through the plant and change how cells grow or divide. A seedling bending toward a window, a vine curling around a fence, and a tree dropping its leaves in autumn are all hormone-driven decisions made without a brain.",
+      "concepts": [
+       "Tropisms \u2014 growth toward or away from a stimulus: phototropism (toward light), gravitropism (roots grow down, shoots grow up), and thigmotropism (touch, as in vines coiling around a support). Growth happens because one side of the organ grows faster than the other.",
+       "Auxin \u2014 the main growth hormone. Made in shoot tips, it moves downward and makes cells on the shaded side of a stem elongate faster, bending the stem toward light. In roots, high auxin inhibits growth, which helps roots bend downward.",
+       "Gibberellins \u2014 promote stem elongation and seed germination. They are why some dwarf plants stay short (they cannot make or respond to gibberellin) and why spraying gibberellin makes seedless grapes grow larger.",
+       "Abscisic acid (ABA) \u2014 the stress hormone: it closes stomata during drought and keeps seeds dormant until conditions are right. Cytokinins promote cell division and delay leaf aging; ethylene triggers fruit ripening and leaf drop.",
+       "Photoperiodism \u2014 plants measure day length to time flowering and dormancy, using the pigment phytochrome. Short-day plants flower when nights lengthen (chrysanthemums in autumn); long-day plants flower when nights shorten (spinach in spring)."
+      ],
+      "example": {
+       "q": "A student puts a potted seedling on a windowsill and turns the pot 180\u00b0 every morning. After a week the seedling is leaning sideways in a zigzag. Explain the bending, and predict what would happen if the seedling were kept in complete darkness.",
+       "steps": [
+        "First, identify the response: the seedling bends toward the window \u2014 positive phototropism \u2014 because light is coming from one side only.",
+        "Second, trace the hormone: auxin is produced in the shoot tip and moves to the shaded side of the stem, where it makes those cells elongate faster, bending the stem toward the light.",
+        "Third, explain the zigzag: turning the pot each morning moves the light to the other side, so the shaded side flips and the stem bends back the other way, producing the zigzag pattern.",
+        "Conclusion: in complete darkness there would be no light gradient, so auxin would spread evenly and the seedling would grow straight up \u2014 pale and stretched (etiolated) as it searches for light it cannot find."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A gardener prunes the tip off a hedge plant, and the plant becomes bushier, growing many side branches. Why does removing the tip cause this?",
+        "a": "The shoot tip produces auxin, which suppresses the growth of side buds (apical dominance). Removing the tip removes the auxin source, so the side buds are released and grow out, making the plant bushy."
+       },
+       {
+        "q": "Bananas are often shipped green and ripened with ethylene gas at the destination. Why does this work, and why does one ripe banana in a fruit bowl ripen the others faster?",
+        "a": "Ethylene is the hormone that triggers ripening; adding it starts the ripening program in the green bananas. A ripe banana releases ethylene gas itself, which spreads to its neighbours and triggers their ripening too \u2014 one ripe fruit speeds up the whole bowl."
+       }
+      ],
+      "takeaway": "Plants respond by growing, not moving: auxin bends stems toward light, gibberellins stretch and wake seeds, ABA closes stomata and enforces dormancy, and ethylene ripens fruit \u2014 hormones as a chemical control system with no brain required."
+     },
+     {
+      "title": "Plant Reproduction and Life Cycles",
+      "intro": "A flower is a plant's way of having sex without moving: it uses color, scent, and nectar to hire animals as couriers, carrying pollen from one flower to another. But flowers are only the visible half of a plant's life cycle \u2014 every land plant alternates between two generations, a spore-producing sporophyte and a gamete-producing gametophyte, and the balance between them has shifted dramatically across plant evolution. Understanding alternation of generations explains why mosses look so different from ferns, and why a pine cone is not a flower.",
+      "concepts": [
+       "Alternation of generations \u2014 land plants cycle between a diploid sporophyte (which makes spores by meiosis) and a haploid gametophyte (which makes gametes by mitosis). In mosses the gametophyte dominates; in ferns and seed plants the sporophyte dominates.",
+       "Flowers and pollination \u2014 a flower's parts are sepals, petals, stamens (anther + filament, making pollen), and carpels (stigma, style, ovary, making ovules). Pollination is the transfer of pollen to a stigma, by wind or by animal pollinators attracted by nectar, color, and scent.",
+       "Double fertilization \u2014 unique to flowering plants: one sperm fertilizes the egg to make the embryo, and a second sperm fuses with two other nuclei to make the endosperm, the food store inside the seed. The ovary then develops into a fruit.",
+       "Seeds and fruits \u2014 a seed is an embryo plus food plus a protective coat, built to survive and travel; a fruit is the ripened ovary (sometimes with other tissues) that helps the seed disperse \u2014 by wind, water, animals, or explosion.",
+       "Asexual reproduction \u2014 plants also clone themselves: runners (strawberries), bulbs, tubers, and cuttings produce genetically identical offspring. It is fast and reliable in a stable environment, but it produces no new genetic combinations."
+      ],
+      "example": {
+       "q": "A gardener plants two apple trees of the same variety side by side and gets almost no fruit. A neighbour says the trees are self-incompatible and she should plant a different variety nearby. Explain why the two identical trees failed and why a different variety would fix it.",
+       "steps": [
+        "First, understand the problem: many apple varieties are self-incompatible \u2014 pollen from a flower cannot fertilize ovules of the same variety, a genetic mechanism that prevents inbreeding.",
+        "Second, see why two trees of the same variety fail: they are genetically identical (both are clones of the same cultivar), so every pollen grain is effectively 'self' pollen and is rejected by the stigma.",
+        "Third, explain the fix: a different variety carries different incompatibility alleles, so its pollen is recognized as foreign, fertilizes the ovules, and triggers double fertilization and fruit development.",
+        "Conclusion: the trees were healthy and flowering, but no fertilization happened \u2014 so no fruit. Planting a compatible pollinator variety nearby supplies the foreign pollen the system requires."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why do ferns need a damp environment to reproduce sexually, while flowering plants do not?",
+        "a": "Ferns release spores that grow into small gametophytes, and their sperm must swim through a film of water to reach the egg. Flowering plants package the male gametophyte as pollen, which travels by wind or animal, so fertilization does not need free water."
+       },
+       {
+        "q": "A strawberry plant sends out runners that root and form new plants. What is the advantage of this, and what is the risk compared with making seeds?",
+        "a": "The advantage is speed and certainty: the new plants are clones of a proven, successful parent and establish quickly without pollinators. The risk is no genetic diversity \u2014 if a disease strikes, every clone is equally vulnerable, and the population cannot adapt."
+       }
+      ],
+      "takeaway": "Land plants alternate sporophyte and gametophyte generations; flowering plants hide the gametophyte inside pollen and ovules, use double fertilization to make a seed with its own food supply, and spread by fruit \u2014 while cloning by runners and bulbs trades diversity for speed."
+     }
     ]
    },
    {
     "module_title": "Animal Form and Function",
     "lessons": [
-     "Body Plans and Tissues",
-     "Nutrition and Digestion",
-     "Circulation and Respiration",
-     "The Nervous and Endocrine Systems",
-     "Homeostasis and Feedback Loops"
+     {
+      "title": "Body Plans and Tissues",
+      "intro": "Animals come in an astonishing variety of shapes, but almost all of them are built from the same four tissue types arranged around a body plan that follows a few simple rules: symmetry, layers, and a body cavity. A jellyfish and a human look nothing alike, yet both have epithelial, connective, muscle, and nervous tissue, and both follow a plan set down in the first days of embryonic development. This lesson is the anatomy of anatomy \u2014 the vocabulary you need before any organ system makes sense.",
+      "concepts": [
+       "The four tissue types \u2014 epithelial tissue covers surfaces and lines cavities; connective tissue (bone, blood, fat, tendons) supports and connects; muscle tissue contracts; nervous tissue carries signals. Every organ is a combination of two or more of them.",
+       "Epithelial tissue \u2014 sheets of tightly packed cells with little space between them. Skin protects, gut lining absorbs, and glandular epithelium secretes. Its cells sit on a basement membrane and are constantly replaced.",
+       "Connective tissue \u2014 cells scattered in a matrix they produce: bone's matrix is hard with calcium salts, cartilage's is flexible, blood's matrix is liquid plasma, and fat stores energy. It is the body's packing, scaffolding, and transport system.",
+       "Muscle and nervous tissue \u2014 skeletal muscle moves bones voluntarily, smooth muscle moves organs involuntarily, cardiac muscle powers the heart; neurons transmit electrical signals and glial cells support them. Both are specialized for speed of response.",
+       "Body plans \u2014 symmetry (radial, like a jellyfish, vs bilateral, like a human), germ layers (ectoderm, mesoderm, endoderm \u2014 which tissues each becomes), and the body cavity (coelom): a fluid-filled space that cushions organs and lets them move independently."
+      ],
+      "example": {
+       "q": "A doctor tells a patient that a burn damaged the epidermis but not the dermis, and that the skin will heal on its own. A deeper burn that destroyed the dermis needs a skin graft. Explain the difference using tissue structure.",
+       "steps": [
+        "First, identify the layers: the epidermis is epithelial tissue \u2014 sheets of cells with stem cells at the base that divide constantly and replace the surface. The dermis is connective tissue with blood vessels, nerves, and the structures that support the epidermis.",
+        "Second, explain the shallow burn: the epidermis's stem cells survive at the wound edges and divide to rebuild the sheet, so the skin regenerates without help.",
+        "Third, explain the deep burn: destroying the dermis removes the blood supply and the scaffold the epidermis grows on, so the surface cannot rebuild itself \u2014 a graft supplies new dermis and epithelium.",
+        "Conclusion: the difference is not just depth but tissue type \u2014 epithelium regenerates from its own stem cells, while connective tissue damage removes the support structure, which is why grafts are needed."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is blood classified as connective tissue, even though it is a liquid and looks nothing like bone or tendon?",
+        "a": "Because it fits the connective-tissue definition: cells (red cells, white cells, platelets) scattered in an extracellular matrix (plasma) that they do not fill, and it connects and transports \u2014 carrying oxygen, nutrients, and wastes between every organ. The matrix is liquid instead of solid, but the organization is the same."
+       },
+       {
+        "q": "A flatworm is acoelomate (no body cavity), an earthworm is coelomate. What does the coelom give the earthworm that the flatworm lacks?",
+        "a": "A fluid-filled cavity that cushions the internal organs, gives the gut room to move independently of the body wall, and acts as a hydrostatic skeleton for burrowing. Without it, the flatworm's organs are packed directly into solid tissue and its body must stay flat so every cell is near the surface for gas exchange."
+       }
+      ],
+      "takeaway": "Four tissues build every animal \u2014 epithelium covers, connective tissue supports and connects, muscle contracts, nervous tissue signals \u2014 organized by symmetry, germ layers, and a body cavity that lets complex bodies work."
+     },
+     {
+      "title": "Nutrition and Digestion",
+      "intro": "Every animal is a heterotroph: it must eat other organisms to get the energy and building materials it needs, and then break that food down into molecules small enough to absorb. Digestion is a two-part job \u2014 mechanical and chemical \u2014 carried out by a tube (the gut) with specialized regions, each tuned to one step. The human digestive system is a good model: mouth to anus, with enzymes, acid, and a huge absorptive surface in the small intestine, plus a liver and pancreas running the chemical support.",
+      "concepts": [
+       "Heterotrophs and nutrients \u2014 animals need macronutrients (carbohydrates, proteins, fats) for energy and building, plus vitamins and minerals in small amounts. Essential amino acids and essential fatty acids cannot be made by the body and must come from food.",
+       "Mechanical vs chemical digestion \u2014 mechanical digestion (chewing, stomach churning) breaks food into smaller pieces to increase surface area; chemical digestion uses enzymes to break large molecules into monomers: amylase for starch, proteases for protein, lipase for fat.",
+       "The human gut in order \u2014 mouth (saliva, amylase, chewing), esophagus (peristalsis), stomach (acid pH ~2, pepsin begins protein digestion, churning), small intestine (most digestion and absorption, with bile from the liver and enzymes from the pancreas), large intestine (water absorption, gut bacteria).",
+       "Absorption in the small intestine \u2014 villi and microvilli multiply the surface area to roughly the size of a tennis court. Nutrients cross into capillaries (sugars, amino acids) or lymph vessels (fats), and the blood carries them to the liver first for processing.",
+       "Gut microbes \u2014 trillions of bacteria in the large intestine ferment undigested fiber, make some vitamins (K, some B vitamins), and train the immune system. Their composition shifts with diet and affects digestion, immunity, and even mood."
+      ],
+      "example": {
+       "q": "A patient has their gallbladder removed. Their doctor says they can still digest fat, but should eat smaller, lower-fat meals. Why does losing the gallbladder matter if the liver still makes bile?",
+       "steps": [
+        "First, identify what bile does: bile emulsifies fat \u2014 it breaks large fat globules into tiny droplets, hugely increasing the surface area lipase can attack. Without it, fat digestion is slow and incomplete.",
+        "Second, identify the gallbladder's job: it stores bile made by the liver and releases a large squirt into the small intestine when a fatty meal arrives.",
+        "Third, see what changes without it: the liver still makes bile, but it now trickles continuously into the intestine instead of arriving in a big, well-timed dose \u2014 so a large fatty meal overwhelms the supply.",
+        "Conclusion: fat digestion still works, but its capacity per meal is lower. Small, lower-fat meals match the slow trickle of bile, while a big fatty meal would leave much of the fat undigested."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does the stomach not digest itself, given that it is full of acid strong enough to dissolve meat and the enzyme pepsin?",
+        "a": "The stomach lining is protected by a thick layer of mucus and bicarbonate that neutralizes acid at the wall, and the epithelial cells replace themselves rapidly (every few days). When the mucus barrier fails \u2014 as with excess alcohol or certain bacteria \u2014 the acid attacks the wall and an ulcer forms."
+       },
+       {
+        "q": "A marathon runner eats a big meal of pasta the night before a race. Why pasta, and why the night before rather than an hour before the start?",
+        "a": "Pasta is rich in starch, which is digested to glucose and stored as glycogen in muscles and liver \u2014 the fuel the runner will burn. Eating it the night before gives time to digest and store it; eating an hour before would divert blood to the gut during the race and risk cramps and nausea."
+       }
+      ],
+      "takeaway": "Digestion is a staged pipeline \u2014 mechanical breakdown, then enzymes in acid and alkaline steps, then absorption across the villi of the small intestine \u2014 with the liver, pancreas, and gut microbes doing the chemical support work."
+     },
+     {
+      "title": "Circulation and Respiration",
+      "intro": "Cells need oxygen and food delivered, and wastes carried away \u2014 and in a body with billions of cells, diffusion alone is far too slow. Animals solve this with two coupled systems: the respiratory system brings oxygen in and carbon dioxide out, and the circulatory system carries gases, nutrients, and wastes around the body. In humans the two meet in the lungs, where the heart's double circuit sends blood to the lungs and then to the tissues, over and over, about 100,000 times a day.",
+      "concepts": [
+       "The double circulation \u2014 the heart has two pumps in one: the pulmonary circuit sends deoxygenated blood to the lungs to pick up oxygen, and the systemic circuit sends oxygenated blood to the body. The left ventricle's thick wall generates the pressure for the long systemic trip.",
+       "Blood composition \u2014 plasma (the liquid, carrying proteins, nutrients, and wastes), red blood cells (packed with hemoglobin, which binds oxygen), white blood cells (immune defense), and platelets (clotting). Blood is about 55% plasma and 45% cells.",
+       "Gas exchange in the alveoli \u2014 oxygen diffuses from the air in the tiny alveoli into the blood, and carbon dioxide diffuses the other way, because gases move from high to low partial pressure across the thin, moist alveolar walls.",
+       "Breathing mechanics \u2014 inhalation is active: the diaphragm contracts and flattens, the chest expands, and air flows in; exhalation is mostly passive as the diaphragm relaxes. The brainstem sets the rate, driven mainly by rising blood CO\u2082.",
+       "Open vs closed circulation \u2014 in a closed system (vertebrates, earthworms) blood stays inside vessels, which allows high pressure and fast delivery; in an open system (insects, most mollusks) blood bathes the tissues directly in sinuses, which is slower but cheaper to build."
+      ],
+      "example": {
+       "q": "A climber ascends quickly to 4,500 metres. Within hours she feels dizzy and breathless, but after two weeks at altitude she feels much better and can climb further. Explain both phases using oxygen transport.",
+       "steps": [
+        "First, identify the problem: at altitude the air pressure is lower, so the partial pressure of oxygen in the alveoli falls \u2014 less oxygen diffuses into the blood, and her tissues receive less.",
+        "Second, explain the symptoms: the brain and muscles are starved of oxygen, so she feels dizzy, breathless, and tired; her breathing rate rises as the body tries to compensate, which is acute mountain sickness.",
+        "Third, explain the adaptation: over days, the kidneys release erythropoietin (EPO), stimulating the bone marrow to make more red blood cells \u2014 more hemoglobin means more oxygen carried per litre of blood.",
+        "Conclusion: the quick fix is faster breathing; the real fix is acclimatization \u2014 more red blood cells \u2014 which is why athletes train at altitude and why a rapid ascent is dangerous."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does carbon monoxide poisoning kill even though the victim is breathing normal air with plenty of oxygen in it?",
+        "a": "Carbon monoxide binds to hemoglobin about 200 times more strongly than oxygen does, so it occupies the oxygen-binding sites and will not let go. The blood can carry almost no oxygen to the tissues, even though the lungs are full of oxygen-rich air \u2014 the victim suffocates from the inside."
+       },
+       {
+        "q": "A fish's gills and a human's lungs both exchange gases, but water holds far less oxygen than air. How do fish compensate?",
+        "a": "Fish pump a large volume of water continuously over the gills, and blood flows through the gill lamellae in the opposite direction to the water (countercurrent exchange), so the blood always meets water with more oxygen than itself. This extracts up to 80% of the dissolved oxygen \u2014 far more than a same-direction flow would."
+       }
+      ],
+      "takeaway": "Respiration loads oxygen into the blood across the alveoli, and the heart's double circuit delivers it to the tissues \u2014 two systems that only work together, with hemoglobin as the carrier and the brainstem as the controller."
+     },
+     {
+      "title": "The Nervous and Endocrine Systems",
+      "intro": "An animal's body is a committee of organs that must act together \u2014 run from a predator, digest a meal, sleep at night \u2014 and that coordination comes from two control systems with opposite styles. The nervous system is fast and precise, sending electrical signals along neurons to specific targets in milliseconds; the endocrine system is slow and broad, sending hormones through the blood to many targets over minutes to hours. Together they form one integrated control network, and the brain and the pituitary gland sit at the top of both.",
+      "concepts": [
+       "Neurons and the action potential \u2014 a neuron receives signals at its dendrites, and if the signal is strong enough it fires an action potential: a wave of sodium rushing in and potassium rushing out that travels down the axon. The signal jumps between neurons at synapses, usually via neurotransmitters.",
+       "Central vs peripheral nervous system \u2014 the CNS (brain and spinal cord) processes information and makes decisions; the PNS carries signals to and from the body. The somatic division controls voluntary muscle; the autonomic division (sympathetic 'fight or flight' and parasympathetic 'rest and digest') controls involuntary functions.",
+       "Reflexes \u2014 fast, automatic responses routed through the spinal cord without waiting for the brain, like pulling your hand from a hot stove. The signal still reaches the brain afterwards, which is why you feel the pain a moment later.",
+       "Hormones and the endocrine system \u2014 glands release hormones into the blood: insulin lowers blood glucose, glucagon raises it; adrenaline prepares the body for action; thyroid hormone sets metabolic rate; growth hormone drives growth. The pituitary, controlled by the hypothalamus, directs many other glands.",
+       "Negative feedback in control \u2014 most hormone systems are regulated by negative feedback: a rise in a hormone's effect suppresses further release, keeping the system steady. The hypothalamus-pituitary-thyroid axis is a classic loop."
+      ],
+      "example": {
+       "q": "A patient with type 1 diabetes must inject insulin every day. Explain why the disease causes high blood sugar, why injected insulin fixes it, and why the dose must be matched to meals.",
+       "steps": [
+        "First, identify the failure: in type 1 diabetes the immune system destroys the insulin-producing beta cells of the pancreas, so the body makes little or no insulin.",
+        "Second, trace the consequence: without insulin, muscle and fat cells cannot take glucose from the blood, so blood sugar stays high after eating \u2014 while the cells themselves are starved of fuel \u2014 and the kidneys spill the excess glucose into urine.",
+        "Third, explain the treatment: injected insulin replaces the missing hormone, letting cells absorb glucose and bringing blood sugar down toward normal.",
+        "Conclusion: the dose must match the meal because too little insulin leaves blood sugar dangerously high, while too much drives it dangerously low \u2014 the injection is a manual substitute for the pancreas's own feedback loop, which is why timing and dose matter every day."
+       ]
+      },
+      "practice": [
+       {
+        "q": "You touch a hot pan and pull your hand away before you consciously feel the pain. How is that possible, and what does it tell you about how reflexes are wired?",
+        "a": "The withdrawal reflex is routed through the spinal cord: sensory neurons signal the cord, which directly activates motor neurons to pull the hand away \u2014 no brain involvement needed for the movement. The pain signal reaches the brain a fraction of a second later, so the hand moves first and the conscious feeling follows."
+       },
+       {
+        "q": "Why does the endocrine system use hormones in the blood rather than direct wiring like the nervous system, and what is the trade-off?",
+        "a": "Hormones can reach every cell the blood reaches, so one signal can coordinate many organs at once (like adrenaline preparing the whole body). The trade-off is speed and precision: hormones take minutes and affect all cells with the right receptor, while nerves act in milliseconds on one specific target."
+       }
+      ],
+      "takeaway": "The nervous system is fast, wired, and precise; the endocrine system is slow, broadcast, and long-lasting \u2014 and together, with feedback loops at every level, they keep the body's organs acting as one."
+     },
+     {
+      "title": "Homeostasis and Feedback Loops",
+      "intro": "Your body holds its temperature near 37 \u00b0C, its blood sugar in a narrow band, and its blood pH around 7.4 \u2014 whether you are sprinting, sleeping, or eating a feast. That stability is not an accident; it is homeostasis, the active maintenance of internal conditions by feedback loops that sense a change and correct it. When the loops work, you barely notice them; when they fail, the result is disease. This lesson is the control theory behind every organ system you have studied.",
+      "concepts": [
+       "Homeostasis \u2014 the maintenance of a stable internal environment despite a changing outside world. It applies to temperature, pH, water balance, glucose, and ion concentrations; it is dynamic, not static \u2014 the set point can shift with activity or illness.",
+       "Negative feedback \u2014 the main mechanism: a change triggers a response that reverses the change. Body temperature rises \u2192 sweat and vasodilation cool you; blood glucose rises \u2192 insulin lowers it. Most physiological control is negative feedback.",
+       "Positive feedback \u2014 rare, and it amplifies a change: oxytocin during childbirth strengthens contractions, which release more oxytocin; a blood clot recruits more clotting factors. It drives a process to completion, then stops.",
+       "Thermoregulation \u2014 endotherms (mammals, birds) generate heat internally and regulate it precisely; ectotherms (reptiles, most fish) rely on behaviour and the environment. Shivering, sweating, vasoconstriction, and vasodilation are the tools.",
+       "Set points and failure \u2014 each variable has a set point and a normal range. Diabetes is a failure of glucose homeostasis; a fever is a deliberate raising of the temperature set point to fight infection; heatstroke is the failure of thermoregulation itself."
+      ],
+      "example": {
+       "q": "A runner finishes a race on a hot day, drenched in sweat and very thirsty. Her body temperature is 38.5 \u00b0C. Walk through the feedback loops that are running, and explain why drinking water matters more than just cooling down.",
+       "steps": [
+        "First, identify the disturbance: exercise generated heat, and sweating removed water \u2014 so temperature is above set point and blood volume is falling.",
+        "Second, trace the temperature loop: thermoreceptors detect the rise, the hypothalamus triggers more sweating and vasodilation in the skin, dumping heat \u2014 a negative-feedback correction.",
+        "Third, trace the water loop: falling blood volume triggers thirst and the release of antidiuretic hormone (ADH), which makes the kidneys reabsorb water and produce concentrated urine \u2014 another negative-feedback correction.",
+        "Conclusion: drinking water matters because sweating costs water, and without replacement the blood volume keeps falling even as the temperature is corrected \u2014 dehydration, not heat alone, is what turns a hot run into a medical emergency."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A thermostat in a house is set to 20 \u00b0C. When the room cools to 19 \u00b0C, the heater turns on; at 21 \u00b0C it turns off. Is this negative or positive feedback, and which part of the body plays the thermostat's role?",
+        "a": "Negative feedback \u2014 the response (heating) opposes the change (cooling) and restores the set point. The hypothalamus plays the thermostat's role in the body: it senses blood temperature and triggers heating (shivering, vasoconstriction) or cooling (sweating, vasodilation) to return to 37 \u00b0C."
+       },
+       {
+        "q": "Why is a fever not simply 'the body's thermostat breaking', and what does that tell you about set points?",
+        "a": "A fever is the hypothalamus deliberately raising the set point in response to infection \u2014 the body then shivers and feels cold because it is now below its new, higher set point. It shows set points are adjustable: homeostasis defends a target, and the target itself can be moved when it serves a purpose."
+       }
+      ],
+      "takeaway": "Homeostasis is negative feedback in action: sensors detect a drift from the set point, effectors push it back, and the loop holds temperature, glucose, water, and pH steady \u2014 until the loop itself fails."
+     }
     ]
    },
    {
     "module_title": "Ecology and Conservation",
     "lessons": [
-     "Populations and Communities",
-     "Ecosystems and Energy Flow",
-     "Biogeochemical Cycles",
-     "Human Impacts: Climate, Habitat Loss, Biodiversity",
-     "Final Project: A Field Study of a Local Ecosystem"
+     {
+      "title": "Populations and Communities",
+      "intro": "No organism lives alone. Individuals gather into populations, populations share space in communities, and every population grows, shrinks, competes, eats, and is eaten. Population ecology asks how many there are and why; community ecology asks who lives together and how they interact. The answers matter far beyond the textbook \u2014 they are how we manage fisheries, control pests, protect endangered species, and predict what happens when a new species invades.",
+      "concepts": [
+       "Population growth \u2014 exponential growth (J-curve) happens when resources are unlimited; logistic growth (S-curve) levels off at the carrying capacity (K), the maximum population the environment can sustain. Real populations overshoot, crash, and fluctuate around K.",
+       "Life-history strategies \u2014 r-selected species (many offspring, little care, fast reproduction \u2014 mice, weeds) thrive in unstable environments; K-selected species (few offspring, heavy care, long lives \u2014 elephants, humans) thrive near carrying capacity. Most species fall between the extremes.",
+       "Competition \u2014 when two species use the same limiting resource, one usually wins: competitive exclusion says two species cannot occupy exactly the same niche indefinitely. Resource partitioning (feeding at different depths, active at different times) lets similar species coexist.",
+       "Predation and herbivory \u2014 predators and prey shape each other's evolution: camouflage, mimicry, warning coloration, and chemical defenses evolve in prey; speed, stealth, and cooperation evolve in predators. The lynx-hare cycle shows populations rising and falling together.",
+       "Symbiosis \u2014 long-term close interactions: mutualism (both benefit, like bees and flowers), commensalism (one benefits, the other is unaffected, like barnacles on a whale), and parasitism (one benefits at the other's expense, like a tapeworm in a gut)."
+      ],
+      "example": {
+       "q": "Two species of warbler live in the same spruce trees and both eat insects. According to competitive exclusion they should not coexist \u2014 yet they do. A researcher watches them and finds one feeds mostly in the outer canopy, the other mostly near the trunk. Explain the coexistence.",
+       "steps": [
+        "First, state the principle: competitive exclusion says two species competing for exactly the same limiting resource cannot coexist \u2014 one will outcompete the other.",
+        "Second, check the niche: the warblers look identical in diet, but they use different parts of the tree \u2014 different microhabitats \u2014 so they are not actually competing for the same insects.",
+        "Third, name the mechanism: resource partitioning. By dividing the resource (insects in different zones of the tree), each species has its own niche, and competition between them is weak enough for both to persist.",
+        "Conclusion: the warblers coexist not by breaking the rule but by not violating it \u2014 their niches differ, even though their diets look the same on a list. This is MacArthur's classic warbler study, and it is why 'what they eat' is not enough to define a niche."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A lake's fish population grows fast when small, then levels off at about 10,000 fish. A fisherman removes 2,000 fish each year and the population stays stable, but removing 4,000 a year crashes it. Explain using carrying capacity and logistic growth.",
+        "a": "The population is at carrying capacity (K \u2248 10,000), where births roughly equal deaths. Removing 2,000 a year keeps the population just below K, where the growth rate is fastest, so births replace the catch. Removing 4,000 exceeds the maximum growth rate, so deaths outpace births and the population collapses."
+       },
+       {
+        "q": "A coral reef fish is brightly coloured and poisonous, and a harmless fish species has evolved to look exactly like it. What is this relationship called, and why does it work only if the poisonous fish stays common?",
+        "a": "Batesian mimicry: a harmless species copies a dangerous model's warning signals, so predators avoid both. It works only if the model stays common \u2014 if mimics outnumber the real poisonous fish, predators learn that the colour is usually safe and start eating both."
+       }
+      ],
+      "takeaway": "Populations grow logistically toward carrying capacity, species coexist by partitioning niches, and predators, competitors, and symbionts shape each other's evolution \u2014 the interactions are the community."
+     },
+     {
+      "title": "Ecosystems and Energy Flow",
+      "intro": "An ecosystem is a community plus its physical environment, and the thing that ties it together is energy: sunlight enters, flows through producers, consumers, and decomposers, and leaves as heat. Unlike nutrients, which cycle, energy flows one way \u2014 which is why food chains are short, why there are always fewer top predators than plants, and why the base of every ecosystem is photosynthesis. Follow the energy and the whole system makes sense.",
+      "concepts": [
+       "Trophic levels \u2014 producers (plants, algae) capture sunlight; primary consumers (herbivores) eat producers; secondary consumers eat herbivores; tertiary consumers eat other carnivores; decomposers (bacteria, fungi) break down dead matter and return nutrients to the soil.",
+       "The 10% rule \u2014 only about 10% of the energy at one trophic level becomes biomass at the next; the rest is lost as heat through respiration, movement, and waste. This is why food chains rarely exceed four or five levels.",
+       "Food webs, not chains \u2014 real ecosystems are webs: most species eat several things and are eaten by several things. Webs are more stable than simple chains because the loss of one link can be compensated by another.",
+       "Energy pyramids and biomass pyramids \u2014 pyramids show the energy (or biomass) at each trophic level, always narrowing upward because of the 10% loss. An inverted biomass pyramid can occur in aquatic systems where fast-reproducing phytoplankton support a large zooplankton biomass.",
+       "Primary productivity \u2014 the rate at which producers capture energy, measured as gross primary productivity minus respiration (net primary productivity). It is highest in tropical rainforests, estuaries, and coral reefs, and lowest in deserts and the open ocean."
+      ],
+      "example": {
+       "q": "A grassland produces 10,000 kg of grass in a year. Estimate how much hawk biomass that grassland can support, and explain why the answer is so small.",
+       "steps": [
+        "First, apply the 10% rule at each level: grass (producers, 10,000 kg) supports about 1,000 kg of herbivores (rabbits, mice), which support about 100 kg of small carnivores (snakes, foxes), which support about 10 kg of top predators (hawks).",
+        "Second, explain the loss: at each step, most energy is burned as heat in respiration and movement, or lost as waste \u2014 only roughly a tenth is stored as new biomass.",
+        "Third, note the consequence: after three transfers, only about 0.1% of the original energy remains, so a whole grassland can support only a few kilograms of hawks.",
+        "Conclusion: the 10% rule is why top predators are always rare, why their populations are the first to collapse when the base of the food web shrinks, and why eating lower on the food chain (plants instead of meat) feeds far more people per hectare."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is a food web more stable than a simple food chain when one species declines?",
+        "a": "In a chain, every level depends on exactly one species below it, so losing that species starves everything above. In a web, predators eat several prey species and prey are eaten by several predators, so the loss of one link can be partly compensated by shifting to other links \u2014 redundancy is stability."
+       },
+       {
+        "q": "An ocean's phytoplankton have a tiny total biomass at any moment, yet they support a huge biomass of fish. How can the biomass pyramid be inverted without breaking the 10% rule?",
+        "a": "Because the rule is about energy flow over time, not standing biomass. Phytoplankton reproduce extremely fast, so even a small standing crop produces a large amount of new biomass each day \u2014 the turnover is fast enough to feed the fish above, even though the pyramid of standing biomass looks upside down."
+       }
+      ],
+      "takeaway": "Energy enters an ecosystem through producers and flows one way through trophic levels, losing about 90% at each step as heat \u2014 which is why food chains are short, predators are rare, and the base of every ecosystem is photosynthesis."
+     },
+     {
+      "title": "Biogeochemical Cycles",
+      "intro": "The atoms in your body have been here since the Earth formed: the carbon in your muscles was once in the air, the calcium in your bones was once in rock, and the nitrogen in your DNA was once in the soil. Matter cycles \u2014 unlike energy, it is never created or destroyed, just moved between the atmosphere, the oceans, the land, and living things. The carbon, nitrogen, and water cycles are the great conveyor belts of the biosphere, and humans are now pushing them faster than they have ever run.",
+      "concepts": [
+       "The water cycle \u2014 evaporation from oceans and land, condensation into clouds, precipitation, and return via rivers and groundwater. Transpiration from plants returns a large share of water to the air; the cycle is driven by solar energy.",
+       "The carbon cycle \u2014 carbon moves between the atmosphere (CO\u2082), oceans (dissolved CO\u2082 and carbonate), land (living biomass, soil, fossil fuels), and rocks. Photosynthesis removes CO\u2082; respiration and decomposition return it; burning fossil fuels moves ancient carbon into the air far faster than natural processes.",
+       "The nitrogen cycle \u2014 nitrogen gas (N\u2082) is unusable to most organisms until nitrogen-fixing bacteria convert it to ammonia, which is then converted to nitrate by nitrifying bacteria, taken up by plants, and returned by decomposers and denitrifying bacteria. Lightning also fixes a small amount.",
+       "Phosphorus and other nutrients \u2014 phosphorus cycles mainly through rock weathering and soil, with no significant atmospheric phase, so it is often the limiting nutrient in fresh water. Human fertilizer runoff overloads lakes with phosphorus and nitrogen, causing algal blooms.",
+       "Human disruption \u2014 we have doubled the global nitrogen fixation rate with fertilizer, raised atmospheric CO\u2082 by about 50% since 1750, and altered the water cycle with dams, irrigation, and deforestation. Each change ripples through ecosystems."
+      ],
+      "example": {
+       "q": "A farmer's field is heavily fertilized with nitrogen. After heavy rain, the nearby lake turns green with algae, then the fish die. Trace the nitrogen and the oxygen to explain the fish kill.",
+       "steps": [
+        "First, follow the nitrogen: rain washes excess nitrate fertilizer off the field into the lake, where nitrogen was the limiting nutrient \u2014 suddenly it is abundant.",
+        "Second, follow the algae: with plenty of nitrogen (and phosphorus), algae bloom explosively, turning the water green and blocking light to the plants below.",
+        "Third, follow the oxygen: when the algae die, decomposer bacteria consume them \u2014 and in doing so they consume dissolved oxygen, faster than it can be replenished.",
+        "Conclusion: the lake becomes hypoxic (low in oxygen), and the fish suffocate. The fertilizer never touched the fish directly \u2014 it fed an algal bloom, and the bloom's decay starved the water of oxygen. This is eutrophication."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why do farmers rotate a legume crop (like beans or clover) into a field after growing corn, instead of just adding more fertilizer?",
+        "a": "Legumes host nitrogen-fixing bacteria in root nodules that convert atmospheric N\u2082 into ammonia the plant can use. When the legumes die or are plowed in, that nitrogen enriches the soil naturally for the next crop \u2014 a biological fertilizer that costs less and pollutes less than synthetic nitrogen."
+       },
+       {
+        "q": "The carbon in a tree's trunk came mostly from the air, not the soil. How is that possible, and what experiment proves it?",
+        "a": "The tree's carbon comes from CO\u2082 fixed by photosynthesis \u2014 the mass of the trunk is built from carbon pulled out of the air, while the soil contributes mainly water and a small amount of minerals. Van Helmont's 17th-century willow experiment proved it: a willow grown for five years gained 74 kg while the soil lost only 57 g."
+       }
+      ],
+      "takeaway": "Matter cycles and energy flows: water, carbon, nitrogen, and phosphorus move between air, water, soil, and life in loops that have run for billions of years \u2014 and human activity now speeds, overloads, and reroutes them."
+     },
+     {
+      "title": "Human Impacts: Climate, Habitat Loss, Biodiversity",
+      "intro": "Humans are now the dominant force shaping life on Earth. We have changed the climate by burning fossil fuels, cleared and fragmented habitats on a continental scale, and driven species extinct at a rate far above the background level. The three problems are connected: a warming climate shrinks habitats, habitat loss removes the species that could adapt, and every extinction weakens the ecosystems we depend on for food, water, and clean air. This lesson looks at the evidence, the mechanisms, and what can still be done.",
+      "concepts": [
+       "The greenhouse effect and climate change \u2014 CO\u2082, methane, and other gases trap outgoing infrared radiation, warming the planet. Atmospheric CO\u2082 has risen from about 280 ppm before industrialization to over 420 ppm today, and global temperatures have risen about 1.2 \u00b0C, with more warming locked in.",
+       "Climate impacts on life \u2014 warming shifts species' ranges poleward and uphill, changes the timing of flowering and migration (phenology), bleaches coral reefs as oceans warm, and melts sea ice that polar species depend on. Species that cannot move or adapt face extinction.",
+       "Habitat loss and fragmentation \u2014 deforestation, agriculture, and urban sprawl destroy habitat outright, and roads and fields split what remains into isolated fragments too small to support viable populations. Island biogeography predicts that smaller, more isolated fragments hold fewer species.",
+       "Biodiversity loss \u2014 extinction rates are now estimated at 100 to 1,000 times the background rate. Losing species matters because diversity provides ecosystem services: pollination, water purification, pest control, and resilience to disturbance. Every lost species is a lost option.",
+       "Conservation responses \u2014 protected areas, habitat corridors that reconnect fragments, restoration ecology, captive breeding and reintroduction, and climate policy that cuts emissions. Conservation works best when it protects whole ecosystems, not just single species."
+      ],
+      "example": {
+       "q": "A forest is cut into two halves by a new highway. Ten years later, the smaller fragment has lost several bird species that the larger fragment still holds, even though no trees were cut in either fragment. Explain the losses using island biogeography.",
+       "steps": [
+        "First, apply the species-area relationship: smaller areas hold fewer species, because a smaller area supports smaller populations that are more vulnerable to random extinction.",
+        "Second, apply isolation: the highway stops birds and other animals from moving between fragments, so a species that dies out in one fragment cannot be recolonized from the other.",
+        "Third, consider edge effects: the fragment's edges are exposed to wind, predators, and invasive species from the surrounding land, degrading the interior habitat that sensitive birds need.",
+        "Conclusion: the losses are not from cutting trees but from shrinking and isolating the habitat \u2014 fragmentation turns one large population into small, isolated ones that blink out one by one. A wildlife corridor over or under the highway could restore the connection."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does losing pollinators like bees threaten food production even though most staple crops (wheat, rice, corn) are wind-pollinated?",
+        "a": "Because most fruits, vegetables, nuts, and oilseeds depend on animal pollinators \u2014 about three quarters of the world's food crops benefit from pollination. Losing pollinators would not starve us of calories, but it would sharply cut the diversity, nutrition, and value of what we eat."
+       },
+       {
+        "q": "A country protects a single rare orchid species in a greenhouse while its forest habitat is cleared for farming. Why do conservation biologists consider this a weak strategy?",
+        "a": "Because the orchid depends on its habitat \u2014 its pollinators, its fungal partners in the soil, and the climate of the forest. A greenhouse preserves one species but not the web of interactions it needs, and it does nothing for the hundreds of other species in the cleared forest. Protecting the ecosystem protects the orchid and everything else with it."
+       }
+      ],
+      "takeaway": "Humans drive climate change, habitat fragmentation, and an extinction rate far above background \u2014 three linked pressures that shrink and isolate the living world, and the strongest response is protecting and reconnecting whole ecosystems."
+     },
+     {
+      "title": "Final Project: A Field Study of a Local Ecosystem",
+      "intro": "This is where the course comes together: you will study a real ecosystem near you \u2014 a park, a pond edge, a garden, a stream bank, a patch of woods \u2014 and answer a question about it with data you collect yourself. A field study is not a nature walk; it is a small scientific investigation, built on everything you have learned: observation, a testable question, careful sampling, and an honest report of what the data do and do not show. By the end you will have done real ecology, on a scale you can manage in a few weeks.",
+      "concepts": [
+       "Choosing a site and a question \u2014 pick a small, accessible site you can visit several times, and frame a question you can actually answer: 'Do more plant species grow near the path or away from it?' is answerable; 'Why is nature beautiful?' is not.",
+       "Sampling methods \u2014 a quadrat (a square frame) lets you count or estimate cover in a fixed area; a transect (a line across a gradient) shows how species change from one place to another; repeated samples and a consistent method are what make data trustworthy.",
+       "Measuring the abiotic environment \u2014 record light, temperature, soil moisture, and water pH alongside the living things: the point is to connect the pattern of life to the conditions that shape it, the way ecologists do.",
+       "Analyzing the data \u2014 count species richness (how many species), estimate abundance (how many of each), and look for patterns: does diversity rise where conditions are milder, does one species dominate, does the community change along your transect?",
+       "Reporting honestly \u2014 a good report states the question, the method, the results (with a simple table or graph), and the limits: what the data support, what they do not, and what you would do differently next time. Negative results are results too."
+      ],
+      "example": {
+       "q": "A student wants to study a small pond's edge. Her question: 'Does plant diversity change from the water's edge to the dry bank?' Walk through how she should design and carry out the study.",
+       "steps": [
+        "First, set up a transect: stretch a tape measure from the water's edge up the bank, and place a 1 m \u00d7 1 m quadrat at fixed intervals (say every 2 metres) along it \u2014 the same method at every point, so the samples are comparable.",
+        "Second, collect the data: in each quadrat, list every plant species, estimate each one's percent cover, and measure soil moisture and light at the same spot. Visit the site three times over two weeks to check the pattern is stable.",
+        "Third, analyze: count species richness in each quadrat and plot it against distance from the water, then check whether soil moisture (the abiotic factor) tracks the same gradient.",
+        "Conclusion: if richness rises with distance from the water while moisture falls, she has evidence that the wettest ground supports fewer species (perhaps one dominant reed crowds the rest out) \u2014 and her report should say exactly that, including the sample size, so a reader can judge how strong the evidence is."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A student counts birds at a park feeder for one afternoon and concludes that the park has only three bird species. What is wrong with this study design, and how should it be fixed?",
+        "a": "One afternoon at one feeder is a single, biased sample: it misses birds that do not visit feeders, birds active at other times of day, and seasonal visitors. Fix it by sampling at different times and places, repeating over several days, and using more than one method (for example, adding a walking transect)."
+       },
+       {
+        "q": "Two students study the same stream. One reports 'the water is clean because it looks clear'; the other measures pH, dissolved oxygen, and counts macroinvertebrate species. Which report is stronger, and why?",
+        "a": "The second, because it measures variables that can be compared and repeated: pH and dissolved oxygen are quantitative, and the presence of pollution-sensitive invertebrates (like mayfly larvae) is a biological indicator. 'Looks clear' is a subjective impression that can be wrong \u2014 clear water can still be polluted."
+       }
+      ],
+      "takeaway": "A field study is the scientific method outdoors: a small, answerable question, a repeatable sampling method, data on both the living things and their conditions, and an honest report \u2014 the whole course, practiced in one local ecosystem."
+     }
     ]
    }
   ],
@@ -14608,7 +15208,7 @@
    "project": true
   },
   "mastery_rubric": "Explain evolutionary mechanisms and the tree of life, compare plant and animal systems, and analyze an ecosystem using population and energy-flow concepts. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-15)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-12-06)"
  },
  "PSY201": {
   "modules": [
