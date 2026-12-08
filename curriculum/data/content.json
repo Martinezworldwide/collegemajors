@@ -14511,41 +14511,641 @@
    {
     "module_title": "Chemical Kinetics",
     "lessons": [
-     "Reaction Rates and Rate Laws",
-     "Order, Half-Life and Integrated Rate Laws",
-     "Collision Theory and Activation Energy",
-     "Catalysts and Reaction Mechanisms",
-     "The Arrhenius Equation"
+     {
+      "title": "Reaction Rates and Rate Laws",
+      "intro": "Some reactions are over in a flash \u2014 a firework, a fizzing antacid tablet \u2014 while others take years: iron rusting, a plastic bottle slowly breaking down. CHEM101 taught you what happens in a reaction; CHEM102 starts with how fast it happens, and why. Reaction kinetics is the study of rates: how quickly reactants turn into products, what the rate depends on, and how to write a rate law that predicts it. The same reaction can be fast or slow depending on concentration, temperature, and catalysts \u2014 and that control is what makes kinetics useful, from designing a drug that releases slowly to stopping a runaway reaction in a chemical plant.",
+      "concepts": [
+       "Reaction rate \u2014 the change in concentration of a reactant or product per unit time, usually in mol/L\u00b7s (M/s). For aA + bB -> cC, the rate is often written as -d[A]/dt (the minus sign because [A] falls). An average rate is measured over an interval; an instantaneous rate is the slope of the concentration-time curve at one moment.",
+       "The rate law \u2014 for most reactions the rate at a given moment is rate = k[A]^m[B]^n, where k is the rate constant and m and n are the orders with respect to each reactant. The exponents are found by experiment, not from the balanced equation: a coefficient of 2 does not mean the order is 2.",
+       "Reaction order \u2014 the sum m + n is the overall order. First order in A means doubling [A] doubles the rate; second order in A means doubling [A] quadruples it; zero order means the rate does not change at all when that reactant's concentration changes.",
+       "The rate constant k \u2014 a number that is constant for a given reaction at a given temperature, but changes with temperature. Its units depend on the overall order: s^-1 for first order, M^-1\u00b7s^-1 for second order, M\u00b7s^-1 for zero order. A large k means a fast reaction.",
+       "The method of initial rates \u2014 run the reaction several times, changing one starting concentration at a time and measuring the rate right at the start (before concentrations have changed much). Comparing the rates reveals each exponent in the rate law."
+      ],
+      "example": {
+       "q": "For the reaction A + B -> products, three initial-rate experiments give: (1) [A] = 0.10 M, [B] = 0.10 M, rate = 2.0 x 10^-4 M/s; (2) [A] = 0.20 M, [B] = 0.10 M, rate = 4.0 x 10^-4 M/s; (3) [A] = 0.10 M, [B] = 0.20 M, rate = 8.0 x 10^-4 M/s. Find the rate law and the value of k.",
+       "steps": [
+        "First, compare experiments 1 and 2: [B] is unchanged and [A] doubles, and the rate doubles (2.0 to 4.0 x 10^-4). Doubling the concentration doubles the rate, so the reaction is first order in A: m = 1.",
+        "Second, compare experiments 1 and 3: [A] is unchanged and [B] doubles, and the rate quadruples (2.0 to 8.0 x 10^-4). Doubling the concentration quadruples the rate, so the reaction is second order in B: n = 2.",
+        "Third, write the rate law: rate = k[A][B]^2. The overall order is 1 + 2 = 3.",
+        "Conclusion: solve for k from experiment 1: k = rate / ([A][B]^2) = 2.0 x 10^-4 / (0.10 x 0.10^2) = 2.0 x 10^-4 / 0.0010 = 0.20 M^-2\u00b7s^-1. Check with experiment 3: 0.20 x 0.10 x 0.20^2 = 8.0 x 10^-4 M/s \u2014 it matches."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A reaction is second order in A and zero order in B. If [A] is tripled and [B] is halved, by what factor does the rate change?",
+        "a": "The rate depends on [A]^2 and [B]^0 = 1. Tripling [A] multiplies the rate by 3^2 = 9; halving [B] does nothing (zero order). The rate increases by a factor of 9."
+       },
+       {
+        "q": "The balanced equation is 2NO + O2 -> 2NO2. A student writes rate = k[NO]^2[O2] straight from the coefficients. What is wrong with this?",
+        "a": "Reaction orders are experimental, not read off the balanced equation. The coefficients tell you the stoichiometry, not the kinetics \u2014 the true rate law for this reaction must be measured, and it may or may not match the coefficients. Only an elementary step has a rate law equal to its molecularity."
+       }
+      ],
+      "takeaway": "The rate of a reaction is the change in concentration over time, and the rate law rate = k[A]^m[B]^n is found by experiment \u2014 the exponents are the orders, found by the method of initial rates, and they are not the same thing as the stoichiometric coefficients."
+     },
+     {
+      "title": "Order, Half-Life and Integrated Rate Laws",
+      "intro": "The rate law tells you the speed at one instant, but a reaction runs over time: concentrations fall, the rate slows, and the question becomes how much reactant is left after ten minutes, or an hour, or a day. Integrated rate laws answer that \u2014 they are the rate law integrated over time, giving concentration as a function of time for each order. They also give the half-life: the time for half the reactant to be used up. Half-life is the idea behind carbon dating, drug dosing schedules, and the decay of radioactive waste, so it is worth learning properly.",
+      "concepts": [
+       "Zero-order integrated rate law \u2014 [A] = [A]0 - kt. Concentration falls in a straight line with time; the rate is constant until the reactant runs out. A plot of [A] against time is a straight line with slope -k.",
+       "First-order integrated rate law \u2014 ln[A] = ln[A]0 - kt, or [A] = [A]0\u00b7e^-kt. A plot of ln[A] against time is a straight line with slope -k. Most decompositions and radioactive decays are first order.",
+       "Second-order integrated rate law \u2014 1/[A] = 1/[A]0 + kt. A plot of 1/[A] against time is a straight line with slope +k. Second-order reactions are common when two molecules must collide.",
+       "Half-life \u2014 the time for [A] to fall to half its starting value. First order: t1/2 = 0.693/k, independent of the starting concentration \u2014 every half-life removes half of what is left. Zero order: t1/2 = [A]0/(2k). Second order: t1/2 = 1/(k[A]0), which depends on where you start.",
+       "Finding the order from data \u2014 plot the concentration data three ways: [A] vs time, ln[A] vs time, and 1/[A] vs time. Whichever plot is a straight line reveals the order, and its slope gives k. This graphical test is how real kinetic data are analyzed."
+      ],
+      "example": {
+       "q": "A first-order decomposition has k = 0.0231 min^-1. What fraction of the reactant remains after 60.0 minutes, and what is the half-life?",
+       "steps": [
+        "First, find the half-life: t1/2 = 0.693/k = 0.693 / 0.0231 min^-1 = 30.0 minutes. So every 30 minutes, half of what remains disappears.",
+        "Second, count half-lives: 60.0 minutes is exactly two half-lives (60.0 / 30.0 = 2). After one half-life 1/2 remains; after two, (1/2)^2 = 1/4 remains.",
+        "Third, check with the integrated rate law: ln([A]/[A]0) = -kt = -(0.0231)(60.0) = -1.386, so [A]/[A]0 = e^-1.386 = 0.250. The two methods agree: one quarter remains.",
+        "Conclusion: after 60 minutes, 25% of the reactant is left and 75% has reacted. Notice the half-life did not depend on the starting amount \u2014 that is the signature of first-order kinetics."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A plot of ln[A] against time for a reaction is a straight line with slope -0.045 s^-1. What is the order and the rate constant, and how long until one-eighth of the reactant remains?",
+        "a": "First order (ln[A] vs time is linear), k = 0.045 s^-1. One-eighth remaining means three half-lives (1/2 -> 1/4 -> 1/8). t1/2 = 0.693/0.045 = 15.4 s, so three half-lives take 46.2 s."
+       },
+       {
+        "q": "Why does the half-life of a second-order reaction get longer as the reaction proceeds, while a first-order half-life stays constant?",
+        "a": "In a second-order reaction the rate depends on [A]^2, so as [A] falls the rate falls faster than the concentration does \u2014 each successive halving takes longer. In a first-order reaction the rate is proportional to [A], so the fraction lost per unit time is always the same, and the half-life is constant."
+       }
+      ],
+      "takeaway": "Integrated rate laws turn a rate law into a prediction of concentration over time: [A] vs time is linear for zero order, ln[A] vs time for first order, 1/[A] vs time for second order \u2014 and for a first-order reaction the half-life t1/2 = 0.693/k never changes."
+     },
+     {
+      "title": "Collision Theory and Activation Energy",
+      "intro": "Why does a match light paper, but paper sitting on your desk never bursts into flame on its own? The fuel and the oxygen are already together \u2014 what is missing is energy. Collision theory explains why: molecules must collide to react, and not every collision works. Only collisions with enough energy, and the right orientation, break bonds and make new ones. The minimum energy a collision needs is the activation energy, and it is the gatekeeper of every chemical reaction.",
+      "concepts": [
+       "Collision theory \u2014 for a reaction to happen, reactant particles must collide. Three things decide whether a collision is effective: the particles must collide at all, they must hit with at least the activation energy, and they must be oriented so the right atoms meet.",
+       "Activation energy (Ea) \u2014 the energy barrier between reactants and products, the hump on an energy diagram that colliding molecules must climb over. A reaction with a large Ea is slow at room temperature, however favourable its products are.",
+       "Orientation \u2014 even an energetic collision fails if the molecules meet the wrong way round. Two NO molecules colliding oxygen-to-oxygen cannot make N2O2 the way nitrogen-to-oxygen can. This is why some reactions are slow despite frequent, energetic collisions.",
+       "The Maxwell-Boltzmann distribution \u2014 at any temperature, molecules have a spread of energies, not one energy. Only the fraction with energy above Ea can react. Raising the temperature shifts the whole distribution to higher energies, so many more molecules clear the barrier \u2014 which is why rates rise steeply with temperature.",
+       "Concentration, pressure and surface area \u2014 more concentrated reactants (or higher gas pressure) mean more collisions per second, so a faster rate. A larger surface area (a powder instead of a lump) exposes more particles to collisions, which is why sawdust burns explosively while a log burns slowly."
+      ],
+      "example": {
+       "q": "Two reactions run at the same temperature and concentration. Reaction X has Ea = 50 kJ/mol and reaction Y has Ea = 100 kJ/mol. Which is faster, and why does a small change in Ea matter so much?",
+       "steps": [
+        "First, recall that the fraction of molecules with enough energy to react is proportional to e^(-Ea/RT). The energy term sits in an exponent, so the rate is extremely sensitive to Ea.",
+        "Second, compare the two: the ratio of the fractions is e^(-50,000/RT) / e^(-100,000/RT) = e^(+50,000/RT). At 298 K, RT is about 2.48 kJ/mol, so the ratio is e^(50/2.48) = e^20.2, roughly 600 million.",
+        "Third, interpret the number: at room temperature, reaction X is hundreds of millions of times faster than reaction Y, even though its barrier is only half as high. That is the power of an exponent.",
+        "Conclusion: a small cut in activation energy produces an enormous speed-up \u2014 which is exactly how catalysts work, and why a match (which supplies the activation energy locally) can start a fire that then sustains itself."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Food spoils far more slowly in a refrigerator than on a kitchen counter. Explain this with collision theory.",
+        "a": "Cooling lowers the average kinetic energy of the molecules, so a much smaller fraction of collisions has energy above the activation energy for the spoilage reactions. Fewer effective collisions per second means a slower rate \u2014 the food's chemistry is the same, but the barrier is cleared far less often."
+       },
+       {
+        "q": "A lump of coal burns slowly, but coal dust in air can explode. The chemistry is identical \u2014 what changes?",
+        "a": "Surface area. The lump exposes only its outer surface to oxygen, so few collisions happen at the interface. Coal dust exposes a huge total surface, so vastly more collisions occur per second, the heat released speeds the reaction further, and the rate runs away into an explosion."
+       }
+      ],
+      "takeaway": "Reactions need collisions that are energetic enough (above the activation energy) and correctly oriented \u2014 and because the fraction of molecules above Ea depends exponentially on Ea, temperature and catalysts change rates dramatically."
+     },
+     {
+      "title": "Catalysts and Reaction Mechanisms",
+      "intro": "A catalyst is chemistry's shortcut: a substance that speeds up a reaction without being used up by it. Your car's catalytic converter, the enzymes digesting your lunch, and the industrial catalyst that makes fertilizer all do the same thing \u2014 they offer the reaction a different route with a lower activation energy. And a reaction's route matters: most reactions do not happen in one collision, but in a sequence of steps called a mechanism. Understanding mechanisms is how chemists design better catalysts and predict what a reaction will actually produce.",
+      "concepts": [
+       "How a catalyst works \u2014 it provides an alternative reaction pathway with a lower activation energy, so a much larger fraction of collisions can react. It is not consumed: it takes part in an early step and is regenerated in a later one. A catalyst speeds up both the forward and reverse reactions equally, so it does not change the equilibrium position \u2014 only how fast equilibrium is reached.",
+       "Homogeneous vs heterogeneous catalysts \u2014 a homogeneous catalyst is in the same phase as the reactants (an acid dissolved in the reaction mixture); a heterogeneous catalyst is in a different phase, usually a solid metal surface that reacting gases flow over, as in a catalytic converter.",
+       "Enzymes \u2014 biological catalysts, proteins that hold a reactant (the substrate) in exactly the right shape and position, lowering Ea enormously and with great selectivity. A single enzyme can speed a reaction by a factor of a million or more, and it works at body temperature.",
+       "Reaction mechanisms and elementary steps \u2014 a mechanism is the step-by-step sequence of molecular events. Each step is an elementary step with its own molecularity: unimolecular (one molecule reacts), bimolecular (two collide), or termolecular (three \u2014 rare). Intermediates are made in one step and used up in a later one; they never appear in the overall equation.",
+       "The rate-determining step \u2014 the slowest step in a mechanism, the bottleneck that sets the overall rate. The rate law is decided by the steps up to and including this step, which is why the experimental rate law reveals the mechanism: if the rate law does not match a proposed mechanism, the mechanism is wrong."
+      ],
+      "example": {
+       "q": "The reaction 2NO + O2 -> 2NO2 is proposed to go by this mechanism. Step 1 (slow): NO + O2 -> NO3. Step 2 (fast): NO3 + NO -> 2NO2. Identify the intermediate, the rate-determining step, and the rate law. Does it match the overall equation?",
+       "steps": [
+        "First, add the steps: NO + O2 + NO3 + NO -> NO3 + 2NO2. Cancel NO3, which appears on both sides, and the sum is 2NO + O2 -> 2NO2 \u2014 the mechanism matches the overall equation.",
+        "Second, identify the intermediate: NO3 is formed in step 1 and consumed in step 2, so it is an intermediate \u2014 it never appears in the overall equation, and you would not find it in the final products.",
+        "Third, find the rate-determining step: step 1 is slow, so it is the bottleneck. The overall rate is the rate of step 1, which is an elementary bimolecular step, so rate = k[NO][O2].",
+        "Conclusion: the predicted rate law is first order in NO and first order in O2. If an experiment measured a different rate law (say, second order in NO), this mechanism would be disproven \u2014 the experimental rate law is the test every mechanism must pass."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A catalyst is added to a reaction at equilibrium. Does the equilibrium constant change? Does the amount of product at equilibrium change? Explain.",
+        "a": "No to both. A catalyst lowers the activation energy of the forward and reverse reactions by the same amount, so both speed up equally and the system reaches the same equilibrium faster. The equilibrium constant and the equilibrium composition depend only on thermodynamics, not on the path taken."
+       },
+       {
+        "q": "In a proposed mechanism, a species appears as a reactant in the first step and as a product in the second step. Is it a catalyst or an intermediate?",
+        "a": "A catalyst \u2014 it is consumed in the first step and regenerated in the second, so it is present at the start and the end and does not appear in the overall equation. An intermediate is the opposite: produced in an early step and consumed in a later one."
+       }
+      ],
+      "takeaway": "A catalyst opens a lower-energy pathway and is regenerated, speeding a reaction without changing its equilibrium; most reactions run as a sequence of elementary steps, and the slowest step \u2014 the rate-determining step \u2014 decides the experimental rate law."
+     },
+     {
+      "title": "The Arrhenius Equation",
+      "intro": "You have seen that rates rise with temperature, but by how much \u2014 and can you predict the rate at a temperature you have never tried? The Arrhenius equation answers both. It ties the rate constant k to temperature and to the activation energy in one compact formula, and it is one of the most used equations in chemistry: it predicts shelf lives, designs reactors, and explains why a 10-degree rise roughly doubles many reaction rates. It also gives you a way to measure the activation energy from just two rate measurements.",
+      "concepts": [
+       "The Arrhenius equation \u2014 k = A\u00b7e^(-Ea/RT), where k is the rate constant, A is the frequency factor (how often correctly oriented collisions happen), Ea is the activation energy, R is the gas constant (8.314 J/mol\u00b7K), and T is the temperature in kelvin. The exponential term e^(-Ea/RT) is the fraction of collisions with enough energy.",
+       "The frequency factor A \u2014 it captures how often molecules collide in the right orientation. It is roughly constant for a given reaction over a small temperature range, and it explains why some reactions are slow even with a low barrier: if the molecules rarely meet the right way round, A is small.",
+       "The logarithmic form \u2014 taking natural logs gives ln k = ln A - Ea/(RT). A plot of ln k against 1/T is a straight line with slope -Ea/R and intercept ln A. This is the standard way to find Ea from experimental data.",
+       "The two-point form \u2014 for two temperatures, ln(k2/k1) = -(Ea/R)(1/T2 - 1/T1). With k measured at two temperatures you can solve for Ea without knowing A at all, and then predict k at any other temperature.",
+       "The doubling rule of thumb \u2014 for a typical Ea near 50 kJ/mol, raising the temperature by 10 \u00b0C roughly doubles k near room temperature. It is a useful estimate, not a law: the true factor depends on Ea and on the starting temperature."
+      ],
+      "example": {
+       "q": "A reaction's rate constant doubles when the temperature rises from 298 K to 308 K. Estimate the activation energy.",
+       "steps": [
+        "First, use the two-point Arrhenius form: ln(k2/k1) = -(Ea/R)(1/T2 - 1/T1). Here k2/k1 = 2, so ln 2 = 0.693.",
+        "Second, compute the temperature term: 1/308 - 1/298 = 0.003247 - 0.003356 = -0.000109 K^-1. The minus signs work out: 0.693 = -(Ea/8.314)(-0.000109) = (Ea/8.314)(0.000109).",
+        "Third, solve: Ea = 0.693 x 8.314 / 0.000109 = 52,900 J/mol, about 53 kJ/mol.",
+        "Conclusion: an activation energy near 53 kJ/mol makes the rate double over a 10-degree rise near room temperature \u2014 a typical value, and the reason the 'doubles every 10 degrees' rule of thumb works for so many everyday reactions."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A reaction has Ea = 100 kJ/mol. Estimate how many times faster it runs at 310 K than at 300 K.",
+        "a": "ln(k2/k1) = -(100,000/8.314)(1/310 - 1/300) = -(12,028)(-0.0001075) = 1.29, so k2/k1 = e^1.29 = 3.6. The rate is about 3.6 times faster \u2014 a bigger Ea means a steeper temperature dependence."
+       },
+       {
+        "q": "A plot of ln k against 1/T for a reaction is a straight line with slope -6,000 K. What is the activation energy?",
+        "a": "The slope is -Ea/R, so Ea = -slope x R = 6,000 x 8.314 = 49,884 J/mol, about 50 kJ/mol."
+       }
+      ],
+      "takeaway": "The Arrhenius equation k = A\u00b7e^(-Ea/RT) links the rate constant to temperature and activation energy: plot ln k against 1/T and the slope gives -Ea/R, so two rate measurements are enough to find Ea and predict the rate at any temperature."
+     }
     ]
    },
    {
     "module_title": "Equilibrium",
     "lessons": [
-     "The Equilibrium Constant",
-     "Le Chatelier's Principle",
-     "Solving Equilibrium Problems (ICE Tables)",
-     "Acids and Bases: Ka, Kb, pH",
-     "Buffers and Titrations"
+     {
+      "title": "The Equilibrium Constant",
+      "intro": "Many reactions do not go to completion \u2014 they reach a balance point where the forward reaction and the reverse reaction run at exactly the same rate, and the concentrations stop changing. The mixture looks still, but at the molecular level it is furiously busy: molecules keep reacting in both directions. This is dynamic equilibrium, and the equilibrium constant K is the number that describes where the balance sits. It tells you, for any reaction, whether the products or the reactants win \u2014 and by how much.",
+      "concepts": [
+       "Dynamic equilibrium \u2014 the forward and reverse rates are equal, so the concentrations of reactants and products stay constant, but the reactions have not stopped. A sealed bottle of fizzy drink is at equilibrium: CO2 keeps dissolving and escaping at equal rates.",
+       "The equilibrium constant Kc \u2014 for aA + bB \u21cc cC + dD, Kc = ([C]^c[D]^d)/([A]^a[B]^b), using equilibrium molar concentrations. Each concentration is raised to its stoichiometric coefficient. Kc is constant at a given temperature \u2014 only temperature changes it.",
+       "Reading K \u2014 a large K (much greater than 1) means the equilibrium lies far to the right: products dominate. A small K (much less than 1) means reactants dominate. K near 1 means a real mixture of both. K = 10^10 is effectively complete; K = 10^-10 is effectively no reaction.",
+       "Kp for gases \u2014 the same idea using partial pressures: Kp = (P_C^c\u00b7P_D^d)/(P_A^a\u00b7P_B^b). Kp and Kc are related by Kp = Kc(RT)^\u0394n, where \u0394n is the change in moles of gas. When \u0394n = 0, Kp = Kc.",
+       "What is left out \u2014 pure solids and pure liquids are not included in the equilibrium expression, because their concentrations do not change. For CaCO3(s) \u21cc CaO(s) + CO2(g), K = [CO2] only. The reaction quotient Q has the same form as K but uses current, not equilibrium, concentrations: Q < K means the reaction runs forward; Q > K means it runs in reverse."
+      ],
+      "example": {
+       "q": "For N2(g) + 3H2(g) \u21cc 2NH3(g) at equilibrium, the concentrations are [N2] = 0.50 M, [H2] = 0.30 M, and [NH3] = 0.20 M. Calculate Kc and say which side is favoured.",
+       "steps": [
+        "First, write the expression: Kc = [NH3]^2 / ([N2][H2]^3). Products go on top, reactants below, each raised to its coefficient.",
+        "Second, substitute the numbers: Kc = (0.20)^2 / (0.50 x 0.30^3) = 0.040 / (0.50 x 0.027) = 0.040 / 0.0135 = 2.96, about 3.0.",
+        "Third, interpret it: K is near 1, so this is a genuine mixture \u2014 neither side dominates completely at this temperature. Ammonia synthesis has a small equilibrium constant at high temperatures, which is why the Haber process needs high pressure and a catalyst to be practical.",
+        "Conclusion: Kc \u2248 3.0, and the equilibrium is a balanced mixture. Remember that Kc has no units here in practice (concentrations are measured relative to the 1 M standard state), and its value is fixed at this temperature."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Write the Kc expression for 2SO2(g) + O2(g) \u21cc 2SO3(g), and say what K = 2.5 x 10^10 tells you.",
+        "a": "Kc = [SO3]^2 / ([SO2]^2[O2]). K = 2.5 x 10^10 is enormous, so the equilibrium lies overwhelmingly to the right \u2014 at equilibrium almost all the SO2 has become SO3."
+       },
+       {
+        "q": "For the reaction H2(g) + I2(g) \u21cc 2HI(g), the current concentrations give Q = 40 while Kc = 50. Which way will the reaction run?",
+        "a": "Forward. Q (40) is less than K (50), so the mixture has too little product relative to equilibrium \u2014 the forward reaction runs until Q rises to equal K."
+       }
+      ],
+      "takeaway": "At equilibrium the forward and reverse rates are equal and concentrations are steady; Kc = products over reactants, each raised to its coefficient, tells you where the balance sits \u2014 large K means products dominate, small K means reactants do."
+     },
+     {
+      "title": "Le Chatelier's Principle",
+      "intro": "A system at equilibrium is not frozen \u2014 it responds. Change the concentration, the pressure, or the temperature, and the system shifts to fight the change, settling at a new equilibrium. Le Chatelier's principle is the rule that predicts which way it shifts, and it is the logic behind industrial chemistry: the Haber process, the Contact process, and the way your blood keeps its pH steady all exploit it. Learn the principle and you can steer a reaction toward the product you want.",
+      "concepts": [
+       "Le Chatelier's principle \u2014 if a stress is applied to a system at equilibrium, the system shifts in the direction that relieves the stress. The equilibrium constant itself does not change (except with temperature); only the equilibrium concentrations move.",
+       "Concentration changes \u2014 adding a reactant shifts the equilibrium toward the products (the system consumes the extra reactant); removing a product does the same. Adding a product shifts it back toward the reactants. This is why removing ammonia as it forms makes the Haber process work.",
+       "Pressure and volume (gases only) \u2014 increasing the pressure (decreasing the volume) shifts the equilibrium toward the side with fewer moles of gas. For N2 + 3H2 \u21cc 2NH3, higher pressure favours ammonia (4 moles of gas become 2). If both sides have the same moles of gas, pressure has no effect.",
+       "Temperature \u2014 the only stress that changes K itself. Treat heat as a reactant for an endothermic reaction (\u0394H > 0) and as a product for an exothermic one (\u0394H < 0). Heating an exothermic reaction shifts it toward the reactants (K falls); heating an endothermic reaction shifts it toward the products (K rises).",
+       "Catalysts \u2014 a catalyst speeds up both directions equally, so it helps the system reach equilibrium faster but does not shift the equilibrium position at all. Inert gases at constant volume also do nothing, because they do not change any concentration."
+      ],
+      "example": {
+       "q": "The Haber reaction N2(g) + 3H2(g) \u21cc 2NH3(g), \u0394H = -92 kJ/mol, is run in a plant. Predict the effect on the ammonia yield of (a) raising the temperature, (b) raising the pressure, and (c) removing NH3 as it forms.",
+       "steps": [
+        "First, the temperature: the reaction is exothermic, so heat is effectively a product. Raising the temperature adds a 'product', and the system shifts left to consume it \u2014 the ammonia yield falls. The plant still runs hot, because at low temperatures the reaction is too slow even with a catalyst, so temperature is a compromise.",
+        "Second, the pressure: the left side has 4 moles of gas and the right side has 2. Raising the pressure shifts the equilibrium toward fewer moles of gas \u2014 to the right \u2014 so the ammonia yield rises. Real plants run at 150\u2013250 atmospheres for this reason.",
+        "Third, removing the product: taking NH3 out of the mixture is a stress the system relieves by making more of it, shifting right. Cooling the outlet stream to condense ammonia out is how the plant keeps the reaction moving forward.",
+        "Conclusion: high pressure and continuous product removal favour ammonia; high temperature hurts the yield but is needed for speed. Industrial chemistry is the art of balancing these competing pulls."
+       ]
+      },
+      "practice": [
+       {
+        "q": "For the endothermic reaction CaCO3(s) \u21cc CaO(s) + CO2(g), \u0394H = +178 kJ/mol, what happens to the CO2 pressure at equilibrium if the temperature is raised? If extra CaCO3 is added?",
+        "a": "Raising the temperature shifts an endothermic reaction toward the products, so the equilibrium CO2 pressure rises. Adding more solid CaCO3 does nothing \u2014 solids are not in the equilibrium expression, and adding more of a pure solid does not change its concentration."
+       },
+       {
+        "q": "The reaction H2(g) + I2(g) \u21cc 2HI(g) has the same number of gas moles on both sides. A plant manager doubles the pressure to get more HI. Will it work?",
+        "a": "No. With equal moles of gas on both sides, a pressure change shifts neither direction \u2014 the equilibrium composition is unchanged. Pressure only matters when the moles of gas change."
+       }
+      ],
+      "takeaway": "Le Chatelier's principle: a stressed equilibrium shifts to relieve the stress \u2014 add reactant or remove product to push forward, raise pressure to favour fewer gas moles, and heat an exothermic reaction to push it backward; only temperature changes K itself."
+     },
+     {
+      "title": "Solving Equilibrium Problems (ICE Tables)",
+      "intro": "Knowing the equilibrium constant is one thing; finding the actual concentrations at equilibrium is another \u2014 and it is the skill every chemistry exam tests. The tool is the ICE table: Initial, Change, Equilibrium. You write down what you start with, let an unknown amount x react, and solve for x using K. The method is mechanical once you learn it, and the same table solves acid, base, solubility, and gas problems. This lesson is the workout that makes equilibrium real.",
+      "concepts": [
+       "The ICE table \u2014 a table with three rows (Initial, Change, Equilibrium) and one column per species. Initial concentrations go in the first row, changes (in terms of x, with signs from the stoichiometry) in the second, and the sums in the third. The equilibrium row is what you plug into the K expression.",
+       "Setting up x \u2014 for a reaction A \u21cc B with initial [A] = 0.50 M and no B, the change is -x for A and +x for B, so at equilibrium [A] = 0.50 - x and [B] = x. The signs and the coefficients follow the balanced equation.",
+       "The small-x approximation \u2014 when K is small (less than about 10^-4), x is tiny compared with the starting concentrations, so you can approximate (0.10 - x) as 0.10. This turns a quadratic into a simple calculation \u2014 but you must check afterwards that x is less than 5% of the starting value, or the approximation is invalid.",
+       "When the approximation fails \u2014 when K is large or the starting concentrations are small, x is not negligible and you must solve the quadratic equation properly (or take a square root when the expression is a perfect square, as it often is for 1:1 reactions).",
+       "Checking the answer \u2014 always verify: concentrations must be positive, and plugging your equilibrium values back into the K expression must return K. A negative concentration or a wrong K means the algebra slipped somewhere."
+      ],
+      "example": {
+       "q": "For H2(g) + I2(g) \u21cc 2HI(g), Kc = 50.0. Initially [H2] = [I2] = 0.100 M and [HI] = 0. Find the equilibrium concentrations.",
+       "steps": [
+        "First, build the ICE table. Initial: H2 0.100, I2 0.100, HI 0. Change: -x, -x, +2x. Equilibrium: 0.100 - x, 0.100 - x, 2x.",
+        "Second, write the K expression: Kc = [HI]^2 / ([H2][I2]) = (2x)^2 / (0.100 - x)^2 = 50.0.",
+        "Third, solve: take the square root of both sides (both sides are perfect squares): 2x / (0.100 - x) = \u221a50.0 = 7.07. So 2x = 0.707 - 7.07x, giving 9.07x = 0.707, and x = 0.0780 M.",
+        "Conclusion: [HI] = 2x = 0.156 M, and [H2] = [I2] = 0.100 - 0.0780 = 0.0220 M. Check: (0.156)^2 / (0.0220)^2 = 0.0243 / 0.000484 = 50.3 \u2014 close to 50.0 (rounding), so the answer is sound."
+       ]
+      },
+      "practice": [
+       {
+        "q": "For A \u21cc B with Kc = 0.010 and initial [A] = 0.20 M, [B] = 0, set up the ICE table and find the equilibrium concentrations using the small-x approximation. Is the approximation valid?",
+        "a": "Equilibrium: [A] = 0.20 - x, [B] = x, so 0.010 = x/(0.20 - x). Approximating 0.20 - x \u2248 0.20 gives x = 0.0020 M. Check: 0.0020/0.20 = 1.0%, well under 5%, so the approximation is valid. [A] = 0.198 M, [B] = 0.0020 M."
+       },
+       {
+        "q": "A student solves an ICE table and gets x = 0.15 M when the initial concentration was 0.10 M. What is wrong?",
+        "a": "The equilibrium concentration of that reactant would be 0.10 - 0.15 = -0.05 M, which is impossible \u2014 you cannot react more than you started with. Either the wrong root of the quadratic was chosen or the setup is wrong; the physically meaningful root must keep every concentration positive."
+       }
+      ],
+      "takeaway": "ICE tables turn equilibrium problems into algebra: write Initial, Change and Equilibrium rows, plug the equilibrium row into K, solve for x (approximating only when x is under 5% of the start), and check that every concentration is positive and reproduces K."
+     },
+     {
+      "title": "Acids and Bases: Ka, Kb, pH",
+      "intro": "Acids and bases are the most encountered equilibria in daily life: stomach acid, soap, blood, rain, coffee, antacids. CHEM101 introduced the definitions; now the quantitative side arrives. Strong acids dissociate completely, but weak acids only partly \u2014 and the fraction that dissociates is governed by an equilibrium constant, Ka. From Ka you can compute the pH of any weak acid or base solution, and from pH you can work backwards to Ka. This is the arithmetic behind buffers, titrations, and the pH of blood.",
+      "concepts": [
+       "Br\u00f8nsted-Lowry acids and bases \u2014 an acid is a proton (H+) donor, a base is a proton acceptor. When an acid donates its proton it becomes its conjugate base; when a base accepts one it becomes its conjugate acid. Strong acids (HCl, HNO3, H2SO4) dissociate completely; weak acids (acetic acid, HF) reach equilibrium.",
+       "Ka and Kb \u2014 the acid dissociation constant Ka = [H+][A-]/[HA] measures acid strength: a bigger Ka means a stronger acid. For a base, Kb = [BH+][OH-]/[B]. For any conjugate pair, Ka x Kb = Kw = 1.0 x 10^-14 at 25 \u00b0C \u2014 the stronger the acid, the weaker its conjugate base.",
+       "pH and pOH \u2014 pH = -log[H+], pOH = -log[OH-], and pH + pOH = 14 at 25 \u00b0C. Each pH unit is a factor of ten in [H+]: pH 3 is ten times more acidic than pH 4. Pure water is neutral at pH 7; below 7 is acidic, above 7 is basic.",
+       "Weak acid pH calculation \u2014 for HA \u21cc H+ + A- with initial concentration C, [H+] is found from Ka = x^2/(C - x). When Ka is small, x is small and the approximation [H+] = \u221a(Ka\u00b7C) works, provided x is under 5% of C. The percent ionization is 100 x [H+]/C, and it rises as the acid is diluted.",
+       "pKa \u2014 pKa = -log Ka. A lower pKa means a stronger acid, and pKa values are easier to compare than Ka values that span many orders of magnitude. Acetic acid has pKa 4.74; hydrochloric acid has pKa about -7."
+      ],
+      "example": {
+       "q": "What is the pH of a 0.10 M solution of acetic acid, CH3COOH, Ka = 1.8 x 10^-5?",
+       "steps": [
+        "First, write the equilibrium: CH3COOH \u21cc H+ + CH3COO-. Let x = [H+] = [CH3COO-] at equilibrium, so [CH3COOH] = 0.10 - x.",
+        "Second, write Ka = x^2/(0.10 - x) = 1.8 x 10^-5. Since Ka is small, assume x is small and approximate 0.10 - x as 0.10: x^2 = 1.8 x 10^-5 x 0.10 = 1.8 x 10^-6, so x = \u221a(1.8 x 10^-6) = 1.34 x 10^-3 M.",
+        "Third, check the approximation: x/C = 1.34 x 10^-3 / 0.10 = 1.34%, under 5%, so the approximation is valid.",
+        "Conclusion: [H+] = 1.34 x 10^-3 M, so pH = -log(1.34 x 10^-3) = 2.87. Only about 1.3% of the acid molecules have dissociated \u2014 that is what 'weak' means, and it is why vinegar (5% acetic acid) is safe to eat while hydrochloric acid is not."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A 0.050 M solution of a weak acid has pH 3.20. What is its Ka?",
+        "a": "[H+] = 10^-3.20 = 6.31 x 10^-4 M. Ka = [H+]^2/(C - [H+]) = (6.31 x 10^-4)^2/(0.050 - 0.000631) = 3.98 x 10^-7 / 0.0494 = 8.1 x 10^-6."
+       },
+       {
+        "q": "Ammonia, NH3, has Kb = 1.8 x 10^-5. What is the Ka of its conjugate acid, NH4+?",
+        "a": "Ka x Kb = Kw, so Ka = 1.0 x 10^-14 / 1.8 x 10^-5 = 5.6 x 10^-10. NH4+ is a very weak acid, which is why ammonium salts are only mildly acidic."
+       }
+      ],
+      "takeaway": "Weak acids and bases reach equilibrium described by Ka and Kb, with Ka x Kb = Kw; pH = -log[H+] turns concentrations into a 0\u201314 scale, and a weak acid's pH comes from [H+] = \u221a(Ka\u00b7C) whenever the dissociation is under 5%."
+     },
+     {
+      "title": "Buffers and Titrations",
+      "intro": "Pure water's pH swings wildly with a drop of acid \u2014 but your blood does not. Its pH stays near 7.4 because it is buffered: it contains a weak acid and its conjugate base, which soak up added acid or base before the pH can move. Buffers are everywhere in biology, medicine, and industry, and the same chemistry explains titrations \u2014 the laboratory technique for finding an unknown concentration by adding a solution of known concentration until the reaction is exactly complete.",
+      "concepts": [
+       "What a buffer is \u2014 a solution of a weak acid and its conjugate base (or a weak base and its conjugate acid) in comparable amounts. Added H+ is consumed by the base component; added OH- is consumed by the acid component \u2014 so the pH barely moves.",
+       "The Henderson-Hasselbalch equation \u2014 pH = pKa + log([A-]/[HA]). When [A-] = [HA], pH = pKa: the buffer is at its most effective. A buffer works best within about one pH unit of its pKa, which is why you choose an acid whose pKa is near the target pH.",
+       "Buffer capacity \u2014 how much acid or base a buffer can absorb before the pH moves sharply. Capacity grows with the total concentration of the buffer pair, and it is used up as one component is consumed: once the base component is gone, the next drop of acid changes the pH freely.",
+       "Titration and the equivalence point \u2014 a titration adds a standard solution (the titrant) from a burette until the reaction is exactly complete: the equivalence point. An indicator (a dye that changes colour over a narrow pH range) or a pH meter marks it. For a strong acid with a strong base, the equivalence-point pH is 7.",
+       "Titration curves \u2014 plotting pH against volume of titrant gives an S-shaped curve. The steep vertical rise is the equivalence point; before it, the solution is a buffer (for a weak acid titrated with strong base, the half-equivalence point is where pH = pKa \u2014 a handy way to measure Ka)."
+      ],
+      "example": {
+       "q": "A buffer is 0.20 M acetic acid (pKa = 4.74) and 0.20 M sodium acetate. What is its pH? Then 0.010 mol of HCl is added to 1.00 L of the buffer. What is the new pH?",
+       "steps": [
+        "First, the starting pH: Henderson-Hasselbalch gives pH = pKa + log([A-]/[HA]) = 4.74 + log(0.20/0.20) = 4.74 + 0 = 4.74.",
+        "Second, the added acid reacts: the 0.010 mol of H+ converts 0.010 mol of acetate into acetic acid. In 1.00 L, [HA] becomes 0.20 + 0.010 = 0.21 M and [A-] becomes 0.20 - 0.010 = 0.19 M.",
+        "Third, the new pH: pH = 4.74 + log(0.19/0.21) = 4.74 + log(0.905) = 4.74 - 0.043 = 4.70.",
+        "Conclusion: adding enough strong acid to shift pure water by several pH units moved this buffer by only 0.04 units. That is the point of a buffer \u2014 and it is why your blood, buffered by carbonic acid and bicarbonate near pH 7.4, can absorb the acids your body produces all day."
+       ]
+      },
+      "practice": [
+       {
+        "q": "You need a buffer at pH 5.00. Acetic acid has pKa 4.74. What ratio [A-]/[HA] should you use?",
+        "a": "pH = pKa + log([A-]/[HA]), so 5.00 = 4.74 + log(ratio), giving log(ratio) = 0.26 and ratio = 10^0.26 = 1.82. Use about 1.8 parts acetate to 1 part acetic acid."
+       },
+       {
+        "q": "25.0 mL of 0.100 M NaOH is needed to reach the equivalence point when titrating 20.0 mL of an HCl solution. What is the HCl concentration?",
+        "a": "At equivalence, moles of base = moles of acid: 0.0250 L x 0.100 M = 0.00250 mol NaOH, so 0.00250 mol HCl in 0.0200 L gives 0.125 M HCl."
+       }
+      ],
+      "takeaway": "A buffer \u2014 a weak acid plus its conjugate base \u2014 holds pH steady near its pKa by the Henderson-Hasselbalch equation, and titrations find unknown concentrations by adding a standard solution to the equivalence point, where moles of titrant equal moles of analyte."
+     }
     ]
    },
    {
     "module_title": "Thermodynamics and Electrochemistry",
     "lessons": [
-     "Enthalpy, Entropy and Gibbs Free Energy",
-     "Spontaneity and Equilibrium",
-     "Redox Reactions and Oxidation States",
-     "Galvanic Cells and Standard Potentials",
-     "Electrolysis and Batteries"
+     {
+      "title": "Enthalpy, Entropy and Gibbs Free Energy",
+      "intro": "Why do some reactions happen on their own \u2014 wood burning, iron rusting, sugar dissolving \u2014 while others need constant prodding? The answer is free energy. A reaction runs spontaneously when it lowers the system's Gibbs free energy, and that depends on two competing tendencies: the drive toward lower energy (enthalpy) and the drive toward greater disorder (entropy). This lesson introduces the three quantities \u2014 \u0394H, \u0394S, and \u0394G \u2014 and the equation that ties them together, the single most important equation in chemical thermodynamics.",
+      "concepts": [
+       "Enthalpy (\u0394H) \u2014 the heat absorbed or released by a reaction at constant pressure. Exothermic reactions (\u0394H < 0) release heat and tend to run spontaneously; endothermic reactions (\u0394H > 0) absorb heat. \u0394H can be found from standard enthalpies of formation, or by Hess's law: the total enthalpy change is the same whatever path the reaction takes.",
+       "Entropy (\u0394S) \u2014 a measure of disorder, or more precisely of the number of ways energy and particles can be arranged. Gases have far more entropy than liquids, and liquids more than solids. A reaction that makes more gas molecules, or breaks a rigid structure into freer parts, increases entropy (\u0394S > 0).",
+       "Gibbs free energy (\u0394G) \u2014 \u0394G = \u0394H - T\u0394S. It combines both drives into one number: if \u0394G is negative, the reaction is spontaneous (it can happen on its own); if positive, it is nonspontaneous; if zero, the system is at equilibrium. The -T\u0394S term means entropy matters more at higher temperatures.",
+       "Standard free energy and equilibrium \u2014 \u0394G\u00b0 = -RT ln K. A large negative \u0394G\u00b0 means a huge equilibrium constant (products dominate); a large positive \u0394G\u00b0 means a tiny K. This is the bridge between thermodynamics and the equilibrium constants of the last module.",
+       "Units and signs \u2014 \u0394H and \u0394G are usually in kJ/mol, \u0394S in J/mol\u00b7K, so convert \u0394S to kJ/mol\u00b7K (divide by 1000) before combining them. Watch the sign of \u0394S: more gas moles or more disorder means \u0394S > 0."
+      ],
+      "example": {
+       "q": "For ammonia synthesis, N2(g) + 3H2(g) -> 2NH3(g), \u0394H\u00b0 = -92 kJ/mol and \u0394S\u00b0 = -199 J/mol\u00b7K. Calculate \u0394G\u00b0 at 298 K and at 800 K, and say whether the reaction is spontaneous at each temperature.",
+       "steps": [
+        "First, convert the entropy to kJ: \u0394S\u00b0 = -199 J/mol\u00b7K = -0.199 kJ/mol\u00b7K. (Forgetting this conversion is the most common error in this calculation.)",
+        "Second, at 298 K: \u0394G\u00b0 = \u0394H\u00b0 - T\u0394S\u00b0 = -92 - (298)(-0.199) = -92 + 59.3 = -32.7 kJ/mol. \u0394G\u00b0 is negative, so the reaction is spontaneous at room temperature \u2014 though without a catalyst it is far too slow to notice.",
+        "Third, at 800 K: \u0394G\u00b0 = -92 - (800)(-0.199) = -92 + 159.2 = +67.2 kJ/mol. \u0394G\u00b0 is positive, so the reaction is nonspontaneous at 800 K \u2014 the entropy penalty of turning 4 moles of gas into 2 now outweighs the exothermic benefit.",
+        "Conclusion: the reaction is spontaneous at low temperature and nonspontaneous at high temperature \u2014 a classic exothermic, entropy-decreasing reaction. The crossover temperature is T = \u0394H/\u0394S = 92/0.199 \u2248 462 K, and industrial plants run hot anyway because speed matters more than the equilibrium position, using pressure to compensate."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A reaction has \u0394H\u00b0 = +50 kJ/mol and \u0394S\u00b0 = +150 J/mol\u00b7K. Is it spontaneous at 298 K? At what temperature does it become spontaneous?",
+        "a": "At 298 K: \u0394G\u00b0 = 50 - 298(0.150) = 50 - 44.7 = +5.3 kJ/mol \u2014 nonspontaneous. It becomes spontaneous when \u0394G\u00b0 = 0, at T = \u0394H/\u0394S = 50,000/150 = 333 K. Above 333 K the entropy term wins."
+       },
+       {
+        "q": "Ice melting has \u0394H > 0 and \u0394S > 0. Explain why ice melts above 0 \u00b0C but not below it, using \u0394G.",
+        "a": "\u0394G = \u0394H - T\u0394S. At low T the positive \u0394H dominates, \u0394G > 0, and melting is nonspontaneous. As T rises, the -T\u0394S term grows until it outweighs \u0394H; at 273 K they balance (\u0394G = 0, the melting point), and above that \u0394G < 0, so melting is spontaneous."
+       }
+      ],
+      "takeaway": "Spontaneity is decided by \u0394G = \u0394H - T\u0394S: negative means the reaction can run on its own, and because the entropy term grows with temperature, an exothermic reaction can become nonspontaneous when hot and an endothermic one can become spontaneous."
+     },
+     {
+      "title": "Spontaneity and Equilibrium",
+      "intro": "The last lesson gave you \u0394G, the test for whether a reaction can happen. This lesson follows it to its consequences: what spontaneity really means, how \u0394G changes as a reaction runs, why some spontaneous reactions never seem to happen, and how living things drive nonspontaneous reactions \u2014 like building proteins and pumping ions \u2014 by coupling them to spontaneous ones. Spontaneity is about possibility, not speed, and that distinction explains half the chemistry of the real world.",
+      "concepts": [
+       "\u0394G vs \u0394G\u00b0 \u2014 \u0394G\u00b0 is the free-energy change under standard conditions (all concentrations 1 M, all pressures 1 atm). The actual \u0394G depends on the current concentrations through \u0394G = \u0394G\u00b0 + RT ln Q. As a reaction runs, Q approaches K, \u0394G approaches zero, and the reaction stops \u2014 at equilibrium, \u0394G = 0.",
+       "Spontaneous does not mean fast \u2014 \u0394G says whether a reaction can happen, not how quickly. Diamond turning into graphite has \u0394G < 0, but the activation energy is so high that a diamond lasts effectively forever. Thermodynamics is the map; kinetics is the speed of travel.",
+       "Nonspontaneous reactions can be driven \u2014 a reaction with \u0394G > 0 can still be made to run by coupling it to a strongly spontaneous one, so the total \u0394G is negative. Your cells do this constantly: the hydrolysis of ATP (\u0394G \u2248 -30 kJ/mol) drives the synthesis of proteins and the transport of ions, both nonspontaneous on their own.",
+       "The temperature crossover \u2014 for a reaction with \u0394H and \u0394S of the same sign, there is a crossover temperature T = \u0394H/\u0394S where \u0394G = 0. Below it one direction is spontaneous, above it the other. For the decomposition of limestone (\u0394H = +178 kJ/mol, \u0394S = +161 J/mol\u00b7K), the crossover is about 1106 K \u2014 which is why lime kilns run near 900 \u00b0C.",
+       "Free energy and work \u2014 \u0394G is the maximum useful (non-expansion) work a reaction can do at constant temperature and pressure. That is why batteries and fuel cells are judged by \u0394G: the electrical work a cell delivers comes directly from the free-energy change of its reaction."
+      ],
+      "example": {
+       "q": "Limestone decomposes: CaCO3(s) -> CaO(s) + CO2(g), \u0394H\u00b0 = +178 kJ/mol, \u0394S\u00b0 = +161 J/mol\u00b7K. At what temperature does this reaction become spontaneous, and why do lime kilns run at about 900 \u00b0C?",
+       "steps": [
+        "First, set \u0394G\u00b0 = 0 at the crossover: 0 = \u0394H\u00b0 - T\u0394S\u00b0, so T = \u0394H\u00b0/\u0394S\u00b0 = 178,000 J/mol / 161 J/mol\u00b7K = 1,106 K.",
+        "Second, convert: 1,106 K - 273 = 833 \u00b0C. Below 833 \u00b0C the reaction is nonspontaneous (\u0394G\u00b0 > 0); above it, spontaneous (\u0394G\u00b0 < 0). The reaction is endothermic but entropy-increasing (a gas is produced), so heat eventually wins.",
+        "Third, explain the kiln: a lime kiln runs near 900 \u00b0C, just above the crossover, so the reaction proceeds \u2014 but not far above, because higher temperatures waste fuel and damage the kiln. It is a practical balance of thermodynamics and cost.",
+        "Conclusion: the crossover temperature T = \u0394H/\u0394S tells you exactly where an endothermic, entropy-increasing reaction switches on \u2014 and it is the reason limestone sits unchanged in a hillside for millennia but decomposes readily in a hot kiln."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A reaction has \u0394G\u00b0 = -45 kJ/mol at 298 K. What is its equilibrium constant K?",
+        "a": "\u0394G\u00b0 = -RT ln K, so ln K = -\u0394G\u00b0/RT = 45,000/(8.314 x 298) = 18.2, and K = e^18.2 \u2248 8 x 10^7. A large negative \u0394G\u00b0 means products dominate overwhelmingly at equilibrium."
+       },
+       {
+        "q": "Hydrogen peroxide decomposes spontaneously (\u0394G < 0) yet a bottle of it sits on a shelf for years. Explain.",
+        "a": "Spontaneous means thermodynamically favourable, not fast. The decomposition has a high activation energy, so at room temperature almost no molecules can cross the barrier \u2014 the rate is negligible. Add a catalyst (or the enzyme catalase in blood) and it fizzes violently. Thermodynamics says it can happen; kinetics says how fast."
+       }
+      ],
+      "takeaway": "\u0394G = 0 at equilibrium, \u0394G\u00b0 = -RT ln K links free energy to the equilibrium constant, spontaneity is about possibility rather than speed, and nonspontaneous reactions run when coupled to a spontaneous one \u2014 as ATP does in every living cell."
+     },
+     {
+      "title": "Redox Reactions and Oxidation States",
+      "intro": "Burning, rusting, batteries, breathing \u2014 all of them are redox reactions, transfers of electrons from one species to another. The species that loses electrons is oxidized; the one that gains them is reduced. Keeping track of electrons is the key to balancing these reactions, predicting whether a battery will work, and understanding corrosion. The bookkeeping tool is the oxidation state: a number assigned to each atom that tells you where the electrons have gone.",
+      "concepts": [
+       "Oxidation and reduction \u2014 oxidation is the loss of electrons (OIL: Oxidation Is Loss), reduction is the gain of electrons (RIG: Reduction Is Gain). They always happen together: the reducing agent gives electrons and is itself oxidized; the oxidizing agent takes electrons and is itself reduced.",
+       "Oxidation states \u2014 a bookkeeping number: the charge an atom would have if all its bonds were ionic. Rules: an element in its pure form is 0; oxygen is usually -2; hydrogen is usually +1; fluorine is -1; a monoatomic ion's oxidation state is its charge; the sum of oxidation states in a neutral compound is 0, and in a polyatomic ion it equals the ion's charge.",
+       "Spotting a redox reaction \u2014 if any atom's oxidation state changes between reactants and products, the reaction is redox. In a combustion or a metal displacement it is obvious; in acid-base or precipitation reactions no oxidation states change, so they are not redox.",
+       "Half-reactions \u2014 split a redox reaction into an oxidation half-reaction and a reduction half-reaction, each showing the electrons explicitly. Balancing the two halves and adding them (electrons cancelling) is the reliable way to balance any redox equation.",
+       "Balancing in acidic solution \u2014 balance the atoms other than O and H, balance O by adding H2O, balance H by adding H+, then balance charge by adding electrons. In basic solution, add OH- to both sides to neutralize the H+ (forming more H2O) as a final step."
+      ],
+      "example": {
+       "q": "Balance the redox reaction between permanganate and iron(II) in acidic solution: MnO4- + Fe2+ -> Mn2+ + Fe3+.",
+       "steps": [
+        "First, assign oxidation states: Mn in MnO4- is +7 (O is -2, four of them, total -8, and the ion is -1, so Mn = +7); in Mn2+ it is +2 \u2014 so Mn is reduced, gaining 5 electrons. Fe goes from +2 to +3 \u2014 oxidized, losing 1 electron.",
+        "Second, write the half-reactions. Reduction: MnO4- -> Mn2+. Balance O with water: MnO4- -> Mn2+ + 4H2O. Balance H with acid: MnO4- + 8H+ -> Mn2+ + 4H2O. Balance charge with electrons: left side is +7, right is +2, so add 5e- to the left: MnO4- + 8H+ + 5e- -> Mn2+ + 4H2O.",
+        "Third, the oxidation half-reaction: Fe2+ -> Fe3+ + e-. To cancel the 5 electrons, multiply it by 5: 5Fe2+ -> 5Fe3+ + 5e-.",
+        "Conclusion: add the halves, cancelling electrons: MnO4- + 5Fe2+ + 8H+ -> Mn2+ + 5Fe3+ + 4H2O. Check: atoms balance (Mn 1, O 4, H 8, Fe 5) and charge balances (+17 on both sides). This is the reaction used to titrate iron in the laboratory."
+       ]
+      },
+      "practice": [
+       {
+        "q": "In the reaction Zn(s) + Cu2+(aq) -> Zn2+(aq) + Cu(s), which species is oxidized, which is reduced, and which is the reducing agent?",
+        "a": "Zn goes from 0 to +2, losing 2 electrons \u2014 it is oxidized, and it is the reducing agent (it reduces Cu2+). Cu2+ goes from +2 to 0, gaining 2 electrons \u2014 it is reduced, and it is the oxidizing agent."
+       },
+       {
+        "q": "What is the oxidation state of sulfur in H2SO4, and of chromium in K2Cr2O7?",
+        "a": "In H2SO4: H is +1 (x2), O is -2 (x4), so S + 2 - 8 = 0, giving S = +6. In K2Cr2O7: K is +1 (x2), O is -2 (x7), so 2 + 2Cr - 14 = 0, giving Cr = +6."
+       }
+      ],
+      "takeaway": "Redox is electron transfer: oxidation loses electrons, reduction gains them, and oxidation states track the flow \u2014 split the reaction into half-reactions, balance O with H2O, H with H+, and charge with electrons, and the balanced equation follows."
+     },
+     {
+      "title": "Galvanic Cells and Standard Potentials",
+      "intro": "A redox reaction moves electrons from one species to another \u2014 and if you make those electrons travel through a wire instead of jumping directly, you have a battery. A galvanic (voltaic) cell is a spontaneous redox reaction harnessed to do electrical work: the oxidation happens at one electrode, the reduction at the other, and the electrons flow through an external circuit. The voltage a cell produces is predicted by the standard reduction potentials, a table that ranks every half-reaction by its hunger for electrons.",
+      "concepts": [
+       "Anatomy of a galvanic cell \u2014 the anode is where oxidation happens (electrons leave); the cathode is where reduction happens (electrons arrive). Electrons flow through the wire from anode to cathode. A salt bridge (or porous barrier) lets ions migrate to keep each half-cell electrically neutral, completing the circuit.",
+       "Standard reduction potentials (E\u00b0) \u2014 each half-reaction has a standard potential measured against the standard hydrogen electrode (defined as 0.00 V). A more positive E\u00b0 means a stronger pull on electrons: the species is more easily reduced. Fluorine (+2.87 V) is the strongest oxidizer; lithium (-3.04 V) the strongest reducer.",
+       "Cell potential \u2014 E\u00b0cell = E\u00b0cathode - E\u00b0anode, using the reduction potentials of both half-reactions as written. If E\u00b0cell is positive, the reaction is spontaneous and the cell produces voltage; if negative, the reaction runs the other way and the cell would need power instead.",
+       "Free energy and voltage \u2014 \u0394G\u00b0 = -nFE\u00b0cell, where n is the moles of electrons transferred and F is Faraday's constant (96,485 C/mol). A positive cell voltage means a negative \u0394G\u00b0: the reaction is spontaneous and can do electrical work.",
+       "The Nernst equation \u2014 E = E\u00b0 - (RT/nF)\u00b7ln Q, or at 25 \u00b0C, E = E\u00b0 - (0.0592/n)\u00b7log Q. As the cell runs, reactants are used up, Q grows, and the voltage falls \u2014 until E = 0 at equilibrium, when the battery is dead."
+      ],
+      "example": {
+       "q": "A Daniell cell pairs zinc and copper half-cells: Zn2+ + 2e- -> Zn, E\u00b0 = -0.76 V; Cu2+ + 2e- -> Cu, E\u00b0 = +0.34 V. What is the cell voltage, which electrode is the anode, and what is \u0394G\u00b0?",
+       "steps": [
+        "First, decide the electrodes: copper has the more positive reduction potential, so Cu2+ is reduced \u2014 copper is the cathode. Zinc is oxidized \u2014 zinc is the anode. (Remember: the anode is where oxidation happens, and in a galvanic cell it is the negative terminal.)",
+        "Second, the cell voltage: E\u00b0cell = E\u00b0cathode - E\u00b0anode = (+0.34) - (-0.76) = 1.10 V. Positive, so the reaction Zn + Cu2+ -> Zn2+ + Cu is spontaneous.",
+        "Third, the free energy: n = 2 electrons, so \u0394G\u00b0 = -nFE\u00b0 = -2 x 96,485 x 1.10 = -212,000 J/mol, about -212 kJ/mol. A large negative \u0394G\u00b0 \u2014 this cell can do a lot of work.",
+        "Conclusion: the Daniell cell gives 1.10 V, zinc is the anode (it dissolves as the cell runs) and copper is the cathode (copper plates out). This is the cell that powered early telegraphs, and its chemistry is the template for every battery that followed."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A cell has E\u00b0cell = -0.50 V. Is the reaction spontaneous as written? What would happen if you tried to use it as a battery?",
+        "a": "No \u2014 a negative E\u00b0cell means \u0394G\u00b0 is positive, so the reaction is nonspontaneous as written. As a battery it would produce no voltage; the reverse reaction would run instead. To force the written reaction you would need an external power source \u2014 it would be an electrolytic cell, not a galvanic one."
+       },
+       {
+        "q": "In a galvanic cell, electrons flow from the anode to the cathode through the wire. What flows through the salt bridge, and why is it needed?",
+        "a": "Ions flow through the salt bridge \u2014 cations toward the cathode half-cell and anions toward the anode half-cell. Without it, charge would build up (the anode side would become too positive, the cathode side too negative) and the electron flow would stop within moments."
+       }
+      ],
+      "takeaway": "A galvanic cell splits a spontaneous redox reaction into two half-cells so electrons flow through a wire: E\u00b0cell = E\u00b0cathode - E\u00b0anode, positive means spontaneous, and \u0394G\u00b0 = -nFE\u00b0 ties the voltage to the free energy \u2014 while the Nernst equation shows the voltage falling to zero as the cell runs down."
+     },
+     {
+      "title": "Electrolysis and Batteries",
+      "intro": "A galvanic cell turns a spontaneous reaction into electricity. Electrolysis is the reverse: electricity forces a nonspontaneous reaction to happen. That is how aluminium is extracted from its ore, how chrome is plated onto a bumper, and how a rechargeable battery is charged. The quantities are exact \u2014 Faraday's laws link the charge passed to the mass of substance produced \u2014 so electrolysis is both an industrial workhorse and a precise analytical tool.",
+      "concepts": [
+       "Electrolytic cells \u2014 an external power source pushes electrons the 'wrong' way, forcing a nonspontaneous reaction. The anode is still where oxidation happens, but in electrolysis it is the positive terminal (the power supply pulls electrons away from it). Electroplating, metal refining, and the extraction of reactive metals all use electrolysis.",
+       "Faraday's laws \u2014 the charge passed is Q = I\u00b7t (current x time, in coulombs). The moles of electrons are Q/F, where F = 96,485 C/mol. The moles of product follow from the half-reaction stoichiometry: Cu2+ + 2e- -> Cu needs 2 moles of electrons per mole of copper.",
+       "Batteries \u2014 a primary battery (alkaline, zinc-carbon) is used once; a secondary battery (lead-acid, lithium-ion) is rechargeable because its reaction can be reversed by electrolysis. A lead-acid car battery gives about 2 V per cell and six cells make 12 V; a lithium-ion cell moves Li+ ions between graphite and a metal oxide.",
+       "Fuel cells \u2014 a galvanic cell fed continuously with fuel (hydrogen) and oxidant (oxygen), producing water and electricity with no combustion. The hydrogen-oxygen fuel cell powered the Apollo spacecraft and now powers some buses and backup generators.",
+       "Corrosion \u2014 rusting is an electrochemical process: iron oxidizes at one spot (the anode) while oxygen is reduced at another (the cathode), with water as the electrolyte. Preventing it means breaking the circuit: paint it, coat it with zinc (galvanizing \u2014 zinc oxidizes first, a sacrificial anode), or apply a protective voltage."
+      ],
+      "example": {
+       "q": "How many grams of copper are plated out when a current of 2.00 A runs for 30.0 minutes through a CuSO4 solution? (Cu2+ + 2e- -> Cu; molar mass of Cu = 63.55 g/mol.)",
+       "steps": [
+        "First, find the charge: Q = I\u00b7t = 2.00 A x (30.0 x 60 s) = 2.00 x 1800 = 3600 C.",
+        "Second, find the moles of electrons: n(e-) = Q/F = 3600 / 96,485 = 0.0373 mol of electrons.",
+        "Third, convert to copper: the half-reaction needs 2 electrons per copper atom, so moles of Cu = 0.0373 / 2 = 0.0187 mol.",
+        "Conclusion: mass = 0.0187 mol x 63.55 g/mol = 1.19 g of copper. The calculation is exact because charge is counted electron by electron \u2014 which is why electroplating gives such precise, even coatings."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A current of 3.00 A is passed for 1.00 hour through molten NaCl. What mass of sodium metal is produced? (Na+ + e- -> Na; molar mass 22.99 g/mol.)",
+        "a": "Q = 3.00 x 3600 = 10,800 C; moles of electrons = 10,800/96,485 = 0.112 mol; each Na+ needs 1 electron, so 0.112 mol Na = 0.112 x 22.99 = 2.57 g."
+       },
+       {
+        "q": "Why does a zinc coating protect steel from rusting even when the coating is scratched?",
+        "a": "Zinc is more easily oxidized than iron (its reduction potential is more negative), so it acts as a sacrificial anode: the zinc corrodes instead of the iron. As long as zinc remains in electrical contact with the steel, the iron stays the cathode and does not rust \u2014 the protection works even where the steel is exposed."
+       }
+      ],
+      "takeaway": "Electrolysis uses electricity to drive a nonspontaneous reaction, and Faraday's laws make it quantitative: charge Q = I\u00b7t gives moles of electrons, which give the mass of product \u2014 the same chemistry that plates chrome, refines metals, charges batteries, and (in reverse) lets rust eat iron."
+     }
     ]
    },
    {
     "module_title": "Beyond the Basics",
     "lessons": [
-     "Solubility and Ksp",
-     "Coordination Compounds and Ligands",
-     "Nuclear Chemistry: Radioactivity and Half-Life",
-     "Organic Chemistry: A First Look at Functional Groups",
-     "Final Problem Set: Chemistry in the Real World"
+     {
+      "title": "Solubility and Ksp",
+      "intro": "Some salts dissolve freely; others barely dissolve at all \u2014 and 'barely' still matters. A pinch of silver chloride in a litre of water leaves only a few millionths of a mole dissolved, but that tiny amount decides whether silver precipitates in a photographic film, whether lead contaminates drinking water, and whether kidney stones form. The solubility product constant, Ksp, quantifies exactly how little dissolves, and it predicts whether a precipitate will form when two solutions are mixed. It is the equilibrium constant for dissolving.",
+      "concepts": [
+       "The solubility product \u2014 for a sparingly soluble salt like AgCl(s) \u21cc Ag+(aq) + Cl-(aq), Ksp = [Ag+][Cl-], the product of the ion concentrations at equilibrium. The solid is left out, as always. A smaller Ksp means a less soluble salt: AgCl has Ksp = 1.8 x 10^-10, while NaCl's is so large it is never tabulated.",
+       "Molar solubility \u2014 the moles of salt that dissolve per litre. For a 1:1 salt, molar solubility s = \u221aKsp. For a 1:2 salt like PbCl2 (Ksp = [Pb2+][Cl-]^2 = 4s^3), the exponents follow the stoichiometry \u2014 always write the dissolution equation first.",
+       "The common ion effect \u2014 adding an ion already present in the equilibrium shifts it left (Le Chatelier), sharply reducing solubility. AgCl dissolves far less in salty water than in pure water, which is why seawater holds almost no dissolved silver.",
+       "Predicting precipitation \u2014 compute the ion product Q from the current concentrations and compare with Ksp: if Q > Ksp, the solution is supersaturated and a precipitate forms until Q = Ksp; if Q < Ksp, the solution is unsaturated and any solid present dissolves; if Q = Ksp, it is exactly saturated.",
+       "Selective precipitation \u2014 ions can be separated by adding a precipitating agent slowly: the salt with the smallest Ksp precipitates first. This is used in qualitative analysis and in water treatment, where adding carbonate precipitates calcium before magnesium."
+      ],
+      "example": {
+       "q": "AgCl has Ksp = 1.8 x 10^-10. (a) What is its molar solubility in pure water? (b) What is its molar solubility in 0.10 M NaCl?",
+       "steps": [
+        "First, write the dissolution: AgCl(s) \u21cc Ag+(aq) + Cl-(aq). If s moles dissolve per litre, [Ag+] = s and [Cl-] = s, so Ksp = s^2.",
+        "Second, solve for pure water: s = \u221aKsp = \u221a(1.8 x 10^-10) = 1.34 x 10^-5 M. That is about 1.9 mg of AgCl per litre \u2014 a tiny amount, but not zero.",
+        "Third, in 0.10 M NaCl the chloride concentration is already 0.10 M (the common ion), so Ksp = [Ag+][Cl-] = s(0.10 + s). Since s will be tiny, 0.10 + s \u2248 0.10, so s = Ksp/0.10 = 1.8 x 10^-10/0.10 = 1.8 x 10^-9 M.",
+        "Conclusion: the common ion cuts the solubility from 1.34 x 10^-5 M to 1.8 x 10^-9 M \u2014 roughly 7,400 times less. The same principle explains why adding salt to a solution can force a compound out of it, a trick used in purifying chemicals."
+       ]
+      },
+      "practice": [
+       {
+        "q": "PbI2 has Ksp = 7.9 x 10^-9. What is its molar solubility in pure water?",
+        "a": "PbI2(s) \u21cc Pb2+ + 2I-, so Ksp = s(2s)^2 = 4s^3. s = (Ksp/4)^(1/3) = (7.9 x 10^-9/4)^(1/3) = (1.98 x 10^-9)^(1/3) = 1.26 x 10^-3 M."
+       },
+       {
+        "q": "A solution is 0.010 M in Pb2+ and 0.010 M in Cl-. Will PbCl2 precipitate? (Ksp for PbCl2 = 1.7 x 10^-5.)",
+        "a": "Q = [Pb2+][Cl-]^2 = 0.010 x (0.010)^2 = 1.0 x 10^-6. Q (1.0 x 10^-6) is less than Ksp (1.7 x 10^-5), so the solution is unsaturated and no precipitate forms."
+       }
+      ],
+      "takeaway": "Ksp is the equilibrium constant for dissolving: molar solubility follows from it (watch the stoichiometry), the common ion effect crushes solubility, and comparing the ion product Q with Ksp tells you whether a precipitate forms."
+     },
+     {
+      "title": "Coordination Compounds and Ligands",
+      "intro": "Some of the most important molecules in chemistry and biology are not simple compounds but complexes: a central metal atom surrounded by a shell of molecules or ions called ligands. Haemoglobin carries oxygen as an iron complex; chlorophyll captures sunlight as a magnesium complex; the chemotherapy drug cisplatin is a platinum complex. The rules that govern them \u2014 how many ligands fit, how they are named, and why they are coloured \u2014 open a whole branch of chemistry that links inorganic chemistry to medicine and life itself.",
+      "concepts": [
+       "Coordination compounds \u2014 a central metal ion bonded to ligands, which donate a pair of electrons to form a coordinate bond. The complex ion is written in square brackets, e.g. [Cu(NH3)4]2+, and the number of bonds to the metal is the coordination number (commonly 4 or 6).",
+       "Ligands and denticity \u2014 a monodentate ligand binds through one atom (NH3, Cl-, H2O); a bidentate ligand binds through two (ethylenediamine, 'en'); a polydentate or chelating ligand binds through several atoms and grips the metal like a claw. Chelating ligands form especially stable complexes \u2014 the chelate effect \u2014 which is why EDTA is used to treat heavy-metal poisoning.",
+       "Naming complexes \u2014 name the ligands first (with prefixes di-, tri-, tetra- for how many), then the metal with its oxidation state in Roman numerals, and add -ate if the complex is an anion. [Co(NH3)6]Cl3 is hexaamminecobalt(III) chloride; [Fe(CN)6]4- is the hexacyanoferrate(II) ion.",
+       "Geometry and isomerism \u2014 a coordination number of 6 gives an octahedral shape, 4 gives tetrahedral or square planar. Square planar complexes can have cis and trans isomers: in cisplatin, cis-[Pt(NH3)2Cl2], the two chlorides sit side by side \u2014 and only the cis form is an effective drug, because its shape lets it bind DNA the right way.",
+       "Colour and crystal field theory \u2014 ligands split the metal's d-orbitals into two energy levels, and the complex absorbs light to promote an electron across the gap. The colour you see is the complement of the colour absorbed: [Cu(H2O)6]2+ absorbs orange-red light and looks blue. Changing the ligand changes the gap, and therefore the colour."
+      ],
+      "example": {
+       "q": "For the compound [Co(NH3)6]Cl3, find the oxidation state of cobalt, the coordination number, and the systematic name.",
+       "steps": [
+        "First, find the charge of the complex ion: the compound has three Cl- ions, totalling -3, so the complex ion [Co(NH3)6] must be +3 to balance it.",
+        "Second, find cobalt's oxidation state: NH3 is a neutral ligand, so the +3 charge of the complex belongs entirely to cobalt \u2014 Co is in the +3 oxidation state, Co(III).",
+        "Third, the coordination number: six ammonia ligands each donate one bond, so the coordination number is 6 and the shape is octahedral.",
+        "Conclusion: the name is hexaamminecobalt(III) chloride \u2014 'hexaammine' for the six NH3 ligands, 'cobalt(III)' for the metal and its oxidation state, and 'chloride' for the three Cl- counter-ions. The compound is yellow-orange in the solid, a classic example of a coordination compound's colour."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Haemoglobin binds oxygen at an iron centre. What kind of compound is this, and why does carbon monoxide poisoning work the way it does?",
+        "a": "Haemoglobin is a coordination compound: an Fe2+ ion held by a porphyrin ligand and a protein, with oxygen binding as a sixth ligand. Carbon monoxide is also a ligand, and it binds the same iron far more strongly than oxygen does \u2014 it occupies the site, blocks oxygen transport, and is only slowly displaced."
+       },
+       {
+        "q": "Why is EDTA, a hexadentate ligand, used to treat lead poisoning?",
+        "a": "EDTA wraps around a metal ion with six bonds at once, forming an extremely stable chelate complex \u2014 the chelate effect makes it bind Pb2+ far more tightly than the body's own ligands do. The soluble EDTA-lead complex is then excreted in the urine, removing the lead."
+       }
+      ],
+      "takeaway": "A coordination compound is a metal ion bonded to ligands that donate electron pairs; the coordination number sets the shape, chelating ligands bind especially tightly, and the ligand field splits the d-orbitals \u2014 which is why these compounds are coloured and why cisplatin and haemoglobin work."
+     },
+     {
+      "title": "Nuclear Chemistry: Radioactivity and Half-Life",
+      "intro": "Chemical reactions rearrange electrons; nuclear reactions rearrange the nucleus itself \u2014 and the energies involved are a million times larger. A single uranium nucleus splitting releases enough energy to be felt as heat; a single radioactive atom decaying can be detected, dated, and used to treat cancer. Nuclear chemistry covers radioactivity, the equations that balance it, the half-life that measures its pace, and the dating and energy applications that follow. It is also the chemistry behind carbon dating and nuclear medicine.",
+      "concepts": [
+       "Radioactive decay \u2014 unstable nuclei shed particles and energy to become more stable. Alpha decay emits a helium nucleus (4He, mass down 4, atomic number down 2); beta decay converts a neutron into a proton and emits an electron (atomic number up 1); gamma decay emits high-energy light with no change in mass or atomic number.",
+       "Balancing nuclear equations \u2014 mass numbers and atomic numbers must balance on both sides, just as atoms and charge balance in chemical equations. In 238U -> 234Th + 4He, the mass numbers (238 = 234 + 4) and atomic numbers (92 = 90 + 2) both check out.",
+       "Half-life \u2014 radioactive decay is first order: the rate depends only on how many unstable nuclei remain. The half-life t1/2 is the time for half of them to decay, and it is constant for a given isotope: carbon-14, 5,730 years; iodine-131, 8 days; uranium-238, 4.5 billion years. After n half-lives, (1/2)^n of the original amount remains.",
+       "Radiocarbon dating \u2014 living things keep their carbon-14 at the atmospheric level while alive; when they die, the carbon-14 decays with its 5,730-year half-life and is not replaced. Measuring the remaining fraction gives the time since death, reliable back to about 50,000 years.",
+       "Fission and fusion \u2014 fission splits a heavy nucleus (uranium-235) into lighter ones, releasing energy and neutrons that sustain a chain reaction \u2014 the basis of nuclear power. Fusion joins light nuclei (hydrogen into helium), releasing even more energy per mass \u2014 the reaction that powers the Sun, and the goal of fusion reactors."
+      ],
+      "example": {
+       "q": "A sample of wood from an ancient campfire contains 25% of the carbon-14 found in living wood. How old is the sample? (Half-life of carbon-14 = 5,730 years.)",
+       "steps": [
+        "First, express the remaining fraction: 25% = 0.25 = 1/4 of the original carbon-14 remains.",
+        "Second, count half-lives: after one half-life 1/2 remains; after two, (1/2)^2 = 1/4 remains. So two half-lives have passed.",
+        "Third, multiply: 2 x 5,730 years = 11,460 years.",
+        "Conclusion: the campfire burned about 11,460 years ago. The same first-order mathematics as chemical kinetics applies here \u2014 radioactive decay is a first-order process, so the half-life is constant and the age follows directly from the remaining fraction."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Iodine-131, used to treat thyroid disease, has a half-life of 8.0 days. A hospital receives 40 mg. How much remains after 24 days?",
+        "a": "24 days is 3 half-lives (24/8 = 3), so (1/2)^3 = 1/8 remains: 40 mg x 1/8 = 5.0 mg. This short half-life is why iodine-131 must be used quickly \u2014 and why it does not linger in the body."
+       },
+       {
+        "q": "Write the nuclear equation for the alpha decay of radium-226 (Ra-226) and identify the daughter nucleus.",
+        "a": "226Ra -> 222Rn + 4He. The mass number falls by 4 (226 -> 222 + 4) and the atomic number by 2 (88 -> 86 + 2), so the daughter is radon-222."
+       }
+      ],
+      "takeaway": "Radioactive decay is a first-order nuclear process \u2014 alpha, beta, and gamma emissions balanced by mass and atomic number \u2014 and its constant half-life lets us date ancient wood, dose a thyroid treatment, and understand the energy of fission and fusion."
+     },
+     {
+      "title": "Organic Chemistry: A First Look at Functional Groups",
+      "intro": "Carbon is the element of life, and its chemistry is so vast it has a field of its own. A carbon atom forms four bonds, links to other carbons in chains and rings, and carries functional groups \u2014 small clusters of atoms that decide how a molecule behaves. The same carbon skeleton with an -OH group is an alcohol; with a -COOH group it is an acid. This lesson is your first map of organic chemistry: the hydrocarbon families, the main functional groups, and the naming system that lets any chemist read a molecule's name and picture its structure.",
+      "concepts": [
+       "Why carbon is special \u2014 carbon forms four covalent bonds, bonds strongly to itself (chains, branches, rings), and bonds to hydrogen, oxygen, nitrogen, and the halogens. That versatility produces millions of known compounds, including every molecule of life.",
+       "Hydrocarbons \u2014 alkanes have only single bonds (CnH2n+2, e.g. methane CH4, ethane C2H6); alkenes have a carbon-carbon double bond (CnH2n, e.g. ethene); alkynes have a triple bond (CnH2n-2, e.g. ethyne/acetylene). Unsaturated means containing double or triple bonds.",
+       "Functional groups \u2014 an atom or group that gives a molecule its characteristic reactions: -OH is an alcohol (ethanol), -COOH is a carboxylic acid (acetic acid/vinegar), -NH2 is an amine, -CO- is a ketone, -CHO is an aldehyde, and -COO- is an ester (the group that gives fruits their smells).",
+       "Naming basics \u2014 the parent chain gives the root (meth-, eth-, prop-, but- for 1\u20134 carbons) and the suffix gives the family: -ane for alkanes, -ene for alkenes, -yne for alkynes, -ol for alcohols, -oic acid for carboxylic acids. Numbers locate substituents: 2-butanol has its -OH on the second carbon.",
+       "Isomers \u2014 compounds with the same molecular formula but different structures. Butane and isobutane (2-methylpropane) are both C4H10 but have different shapes and different boiling points. In organic chemistry, structure decides properties \u2014 which is why naming and drawing matter so much."
+      ],
+      "example": {
+       "q": "Ethanol (CH3CH2OH) and dimethyl ether (CH3OCH3) both have the molecular formula C2H6O. Explain why one is a liquid you can drink (in moderation) and the other is a gas used as a spray propellant.",
+       "steps": [
+        "First, identify the functional groups: ethanol has an -OH group attached to a carbon \u2014 it is an alcohol. Dimethyl ether has an oxygen bonded between two carbons \u2014 it is an ether. Same atoms, different connectivity: they are structural isomers.",
+        "Second, look at the intermolecular forces: ethanol's -OH group can hydrogen-bond \u2014 the hydrogen on the oxygen is attracted to the oxygen of a neighbouring molecule. Those strong attractions hold the molecules together, so ethanol is a liquid with a boiling point of 78 \u00b0C.",
+        "Third, compare the ether: dimethyl ether has no O-H bond, so it cannot hydrogen-bond. Its molecules are held together only by weak dipole forces, so it boils at -24 \u00b0C and is a gas at room temperature.",
+        "Conclusion: the functional group decides the properties. The -OH group is the difference between a liquid fuel and a gas \u2014 and the same idea explains why acetic acid (with -COOH) is a sharp-smelling liquid while its isomer methyl formate (an ester) smells of rum."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Name the functional group in each: CH3COOH, CH3NH2, CH3COCH3.",
+        "a": "CH3COOH has -COOH, a carboxylic acid (acetic acid). CH3NH2 has -NH2, an amine (methylamine). CH3COCH3 has a C=O between two carbons, a ketone (acetone/propanone)."
+       },
+       {
+        "q": "Why do alkenes react with bromine water (which goes colourless) while alkanes do not?",
+        "a": "Alkenes have a carbon-carbon double bond, a region of high electron density that reacts readily \u2014 bromine adds across the double bond in an addition reaction. Alkanes have only single bonds and no such reactive site, so they do not react with bromine water in the dark."
+       }
+      ],
+      "takeaway": "Carbon's four bonds build chains and rings, and the functional group attached \u2014 alcohol, acid, amine, ester, ketone \u2014 decides a molecule's behaviour: isomers with the same formula but different groups can be a drinkable liquid and a gas."
+     },
+     {
+      "title": "Final Problem Set: Chemistry in the Real World",
+      "intro": "This is the course's capstone: one lesson that pulls every module together on problems that matter outside the textbook. Ocean acidification mixes equilibrium, acids, and Le Chatelier; a catalytic converter mixes kinetics, catalysts, and redox; a lithium battery mixes electrochemistry and free energy. Working a multi-step problem is a different skill from answering a single-concept question \u2014 you have to decide which tool to use, in which order, and check that the answer makes sense. That is what chemists actually do.",
+      "concepts": [
+       "Ocean acidification \u2014 CO2 from the air dissolves in seawater and forms carbonic acid (CO2 + H2O \u21cc H2CO3), which dissociates to H+ and HCO3-. More atmospheric CO2 pushes the equilibrium right (Le Chatelier), more H+ means lower pH, and the extra H+ also dissolves the carbonate shells of corals and shellfish. The ocean's pH has fallen from about 8.2 to about 8.1 since the industrial revolution \u2014 a small number with large consequences.",
+       "Catalytic converters \u2014 a car's exhaust passes over platinum and rhodium catalysts that speed three reactions at once: carbon monoxide is oxidized to CO2, unburned hydrocarbons are oxidized to CO2 and water, and nitrogen oxides are reduced to N2. The catalysts lower the activation energy so the reactions run at exhaust temperatures \u2014 kinetics, redox, and catalysis in one device.",
+       "Batteries and free energy \u2014 a battery's voltage comes from \u0394G\u00b0 = -nFE\u00b0, so the chemistry you choose sets the voltage, and the Nernst equation sets how it falls as the battery drains. Lithium-ion cells win because lithium is light, its ions move easily, and the cell voltage is high (about 3.7 V).",
+       "Multi-step problem solving \u2014 read the whole problem first, list what is given and what is asked, choose the tool (rate law? ICE table? Henderson-Hasselbalch? Nernst?), work step by step, and check the answer: are the units right, is the sign right, is the size plausible? A pH of 15 or a negative concentration means something went wrong.",
+       "Significant figures and units \u2014 carry one extra digit through the calculation and round only at the end; never report more digits than the least precise measurement allows. A result of 2.8734 M from data given to two figures is a false claim of precision."
+      ],
+      "example": {
+       "q": "Seawater in equilibrium with air at 400 ppm CO2 has [H+] = 7.9 x 10^-9 M (pH 8.10). If atmospheric CO2 rises and the dissolved CO2 concentration doubles, estimate the new pH. (For carbonic acid, Ka1 = 4.3 x 10^-7; treat seawater as a simple H2CO3 solution and assume [H+] \u2248 \u221a(Ka1\u00b7[H2CO3]).)",
+       "steps": [
+        "First, find the starting dissolved CO2: from pH 8.10, [H+] = 7.9 x 10^-9 M. Rearrange the approximation: [H2CO3] = [H+]^2/Ka1 = (7.9 x 10^-9)^2 / 4.3 x 10^-7 = 6.24 x 10^-17 / 4.3 x 10^-7 = 1.45 x 10^-10 M.",
+        "Second, double the CO2: the new [H2CO3] is 2.90 x 10^-10 M.",
+        "Third, find the new [H+]: [H+] = \u221a(Ka1\u00b7[H2CO3]) = \u221a(4.3 x 10^-7 x 2.90 x 10^-10) = \u221a(1.25 x 10^-16) = 1.12 x 10^-8 M.",
+        "Conclusion: the new pH = -log(1.12 x 10^-8) = 7.95. Doubling the CO2 dropped the pH from 8.10 to 7.95 \u2014 about a 40% rise in hydrogen-ion concentration. The calculation is simplified (real seawater is buffered by bicarbonate), but it shows the direction and the scale: small pH changes in the ocean are large chemical changes for the life in it."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A lead-acid car battery has E\u00b0cell = 2.04 V per cell. The reaction transfers 2 electrons. What is \u0394G\u00b0 per mole of reaction?",
+        "a": "\u0394G\u00b0 = -nFE\u00b0 = -2 x 96,485 x 2.04 = -393,700 J/mol, about -394 kJ/mol. The large negative value is why a car battery can deliver hundreds of amps to a starter motor."
+       },
+       {
+        "q": "A reaction has Ea = 75 kJ/mol and k = 1.2 x 10^-3 s^-1 at 300 K. A student claims the same reaction at 350 K will have k = 2.4 x 10^-3 s^-1 (doubled). Is that plausible? Estimate the real factor.",
+        "a": "No. ln(k2/k1) = -(75,000/8.314)(1/350 - 1/300) = -(9,022)(-0.000476) = 4.30, so k2/k1 = e^4.30 \u2248 74. The rate rises about 74-fold, not 2-fold \u2014 the student's 'doubles every 10 degrees' guess badly underestimates a reaction with a large Ea."
+       }
+      ],
+      "takeaway": "Real chemistry is multi-step: ocean acidification runs on equilibrium and Ka, catalytic converters on kinetics and redox, batteries on \u0394G and the Nernst equation \u2014 and the discipline is the same every time: pick the right tool, work step by step, and check that the answer is the right size and sign."
+     }
     ]
    }
   ],
@@ -14556,7 +15156,7 @@
    "project": false
   },
   "mastery_rubric": "Calculate rates, equilibrium concentrations and cell potentials, predict Le Chatelier shifts, and apply thermodynamics to decide whether a reaction proceeds. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-15)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-12-07)"
  },
  "BIO102": {
   "modules": [
