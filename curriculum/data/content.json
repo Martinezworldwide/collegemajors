@@ -17867,41 +17867,641 @@
    {
     "module_title": "Analysis and the Abstract Data Type",
     "lessons": [
-     "What a Data Structure Is \u2014 and Why Choice Matters",
-     "Big-O Notation: Measuring Growth",
-     "Best, Average and Worst Cases",
-     "Amortized Analysis in Plain Language",
-     "The ADT Idea: Interface Before Implementation"
+     {
+      "title": "What a Data Structure Is \u2014 and Why Choice Matters",
+      "intro": "A data structure is a way of organizing data so the operations you need are fast and the ones you do not need are allowed to be slow. The same million names can live in a list you scan one by one, a hash table you jump into directly, or a tree you search by halving \u2014 and the choice is the difference between a program that answers instantly and one that crawls. This course is about making that choice deliberately, with evidence.",
+      "concepts": [
+       "Data structure \u2014 an organization of data plus the operations allowed on it: insert, delete, search, iterate, find min/max. Different structures make different operations cheap.",
+       "No universal winner \u2014 every structure trades time against space and one operation against another. Fast lookup usually costs extra memory or slower insertion.",
+       "Workload first \u2014 before choosing, ask: how much data, how often do I search vs insert, do I need order, do I need duplicates? The answers pick the structure.",
+       "Scale exposes choice \u2014 at n=10 everything feels instant; at n=10,000,000 a linear scan is seconds and a hash lookup is still a blink. Structures matter because data grows.",
+       "Algorithms + structures \u2014 an algorithm's speed often depends entirely on the structure under it: binary search needs sorted random-access storage; Dijkstra needs a priority queue."
+      ],
+      "example": {
+       "q": "A phone app stores 2 million contacts and must find a contact by number thousands of times per second, but contacts are added rarely. List or hash table?",
+       "steps": [
+        "Workload: searches dominate; insertions are rare; order does not matter for lookup.",
+        "List scan: each search checks on average 1 million entries \u2014 at thousands of searches per second that is billions of comparisons.",
+        "Hash table: each search computes a hash and jumps almost directly to the entry \u2014 roughly constant time regardless of 2 million entries.",
+        "Cost paid: extra memory for the table and no sorted order. The workload does not need order, so that cost is free. Choose the hash table."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A program keeps the last 50 actions for undo, always removing the most recent first. Which structure fits, and why?",
+        "a": "A stack \u2014 last-in, first-out matches undo exactly, and push/pop at the top are O(1)."
+       },
+       {
+        "q": "Why can the 'best' data structure not be chosen without knowing the workload?",
+        "a": "Because structures trade operations against each other: the fastest for searching may be slow for inserting or wasteful of memory. Only the pattern of operations tells you which trade is worth making."
+       }
+      ],
+      "takeaway": "Choose the structure from the workload \u2014 what you do most often should be what is cheapest."
+     },
+     {
+      "title": "Big-O Notation: Measuring Growth",
+      "intro": "Big-O notation describes how an operation's cost grows as the input grows, ignoring constants and small terms. It answers the only question that matters at scale: if the data doubles, does the work stay the same, double, or quadruple? This lesson builds the vocabulary \u2014 O(1), O(log n), O(n), O(n log n), O(n\u00b2) \u2014 that the whole course uses to compare structures honestly.",
+      "concepts": [
+       "Big-O \u2014 f(n) is O(g(n)) if f grows no faster than a constant multiple of g for large n. It is an upper bound on growth, not an exact time.",
+       "Drop constants and lower terms \u2014 3n\u00b2 + 5n + 100 is O(n\u00b2): for large n the n\u00b2 term dominates everything else.",
+       "The standard ladder \u2014 O(1) constant < O(log n) logarithmic < O(n) linear < O(n log n) < O(n\u00b2) quadratic < O(2\u207f) exponential. Each step is dramatically worse at scale.",
+       "Log base barely matters \u2014 log\u2082 n vs log\u2081\u2080 n differ by a constant factor, so both are just O(log n). Halving repeatedly is the signature of log.",
+       "Count the dominant operation \u2014 nested loops over n usually mean O(n\u00b2); a loop that halves the problem each step is O(log n); sequential loops add, nested loops multiply."
+      ],
+      "example": {
+       "q": "Find the Big-O of: for i in range(n): for j in range(n): print(i, j) \u2014 and of a binary search over n sorted items.",
+       "steps": [
+        "The double loop runs its body n \u00d7 n = n\u00b2 times, so it is O(n\u00b2). Doubling n quadruples the work.",
+        "Binary search discards half the remaining items each step: n, n/2, n/4, \u2026 reaching 1 after log\u2082 n steps, so it is O(log n).",
+        "At n = 1,000,000: n\u00b2 = 10\u00b9\u00b2 operations (hours), while log\u2082 n \u2248 20 steps (instant). Same n, utterly different programs.",
+        "That gap is why growth class, not constant-factor tuning, is the first thing to fix."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Simplify to Big-O: 7n + 3n log n + 500.",
+        "a": "O(n log n) \u2014 it dominates 7n for large n, and constants/lower terms are dropped."
+       },
+       {
+        "q": "An operation takes 1 ms at n=1,000 and is O(n\u00b2). Roughly how long at n=10,000?",
+        "a": "n grew 10\u00d7, so work grows 100\u00d7: about 100 ms."
+       }
+      ],
+      "takeaway": "Big-O is about growth, not stopwatches: name the class first, then worry about constants."
+     },
+     {
+      "title": "Best, Average and Worst Cases",
+      "intro": "One operation can be instant on lucky input and painful on unlucky input. Searching a list for the first element is one step; searching for an absent element scans everything. Honest analysis reports the spread \u2014 best, average, and worst case \u2014 because a system that is fast on average but catastrophic in the worst case will eventually meet its worst case.",
+      "concepts": [
+       "Best case \u2014 the cheapest possible input (target is first). Rarely the number to design around, but it shows the floor.",
+       "Worst case \u2014 the most expensive input (target absent, or last). This is the guarantee: the operation never costs more than this.",
+       "Average case \u2014 expected cost over typical/random inputs, e.g. linear search finds a present target halfway on average: about n/2 steps, still O(n).",
+       "Which to quote \u2014 worst case for guarantees (real-time, security, adversarial input); average case when inputs are genuinely random and throughput matters.",
+       "Adversarial inputs \u2014 if users or attackers control the input, they can force your worst case on purpose; hash-flooding and quicksort-killer inputs are real attacks."
+      ],
+      "example": {
+       "q": "Analyze linear search of an n-element list in all three cases.",
+       "steps": [
+        "Best: target is element 0 \u2014 1 comparison, O(1).",
+        "Worst: target is last or absent \u2014 n comparisons, O(n). Absent is common in real workloads (checking 'is this taken?').",
+        "Average (target present, equally likely anywhere): expected position is (n+1)/2, about n/2 comparisons \u2014 still O(n), just half the constant.",
+        "Conclusion: quote O(n) worst/average; the O(1) best case is luck, not a design property."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Quicksort averages O(n log n) but its worst case is O(n\u00b2). Why do libraries still use it, and how do they protect it?",
+        "a": "Its average constant factors are excellent and it sorts in place; libraries randomize the pivot or switch strategy (introsort) so the worst case is practically unreachable."
+       },
+       {
+        "q": "A login check must never take over 100 ms. Which case do you design for?",
+        "a": "The worst case \u2014 an average-case promise still allows the slow runs that break the requirement (and attackers can trigger them deliberately)."
+       }
+      ],
+      "takeaway": "Report the spread: best is luck, average is typical, worst is the promise you can actually keep."
+     },
+     {
+      "title": "Amortized Analysis in Plain Language",
+      "intro": "Some operations are usually cheap and occasionally expensive \u2014 a dynamic array appends in O(1) almost always, then one append copies the whole array. Charging that one append its full O(n) cost is technically true and practically misleading. Amortized analysis spreads the rare expensive step over the many cheap ones to find the true average cost per operation over a long sequence.",
+      "concepts": [
+       "Amortized cost \u2014 the average cost per operation over a worst-case sequence of operations. It is a guarantee about sequences, not luck about inputs.",
+       "The dynamic-array story \u2014 capacity doubles when full: appends are O(1) until a resize copies n elements, but resizes happen at sizes 1, 2, 4, 8, \u2026, so total copying for n appends is under 2n.",
+       "Aggregate method \u2014 add up the total cost of n operations and divide by n. n appends cost O(n) total, so each is O(1) amortized.",
+       "Amortized \u2260 average case \u2014 average case assumes random inputs; amortized holds for every sequence, even adversarial ones. It is a stronger statement.",
+       "Where it appears \u2014 dynamic arrays, hash-table rehashing, splay trees, union-find. Whenever 'occasionally expensive, usually cheap' shows up, think amortized."
+      ],
+      "example": {
+       "q": "Show that appending to a doubling array is O(1) amortized.",
+       "steps": [
+        "Start capacity 1. Resizes copy 1, then 2, then 4, then 8, \u2026 elements as the array doubles.",
+        "To reach n elements, total copied = 1 + 2 + 4 + \u2026 + n/2 < n (a geometric series sums to less than twice its last term).",
+        "Total work for n appends = n writes + fewer than n copies = O(n).",
+        "Divide by n appends: O(1) amortized per append \u2014 even though individual resize appends cost O(n)."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does growing an array by a fixed +10 slots each time fail the amortized test, while doubling passes?",
+        "a": "Fixed growth resizes every 10 appends, copying O(n) each time, so n appends cost O(n\u00b2) total. Doubling makes resizes exponentially rarer, so total copying stays O(n)."
+       },
+       {
+        "q": "A hash table rehashes (O(n)) when it fills. What is the amortized cost of insert, and why?",
+        "a": "O(1) amortized \u2014 same doubling argument: rehashes at sizes 1,2,4,\u2026 copy under 2n elements total for n inserts."
+       }
+      ],
+      "takeaway": "Amortized analysis prices the whole sequence: rare expensive steps, spread honestly, are often O(1) each."
+     },
+     {
+      "title": "The ADT Idea: Interface Before Implementation",
+      "intro": "An abstract data type (ADT) is a contract: a set of operations and what they mean, with no commitment to how they are stored. A Stack ADT promises push, pop, and peek; whether it is built on an array or a linked list is the implementer's private business. Designing the interface first \u2014 and programming to it \u2014 is what lets you swap implementations later when the workload changes.",
+      "concepts": [
+       "ADT \u2014 a logical description: the data, the operations, and their behavior (including error cases like popping an empty stack). No storage details.",
+       "Implementation \u2014 a concrete realization of an ADT using arrays, nodes, trees, etc. One ADT can have many implementations with different costs.",
+       "Interface vs implementation \u2014 client code depends only on the interface, so the implementation can change (array stack \u2192 linked stack) without touching clients. This is encapsulation at the design level.",
+       "Specify the contract fully \u2014 what does pop on empty do: raise, return None, or is it the caller's fault? What does iteration order promise? Unspecified behavior becomes someone's bug.",
+       "Costs belong in the contract too \u2014 a good ADT states expected costs (push/pop O(1)) so clients can reason about performance without reading the code."
+      ],
+      "example": {
+       "q": "Specify a Queue ADT, then name two implementations and their trade-offs.",
+       "steps": [
+        "Contract: enqueue(x) adds at the back; dequeue() removes and returns the front (error if empty); peek() returns the front without removing; is_empty(), size(). Order is strictly first-in, first-out.",
+        "Implementation A \u2014 circular array: enqueue/dequeue O(1), cache-friendly, but capacity management (resizing) is needed.",
+        "Implementation B \u2014 linked list with head+tail pointers: O(1) enqueue/dequeue, grows node by node, but each element pays pointer overhead and worse cache behavior.",
+        "Clients written against the contract run unchanged on either \u2014 the choice can be revisited with benchmark evidence."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Your program uses a List ADT everywhere. Later you swap its array implementation for a linked one and a client's random-access loop becomes 100\u00d7 slower. What went wrong in the contract?",
+        "a": "The contract never stated operation costs, so the client unknowingly depended on O(1) indexing. Costs are part of the ADT's promise and must be specified."
+       },
+       {
+        "q": "Is 'sorted set with insert, delete, contains, and iterate-in-order' an ADT or an implementation?",
+        "a": "An ADT \u2014 it describes operations and behavior (ordered iteration) without saying whether a balanced tree, skip list, or sorted array implements it."
+       }
+      ],
+      "takeaway": "Design the contract first \u2014 operations, behavior, and costs \u2014 then choose (and re-choose) the implementation freely."
+     }
     ]
    },
    {
     "module_title": "Linear Structures",
     "lessons": [
-     "Arrays and Dynamic Arrays",
-     "Linked Lists: Singly, Doubly, Circular",
-     "Stacks: LIFO and Its Uses",
-     "Queues and Priority Queues",
-     "Choosing Between Array and Linked Storage"
+     {
+      "title": "Arrays and Dynamic Arrays",
+      "intro": "The array is the foundation under half the structures in this course: one contiguous block of memory, elements in numbered slots, instant access to any slot. A dynamic array keeps that speed while growing on demand, by over-allocating capacity and doubling when it fills. Understanding arrays \u2014 and what inserting into the middle really costs \u2014 explains the behavior of lists in every language you use.",
+      "concepts": [
+       "Contiguous storage \u2014 elements sit side by side in memory, so element i lives at base + i \u00d7 element-size: address arithmetic makes indexing O(1).",
+       "Cache friendliness \u2014 scanning an array reads memory sequentially, which hardware prefetching loves; arrays are often faster in practice than fancier structures at moderate n.",
+       "Insert/delete in the middle is O(n) \u2014 elements after the gap must shift to keep the block contiguous and gapless. Appending at the end is the cheap direction.",
+       "Dynamic array \u2014 track size (elements used) vs capacity (slots allocated). When size = capacity, allocate double, copy, continue: append is O(1) amortized.",
+       "Search is O(n) unsorted, O(log n) sorted \u2014 an array alone does not find things; sorted order plus binary search is what makes lookup fast."
+      ],
+      "example": {
+       "q": "Trace a dynamic array appending 1..5 starting from capacity 2.",
+       "steps": [
+        "Append 1, 2: size 2, capacity 2 \u2014 full.",
+        "Append 3: allocate capacity 4, copy 1,2, write 3. Size 3, capacity 4.",
+        "Append 4: write into the spare slot, O(1), no copy. Size 4, capacity 4 \u2014 full again.",
+        "Append 5: allocate capacity 8, copy 1..4, write 5. Total copies so far: 2 + 4 = 6 for 5 appends \u2014 the doubling pattern that keeps append amortized O(1)."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is inserting at the front of a large array slow, and what structure fixes exactly that?",
+        "a": "Every existing element must shift one slot right \u2014 O(n) moves. A linked list (or deque) inserts at the front in O(1) by relinking pointers instead of moving data."
+       },
+       {
+        "q": "An array has size 100 and capacity 128. How many appends before the next resize, and how big will capacity become?",
+        "a": "28 appends fill it; the 29th triggers a resize to capacity 256."
+       }
+      ],
+      "takeaway": "Arrays give O(1) indexing and blazing scans; you pay with O(n) middle insertions and occasional resize copies."
+     },
+     {
+      "title": "Linked Lists: Singly, Doubly, Circular",
+      "intro": "A linked list stores elements in nodes scattered through memory, each node pointing to the next. There is no index arithmetic \u2014 to reach element 500 you walk 500 pointers \u2014 but inserting or deleting where you already stand is just rewiring two pointers. Lists shine when the workload is all splicing and no random access, and they are the building block inside hash tables, LRU caches, and free lists.",
+      "concepts": [
+       "Node \u2014 a value plus a next pointer (singly linked). The list is a head pointer; the last node's next is None. No contiguity, no index.",
+       "Traversal is O(n) \u2014 reaching position i costs i steps. There is no shortcut; this is the price of pointer-based storage.",
+       "Insert/delete at a known node is O(1) \u2014 rewire next pointers; nothing else moves. But finding that node first may cost O(n).",
+       "Doubly linked \u2014 each node also points prev, enabling backward traversal and O(1) deletion of a node you hold (no need to find its predecessor). Costs an extra pointer per node.",
+       "Circular \u2014 the tail points back to the head: useful for round-robin scheduling and ring buffers, where 'next after last' should wrap."
+      ],
+      "example": {
+       "q": "Insert X after node A in a singly linked list A \u2192 B \u2192 C, then delete B's successor pattern.",
+       "steps": [
+        "Create node X with X.next = A.next (so X points to B). Order matters: capture the old link before overwriting it.",
+        "Set A.next = X. The list is now A \u2192 X \u2192 B \u2192 C. Two pointer writes, O(1), regardless of list length.",
+        "To delete the node after A (now X): set A.next = A.next.next, skipping X. X becomes unreachable and is reclaimed.",
+        "Notice what never happened: no other node moved. That is the linked list's whole advantage \u2014 and reaching A in the first place was the O(n) part."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is deleting the tail of a singly linked list O(n), but O(1) in a doubly linked list with a tail pointer?",
+        "a": "Singly linked: you must walk from the head to find the tail's predecessor to null its next. Doubly linked: tail.prev is the predecessor immediately."
+       },
+       {
+        "q": "A list supports only push-front and pop-front. What are the costs, and what ADT is that?",
+        "a": "Both O(1) \u2014 that is exactly a stack implemented on a linked list."
+       }
+      ],
+      "takeaway": "Linked lists trade random access for O(1) splicing where you stand \u2014 great for queues and caches, poor for indexing."
+     },
+     {
+      "title": "Stacks: LIFO and Its Uses",
+      "intro": "A stack is the simplest ADT with the widest reach: push onto the top, pop from the top, last in first out. Function calls, undo histories, expression evaluation, and backtracking searches are all stacks in disguise. Because only the top is touched, both array and linked implementations give O(1) operations \u2014 the interesting part is recognizing where LIFO is the natural shape of a problem.",
+      "concepts": [
+       "LIFO \u2014 the last item pushed is the first popped. Operations: push(x), pop(), peek(), is_empty(), all O(1).",
+       "Call stack \u2014 every function call pushes a frame (locals, return address); returning pops it. Recursion depth = stack depth; overflow means too many nested calls.",
+       "Matching pairs \u2014 brackets, tags, and nested structures validate with a stack: push openers, pop and compare on closers.",
+       "Expression evaluation \u2014 postfix (RPN) evaluates with a stack: push operands, on an operator pop two, apply, push the result. Compilers use stacks for infix too.",
+       "Backtracking \u2014 DFS, maze solving, and undo all push a choice, explore, and pop to retreat. The stack is the memory of 'where to return to'."
+      ],
+      "example": {
+       "q": "Check whether the bracket string '({[]})' is balanced, and whether '([)]' is.",
+       "steps": [
+        "'({[]})': push (, push {, push [; see ] matches top [ \u2014 pop; see } matches { \u2014 pop; see ) matches ( \u2014 pop. Stack empty at end: balanced.",
+        "'([)]': push (, push [; see ) but top is [ \u2014 mismatch. Unbalanced, detected at the third character.",
+        "The stack enforces nesting order: the most recently opened bracket must close first \u2014 exactly LIFO.",
+        "Cost: one pass, O(n) time, O(n) worst-case space for all openers."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Evaluate the postfix expression 3 4 + 5 * using a stack.",
+        "a": "Push 3, push 4, + pops both and pushes 7, push 5, * pops 7 and 5 and pushes 35."
+       },
+       {
+        "q": "Why does deep recursion crash with a stack overflow, and what are two fixes?",
+        "a": "Each call adds a frame and frames only pop on return, so unbounded depth exhausts stack memory. Fixes: convert to an explicit loop/stack you control, or make the recursion tail-recursive / shallower (e.g. iterative deepening)."
+       }
+      ],
+      "takeaway": "When the most recent thing must be handled first \u2014 calls, undo, nesting, backtracking \u2014 reach for a stack."
+     },
+     {
+      "title": "Queues and Priority Queues",
+      "intro": "A queue is fairness made into a structure: first in, first out \u2014 print jobs, task schedulers, and breadth-first search all process in arrival order. A priority queue drops arrival order and always serves the most important item next, which is the engine inside Dijkstra's algorithm and every OS scheduler. Both are simple contracts; the craft is in the implementation.",
+      "concepts": [
+       "FIFO queue \u2014 enqueue at the back, dequeue from the front, both O(1) with the right implementation (circular array or linked list with head+tail).",
+       "The naive array trap \u2014 dequeue from index 0 of a plain list shifts everything: O(n). A circular buffer wraps indices modulo capacity so both ends move in O(1).",
+       "Deque \u2014 double-ended queue: push/pop at both ends in O(1); sliding-window algorithms and work-stealing schedulers live on deques.",
+       "Priority queue ADT \u2014 insert(x, priority), extract-min (or max). It promises the extreme element next, not sorted order overall.",
+       "Heap implementation \u2014 a binary heap gives O(log n) insert and extract-min, O(1) peek \u2014 far better than a sorted list's O(n) insert or an unsorted list's O(n) extract."
+      ],
+      "example": {
+       "q": "Why is a circular array the right queue implementation? Trace enqueue/dequeue with capacity 4.",
+       "steps": [
+        "Keep head and tail indices moving modulo 4. Enqueue a,b,c: tail advances 0\u21923, elements at slots 0,1,2.",
+        "Dequeue returns a, head moves 0\u21921. No elements shift \u2014 contrast with list.pop(0) moving b and c.",
+        "Enqueue d, e: d goes to slot 3, e wraps to slot 0 (tail 4 mod 4 = 0). The buffer is full with head=1.",
+        "Every operation touched one slot and one index: O(1) enqueue and dequeue, with wrap-around doing the work."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A hospital triage system must always treat the most critical patient next, with new patients arriving constantly. Queue or priority queue?",
+        "a": "Priority queue keyed by severity \u2014 arrival order (FIFO) would treat a sprained ankle before a heart attack that arrived later."
+       },
+       {
+        "q": "What goes wrong if a priority queue is implemented as a fully sorted list under heavy inserts?",
+        "a": "Each insert shifts O(n) elements to maintain total order, when the ADT only needs the minimum next \u2014 a heap maintains just enough order for O(log n) insert."
+       }
+      ],
+      "takeaway": "Queues serve in arrival order; priority queues serve in importance order \u2014 pick by what 'next' means."
+     },
+     {
+      "title": "Choosing Between Array and Linked Storage",
+      "intro": "Array versus linked list is the first real design decision in this course, and the honest answer is: measure your workload. Arrays win on indexing, scanning, and cache behavior; lists win on splicing at known positions. Modern hardware tilts the field further toward arrays than textbook operation counts suggest \u2014 this lesson gives you the decision procedure, not a slogan.",
+      "concepts": [
+       "Random access \u2014 array O(1) by index; list O(n) walk. If your code indexes constantly, the list is disqualified.",
+       "Insert/delete \u2014 array O(n) shifting (but shifting is fast memmove in cache); list O(1) at a held node (but finding the node is O(n) unless you already hold it).",
+       "Memory overhead \u2014 array: elements only, plus spare capacity. List: value + 1\u20132 pointers per node, plus allocator overhead; often 2\u20133\u00d7 the bytes.",
+       "Cache behavior \u2014 array scans stream through cache lines; list traversal chases pointers to scattered nodes, missing cache repeatedly. At moderate n this dominates Big-O differences.",
+       "Decision rule \u2014 default to the dynamic array; choose linked storage when you splice at held positions constantly (LRU cache, free list) or need O(1) merge/split of sequences."
+      ],
+      "example": {
+       "q": "A text editor stores lines of a document; users mostly scroll (sequential read) and occasionally insert/delete lines in the middle. Array or list?",
+       "steps": [
+        "Scrolling reads sequentially \u2014 both structures handle that, but the array's cache streaming makes it faster.",
+        "Insert/delete a line mid-document: array shifts pointers to line objects (cheap memmove of references, not the text); list rewires pointers after an O(n) walk to the line.",
+        "Jumping to line 10,000 (go-to-line, search results): array O(1), list O(n) walk every time.",
+        "Verdict: dynamic array of line references \u2014 real editors often use gap buffers or ropes for character-level editing, but line-level arrays win here."
+       ]
+      },
+      "practice": [
+       {
+        "q": "An LRU cache must move a just-used entry to the front in O(1). Why does that force linked storage (plus a hash map)?",
+        "a": "Moving an arbitrary element to the front of an array shifts everything before it \u2014 O(n). A doubly linked list unlinks and relinks the held node in O(1); the hash map finds the node in O(1)."
+       },
+       {
+        "q": "Benchmarks show an array beating a linked list even for middle insertions at n=1,000. Why doesn't that contradict Big-O?",
+        "a": "Big-O counts growth, not constants: shifting 1,000 cached pointers is one fast memmove, while the list pays pointer-chasing cache misses to even reach the insertion point. Constants and cache decide at small n."
+       }
+      ],
+      "takeaway": "Default to arrays for access and scanning; earn your way to linked storage with a splicing-heavy workload."
+     }
     ]
    },
    {
     "module_title": "Trees, Heaps and Hashing",
     "lessons": [
-     "Binary Trees and Traversals",
-     "Binary Search Trees and Balance",
-     "Heaps and Heapsort",
-     "Hash Tables: Hash Functions and Collision Handling",
-     "Tries and Sets in Practice"
+     {
+      "title": "Binary Trees and Traversals",
+      "intro": "A binary tree is a hierarchy where each node has at most two children \u2014 left and right. Trees model everything nested: file systems, expression structure, decision processes, and the search structures coming next. The fundamental skill is traversal: visiting every node in a deliberate order, because the order you choose (inorder, preorder, postorder, level-order) determines what the visit accomplishes.",
+      "concepts": [
+       "Vocabulary \u2014 root (top), leaf (no children), parent/child, subtree, depth (distance from root), height (longest downward path). A tree with n nodes has exactly n\u22121 edges.",
+       "Inorder (left, node, right) \u2014 on a binary search tree this visits values in sorted order; that fact is the BST's party trick.",
+       "Preorder (node, left, right) \u2014 visits a node before its descendants: copying a tree, printing a directory before its contents, prefix expressions.",
+       "Postorder (left, right, node) \u2014 children before parent: deleting a tree, computing subtree sizes, evaluating an expression tree.",
+       "Level-order (breadth-first) \u2014 level by level using a queue; shortest-path-in-edges and 'nearest' questions. Depth-first orders use recursion/a stack; level-order uses a queue."
+      ],
+      "example": {
+       "q": "For the tree with root 8, left child 3 (children 1, 6), right child 10 (right child 14), give inorder, preorder, postorder, and level-order.",
+       "steps": [
+        "Inorder (left, node, right): 1, 3, 6, 8, 10, 14 \u2014 sorted, because this tree is also a BST.",
+        "Preorder (node, left, right): 8, 3, 1, 6, 10, 14 \u2014 root first, the order you'd use to copy or serialize the tree.",
+        "Postorder (left, right, node): 1, 6, 3, 14, 10, 8 \u2014 children before parents, safe deletion order.",
+        "Level-order (queue): 8, then 3, 10, then 1, 6, 14 \u2014 breadth first, nearest nodes first."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Which traversal evaluates an arithmetic expression tree, and why?",
+        "a": "Postorder \u2014 an operator node can only be computed after both operand subtrees are evaluated, and postorder guarantees children before parent."
+       },
+       {
+        "q": "A full binary tree where every internal node has exactly 2 children has 10 leaves. How many internal nodes?",
+        "a": "9 \u2014 in a full binary tree, leaves = internal nodes + 1."
+       }
+      ],
+      "takeaway": "Traversal order is a tool: inorder sorts, preorder copies, postorder cleans up, level-order finds nearest."
+     },
+     {
+      "title": "Binary Search Trees and Balance",
+      "intro": "A binary search tree keeps one invariant \u2014 everything in the left subtree is smaller, everything in the right is larger \u2014 and that single rule buys O(log n) search, insert, and delete, plus sorted iteration for free. The catch is balance: insert sorted data into a naive BST and it degenerates into a linked list. Self-balancing trees (AVL, red-black) exist to guarantee the height stays logarithmic no matter what order data arrives in.",
+      "concepts": [
+       "BST invariant \u2014 for every node: left subtree keys < node key < right subtree keys. Search compares and goes left or right, discarding half the tree each step \u2014 if balanced.",
+       "Insert \u2014 search down to where the key belongs and attach as a leaf. Delete \u2014 leaf: remove; one child: splice child up; two children: replace with inorder successor, then delete that.",
+       "Height decides cost \u2014 operations cost O(height). Balanced height is O(log n); degenerate (sorted inserts) height is n, and every operation degrades to O(n).",
+       "Balancing \u2014 AVL trees rebalance with rotations whenever subtree heights differ by more than 1; red-black trees use coloring rules with looser balance but fewer rotations. Both guarantee O(log n).",
+       "Rotations \u2014 local restructurings that preserve inorder sequence while shortening the tall side. They are the only move balancing ever needs."
+      ],
+      "example": {
+       "q": "Insert 5, 3, 8, 1, 4 into an empty BST, then search for 4 and delete 3.",
+       "steps": [
+        "5 becomes root. 3 < 5 goes left; 8 > 5 goes right; 1 goes left of 3; 4 goes right of 3. Tree: 5 with left subtree (3: 1, 4), right child 8.",
+        "Search 4: compare 5 (go left), compare 3 (go right), find 4 \u2014 3 comparisons, height-bounded.",
+        "Delete 3 (two children): inorder successor of 3 is 4. Copy 4 into 3's place, then delete the original 4 leaf.",
+        "Result: 5 with left child 4 (left child 1), right child 8 \u2014 invariant intact, inorder still 1, 4, 5, 8."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Inserting 1, 2, 3, 4, 5, \u2026 into a naive BST gives what shape and what search cost? What prevents it in practice?",
+        "a": "A right-leaning chain (a linked list) with O(n) search. Self-balancing trees (AVL/red-black) rotate on insert to keep height O(log n) regardless of insertion order."
+       },
+       {
+        "q": "Why choose a balanced BST over a hash table when both search fast?",
+        "a": "The BST maintains order: sorted iteration, range queries ('all keys between 10 and 20'), predecessor/successor, and min/max \u2014 none of which a hash table can answer."
+       }
+      ],
+      "takeaway": "The BST invariant gives ordered O(log n) operations \u2014 but only balance keeps that promise for every input order."
+     },
+     {
+      "title": "Heaps and Heapsort",
+      "intro": "A binary heap is a tree with a weaker, cheaper promise than a BST: every parent is smaller than its children (min-heap), and the tree is always complete. That is just enough order to keep the minimum at the root and support insert and extract-min in O(log n) \u2014 and because a complete tree packs perfectly into an array, heaps need no pointers at all. Heapsort falls out naturally: build a heap, repeatedly extract the extreme.",
+      "concepts": [
+       "Heap property \u2014 min-heap: parent \u2264 children everywhere, so the minimum is the root. No order is promised between siblings or across subtrees.",
+       "Complete tree in an array \u2014 node i has children 2i+1 and 2i+2, parent (i\u22121)//2. No pointers, perfect cache behavior, height always \u230alog\u2082 n\u230b.",
+       "Insert (bubble up) \u2014 append at the end, swap upward while smaller than parent: O(log n) swaps at most.",
+       "Extract-min (bubble down) \u2014 take root, move last element to root, swap downward with the smaller child until the property holds: O(log n).",
+       "Heapsort \u2014 build heap in O(n) (bottom-up heapify beats n inserts), then extract-max n times into the tail: O(n log n) worst case, in place, but not stable and cache-unfriendly in its access pattern."
+      ],
+      "example": {
+       "q": "Insert 4 into the min-heap array [2, 5, 3, 8, 6], then extract-min.",
+       "steps": [
+        "Append 4: [2, 5, 3, 8, 6, 4]. Its parent is index (5\u22121)//2 = 2, value 3. 4 > 3, so no swap \u2014 heap property already holds.",
+        "Extract-min: return 2. Move last element 4 to the root: [4, 5, 3, 8, 6].",
+        "Bubble down: children of 4 are 5 and 3; smaller child is 3, swap: [3, 5, 4, 8, 6]. Now 4's children would be indices 5,6 \u2014 beyond the array. Done.",
+        "New minimum 3 sits at the root. Each operation walked one root-to-leaf path: O(log n)."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why can a heap not search for an arbitrary value faster than O(n)?",
+        "a": "The heap property only orders parent against children, not left against right subtrees \u2014 a value could be anywhere, so search must scan. Heaps answer 'smallest?' fast, not 'where is x?'."
+       },
+       {
+        "q": "Heapsort is O(n log n) worst-case and in-place, yet quicksort is usually preferred. Why?",
+        "a": "Quicksort's sequential scans are cache-friendly and its constants are smaller; heapsort's bubble-down jumps around memory. Worst-case guarantees matter less when introsort caps quicksort's downside."
+       }
+      ],
+      "takeaway": "A heap keeps just enough order \u2014 extreme at the root, packed in an array \u2014 for O(log n) priority operations."
+     },
+     {
+      "title": "Hash Tables: Hash Functions and Collision Handling",
+      "intro": "A hash table turns a key into an array index with a hash function, giving average O(1) insert, lookup, and delete \u2014 the fastest general-purpose structure in this course. Its two engineering problems are collisions (two keys, same index) and keeping the table from filling up. Solve those well and you get the structure behind dictionaries, caches, database indexes, and symbol tables everywhere.",
+      "concepts": [
+       "Hash function \u2014 maps keys to bucket indices, ideally uniformly and deterministically: same key, same index, every time. Good hashes avalanche small input changes across all output bits.",
+       "Collisions are certain \u2014 with more keys than buckets, collisions are guaranteed (pigeonhole); even below that, the birthday paradox makes them likely early. Handling them is the design, not an afterthought.",
+       "Chaining \u2014 each bucket holds a small list of entries; lookup walks that bucket's list. Simple, tolerant of high load, pointer-heavy.",
+       "Open addressing \u2014 entries live in the array itself; on collision probe the next slots (linear/quadratic/double hashing). Cache-friendly, but deletions need tombstones and clustering must be managed.",
+       "Load factor and resizing \u2014 entries/buckets; as it grows, chains lengthen and probes cluster. Resize (rehash into a bigger table) around load 0.7 keeps operations average O(1) \u2014 amortized, by the doubling argument."
+      ],
+      "example": {
+       "q": "Insert keys 12, 22, 32 into a chaining table of 10 buckets with hash = key mod 10.",
+       "steps": [
+        "12 mod 10 = 2 \u2192 bucket 2: [12]. 22 mod 10 = 2 \u2192 bucket 2: [12, 22]. 32 mod 10 = 2 \u2192 bucket 2: [12, 22, 32].",
+        "All three collided because the keys share a last digit and the hash only looks at it \u2014 a weak hash for this data.",
+        "Lookup of 32 now walks 3 entries: still correct, but that bucket is a linear scan. Multiply this pattern and the table degrades to O(n).",
+        "Fixes: a hash that mixes all bits of the key, and resizing as load grows so buckets stay short on average."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why must a hash table resize instead of just letting chains grow?",
+        "a": "Average chain length equals the load factor; without resizing it grows without bound and lookup degrades from O(1) toward O(n). Resizing keeps load bounded, so chains stay short on average."
+       },
+       {
+        "q": "An attacker sends keys that all hash to one bucket. What happens and what defends against it?",
+        "a": "Hash-flooding: every operation becomes an O(n) chain walk \u2014 a denial of service. Defenses: randomized hash seeds (per-process secret) so attackers cannot precompute colliding keys."
+       }
+      ],
+      "takeaway": "Hash tables buy average O(1) with a good hash, honest collision handling, and resizing before load strangles them."
+     },
+     {
+      "title": "Tries and Sets in Practice",
+      "intro": "A set answers one question \u2014 'have I seen this?' \u2014 and a trie answers it for strings one character at a time, sharing prefixes so that 'car', 'card', and 'care' reuse the same path. Sets deduplicate, test membership, and power graph visited-checks; tries power autocomplete, spell-checkers, and IP routing. Both are about structuring data around the question you actually ask.",
+      "concepts": [
+       "Set ADT \u2014 insert, delete, contains, no duplicates, no order promised. Usually a hash table underneath: average O(1) membership.",
+       "Set operations \u2014 union, intersection, difference, subset tests turn messy nested loops into clean expressions: common elements of two lists is an intersection, not a double loop.",
+       "Trie (prefix tree) \u2014 each node is a character; a word is a path from the root, marked where words end. Lookup/insert cost O(length of key), independent of how many words are stored.",
+       "Prefix queries \u2014 all words starting with 'car' are the subtree under c\u2192a\u2192r: autocomplete is a walk plus a subtree enumeration, something hash sets cannot do.",
+       "Costs \u2014 tries trade memory (a node per character, often with child maps) for prefix power. Compressed tries (radix/Patricia) merge single-child chains to claw memory back."
+      ],
+      "example": {
+       "q": "Build a trie for {car, card, care, dog} and answer: is 'car' stored? What completes 'ca'?",
+       "steps": [
+        "Insert car: root\u2192c\u2192a\u2192r, mark r as end-of-word. Insert card: follow c\u2192a\u2192r, add d, mark d. Insert care: follow c\u2192a\u2192r, add e, mark e. Insert dog: new branch d\u2192o\u2192g, mark g.",
+        "'car' stored? Walk c\u2192a\u2192r and check the end-of-word mark: yes. 'ca' alone walks fine but has no mark \u2014 it is a prefix, not a word.",
+        "Completions of 'ca': walk to a, enumerate its subtree: car, card, care.",
+        "Shared prefixes are stored once: 4 words, 9 nodes instead of 13 characters \u2014 and the sharing grows with vocabulary size."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Find duplicates in a list of a million IDs. Set approach vs sorting approach?",
+        "a": "Set: one pass, O(n) average time, O(n) space, reports duplicates as found. Sorting: O(n log n) time, can be in-place, but must finish before answering. Set wins unless memory is tight or sorted output is also needed."
+       },
+       {
+        "q": "Why is trie lookup O(key length) rather than O(number of words)?",
+        "a": "Each character of the key makes exactly one step down the tree; the total vocabulary size never enters the cost \u2014 only the key's own length does."
+       }
+      ],
+      "takeaway": "Sets answer 'seen it?' in O(1); tries answer 'what starts with this?' by sharing prefixes."
+     }
     ]
    },
    {
     "module_title": "Sorting, Searching and Graphs",
     "lessons": [
-     "Comparison Sorts: Insertion, Merge, Quick",
-     "Lower Bounds: Why Sorting Costs n log n",
-     "Graphs: Representations and Traversals (BFS/DFS)",
-     "Shortest Paths and Spanning Trees",
-     "Final Project: Build and Benchmark a Data Structure Library"
+     {
+      "title": "Comparison Sorts: Insertion, Merge, Quick",
+      "intro": "Sorting is where data structures and algorithms meet most visibly: the same input, three strategies, three different cost profiles. Insertion sort is simple and unbeatable on tiny or nearly-sorted data; merge sort guarantees O(n log n) and stability at the price of extra memory; quicksort is the fast in-place workhorse whose worst case must be engineered away. Knowing all three \u2014 and when each wins \u2014 is core professional judgment.",
+      "concepts": [
+       "Insertion sort \u2014 grow a sorted prefix by inserting each next element into place: O(n\u00b2) worst/average, O(n) on nearly-sorted data, stable, in-place, tiny constant. Libraries use it for small subarrays.",
+       "Merge sort \u2014 split in half, sort each half, merge two sorted halves in linear time: O(n log n) in all cases, stable, but needs O(n) extra space. The choice for linked lists and external (disk) sorting.",
+       "Quicksort \u2014 pick a pivot, partition into smaller/larger, recurse: O(n log n) average with excellent constants and in-place; O(n\u00b2) worst case with bad pivots, unstable. Random/median pivots make the worst case practically unreachable.",
+       "Stability \u2014 equal elements keep their original relative order. Matters when sorting by successive keys (by date, then by name) \u2014 merge/insertion are stable, quicksort/heapsort are not.",
+       "In-place vs extra space \u2014 quicksort/heapsort sort within the array (O(log n) stack); merge sort's O(n) buffer is its main cost and the reason it is not the default for arrays."
+      ],
+      "example": {
+       "q": "Sort [5, 2, 4, 1] with insertion sort, showing the sorted prefix each step.",
+       "steps": [
+        "Start: sorted prefix [5], rest [2, 4, 1].",
+        "Insert 2: shift 5 right, place 2 \u2192 [2, 5 | 4, 1].",
+        "Insert 4: shift 5 right, 4 stops after 2 \u2192 [2, 4, 5 | 1].",
+        "Insert 1: shift 5, 4, 2 right, place 1 \u2192 [1, 2, 4, 5]. Total shifts: 1+1+3 = 5 \u2014 and on already-sorted input each insertion shifts nothing: O(n)."
+       ]
+      },
+      "practice": [
+       {
+        "q": "You must sort 10 million records by timestamp, preserving arrival order among equal timestamps, with memory to spare. Which sort and why?",
+        "a": "Merge sort \u2014 stable (equal timestamps keep arrival order) and guaranteed O(n log n); the O(n) buffer is affordable here."
+       },
+       {
+        "q": "Why do real library sorts (introsort, Timsort) combine algorithms instead of picking one?",
+        "a": "Each algorithm wins somewhere: quicksort for general speed, heapsort as a worst-case cap, insertion sort for tiny/nearly-sorted runs, merge-style runs for real-world partial order. Hybrids get every regime's best behavior."
+       }
+      ],
+      "takeaway": "Insertion for small/nearly-sorted, merge for stability and guarantees, quick for raw in-place speed \u2014 choose by regime."
+     },
+     {
+      "title": "Lower Bounds: Why Sorting Costs n log n",
+      "intro": "Could a cleverer comparison sort beat O(n log n)? No \u2014 and this lesson proves it. Any sort that only compares pairs of elements must distinguish among n! possible orderings, and each comparison yields one bit of information. That counting argument sets a floor no comparison sort can break, and understanding it tells you exactly when to stop optimizing comparisons and change the game instead.",
+      "concepts": [
+       "Decision tree \u2014 a comparison sort's behavior on n elements is a binary tree: each comparison branches left/right, each leaf is one final ordering.",
+       "Counting leaves \u2014 there are n! possible orderings of n distinct elements, so the tree needs at least n! leaves, forcing height at least log\u2082(n!).",
+       "Stirling's approximation \u2014 log\u2082(n!) \u2248 n log\u2082 n \u2212 n, which is \u0398(n log n). So some input forces \u03a9(n log n) comparisons for every comparison sort.",
+       "Lower bound meaning \u2014 merge sort and heapsort are asymptotically optimal among comparison sorts; no amount of cleverness with comparisons alone goes below n log n.",
+       "Beating the bound means not comparing \u2014 counting sort, radix sort, and bucket sort use the keys' structure (bounded integers, digits) to sort in O(n) \u2014 they escape the bound by leaving the comparison model."
+      ],
+      "example": {
+       "q": "Show that sorting 8 distinct elements needs at least 16 comparisons in the worst case.",
+       "steps": [
+        "Possible orderings: 8! = 40,320. The decision tree needs at least that many leaves.",
+        "A binary tree of height h has at most 2^h leaves, so 2^h \u2265 40,320.",
+        "2^15 = 32,768 < 40,320 \u2264 65,536 = 2^16, so h \u2265 16.",
+        "Therefore some input forces at least 16 comparisons \u2014 and merge sort's worst case for n=8 is about n log\u2082 n = 24, within a small factor of optimal."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A vendor claims a comparison-based sort that runs in O(n) worst case for all inputs. How do you respond?",
+        "a": "It cannot exist: the decision-tree lower bound proves \u03a9(n log n) comparisons are necessary in the worst case for any comparison sort. Either it is not purely comparison-based, or the claim is false."
+       },
+       {
+        "q": "When is radix sort legitimately faster than quicksort?",
+        "a": "When keys have exploitable structure \u2014 fixed-width integers or strings \u2014 radix sort processes digit by digit in O(n \u00d7 digits) without comparisons, escaping the n log n bound."
+       }
+      ],
+      "takeaway": "n log n is not a failure of imagination; it is an information-theoretic floor \u2014 beat it only by not comparing."
+     },
+     {
+      "title": "Graphs: Representations and Traversals (BFS/DFS)",
+      "intro": "Graphs model relationships: roads between cities, friendships, dependencies, web links. Vertices plus edges, directed or undirected, weighted or not \u2014 the representation you choose (adjacency list vs matrix) and the traversal you run (breadth-first vs depth-first) decide what questions you can answer efficiently. This lesson builds both tools and the judgment to pick between them.",
+      "concepts": [
+       "Graph vocabulary \u2014 vertices (nodes), edges (connections); directed edges have a direction, weighted edges carry a cost. Degree = number of edges at a vertex.",
+       "Adjacency list \u2014 each vertex stores its neighbors: O(V + E) space, iterating neighbors is O(degree). Right for sparse graphs, which most real graphs are.",
+       "Adjacency matrix \u2014 a V\u00d7V grid, edge check O(1), but O(V\u00b2) space and O(V) to list neighbors. Right only for dense graphs or constant-time edge queries.",
+       "Breadth-first search (BFS) \u2014 queue-driven, explores level by level: finds shortest paths in unweighted graphs, O(V + E).",
+       "Depth-first search (DFS) \u2014 stack/recursion-driven, plunges deep then backtracks: cycle detection, topological sort, connected components, maze solving, O(V + E)."
+      ],
+      "example": {
+       "q": "Run BFS and DFS from A on edges A-B, A-C, B-D, C-D, D-E (undirected).",
+       "steps": [
+        "Adjacency: A:[B,C], B:[A,D], C:[A,D], D:[B,C,E], E:[D].",
+        "BFS: visit A, enqueue B,C. Visit B, enqueue D. Visit C (D already queued). Visit D, enqueue E. Visit E. Order: A B C D E \u2014 distances from A are 0,1,1,2,3, the shortest-path layers.",
+        "DFS: A \u2192 B \u2192 D \u2192 C (backtrack) \u2192 E via D. One possible order: A B D C E \u2014 deep first, backtracking when stuck.",
+        "Same graph, same O(V+E) cost, different guarantees: BFS layers are shortest paths; DFS structure reveals cycles and components."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A social network has 10 million users each with ~200 friends. Adjacency list or matrix?",
+        "a": "List \u2014 E \u2248 10\u2079 entries is large but feasible; a matrix would need (10\u2077)\u00b2 = 10\u00b9\u2074 cells, absurd for such a sparse graph."
+       },
+       {
+        "q": "Which traversal detects whether a directed graph has a cycle, and how?",
+        "a": "DFS \u2014 if exploration reaches a vertex still on the current recursion stack (a back edge), a cycle exists. Topological sort is the same DFS recording finish order."
+       }
+      ],
+      "takeaway": "Adjacency lists for sparse reality, BFS for shortest unweighted paths, DFS for structure \u2014 representation first, traversal second."
+     },
+     {
+      "title": "Shortest Paths and Spanning Trees",
+      "intro": "Two classic graph questions dominate applications: cheapest route between two points (shortest path) and cheapest way to connect everything (minimum spanning tree). Dijkstra's algorithm answers the first with a priority queue; Kruskal's and Prim's answer the second with greedy edge choices. Both are greedy algorithms whose correctness proofs are as instructive as the algorithms themselves.",
+      "concepts": [
+       "Weighted shortest path \u2014 minimize total edge weight, not hops. BFS is Dijkstra with all weights equal; unequal weights need the priority queue.",
+       "Dijkstra's algorithm \u2014 repeatedly extract the unvisited vertex with smallest known distance (priority queue), relax its edges: if going through it improves a neighbor's distance, update. O((V+E) log V) with a binary heap. Requires non-negative weights.",
+       "Negative weights break Dijkstra \u2014 a settled vertex might later improve via a negative edge. Bellman-Ford handles negatives in O(VE) and detects negative cycles.",
+       "Minimum spanning tree (MST) \u2014 connect all vertices with minimum total weight, no cycles: exactly V\u22121 edges. Network design, clustering, and approximation algorithms start here.",
+       "Kruskal vs Prim \u2014 Kruskal sorts all edges and adds each that does not form a cycle (union-find to test); Prim grows one tree by cheapest edge leaving it (priority queue). Both are greedy, both optimal \u2014 the cut property proves it."
+      ],
+      "example": {
+       "q": "Run Dijkstra from A: A-B 4, A-C 1, C-B 2, B-D 1, C-D 5.",
+       "steps": [
+        "Distances: A=0. Extract A; relax: B=4, C=1. Priority queue: C(1), B(4).",
+        "Extract C(1); relax B via C: 1+2=3 < 4, update B=3. Relax D: 1+5=6. Queue: B(3), D(6).",
+        "Extract B(3); relax D via B: 3+1=4 < 6, update D=4. Queue: D(4).",
+        "Extract D(4). Final distances: A=0, C=1, B=3, D=4 \u2014 note the direct A-B edge (4) lost to A-C-B (3): greedy extraction still found the optimum."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does Dijkstra fail with a negative edge? Give the intuition.",
+        "a": "It settles the smallest-distance vertex permanently, assuming no later path can beat it. A negative edge on a later path can do exactly that, invalidating settled distances."
+       },
+       {
+        "q": "A campus must cable 20 buildings together at minimum total cost. Which problem is this, and which algorithm fits if all pairwise costs are known?",
+        "a": "Minimum spanning tree. Kruskal (sort all ~190 candidate edges, union-find) or Prim both work; Kruskal is simplest when the edge list is explicit."
+       }
+      ],
+      "takeaway": "Dijkstra + priority queue for cheapest routes (non-negative weights); Kruskal/Prim for cheapest connection of everything."
+     },
+     {
+      "title": "Final Project: Build and Benchmark a Data Structure Library",
+      "intro": "The course ends by building what it studied: a small library implementing the core structures behind clean ADT interfaces, with tests proving correctness and benchmarks proving the complexity claims. This is the professional workflow in miniature \u2014 specify, implement, test, measure \u2014 and the benchmark results, not the textbook, get the final word on which implementation serves which workload.",
+      "concepts": [
+       "Scope \u2014 implement Stack, Queue, a hash table (chaining), a balanced-or-plain BST, and a binary heap, each behind the ADT contract from Module 1 including stated operation costs.",
+       "Correctness tests first \u2014 empty-structure errors, single element, duplicates policy, growth across resizes, and randomized comparison against a trusted reference (e.g. Python's list/dict) for thousands of operations.",
+       "Benchmark design \u2014 measure operations at n = 10\u00b2, 10\u00b3, 10\u2074, 10\u2075, 10\u2076; plot time vs n on log-log axes and check the slope matches the claimed Big-O. Warm up, repeat, report medians.",
+       "Workload realism \u2014 benchmark the operations your ADT promises under patterns that stress them: sorted inserts into the BST, colliding keys into the hash table, interleaved enqueue/dequeue for the queue.",
+       "Report honestly \u2014 where measurements disagree with theory (cache effects, constants), explain why. A benchmark that only confirms expectations was probably designed to."
+      ],
+      "example": {
+       "q": "Sketch the benchmark that verifies your hash table's average O(1) lookup \u2014 and exposes its worst case.",
+       "steps": [
+        "Insert n random keys for n in 10\u00b2\u202610\u2076; time 10,000 random lookups at each n; record median lookup time.",
+        "Expected: lookup time stays roughly flat as n grows 10,000\u00d7 (until cache limits bite) \u2014 the flat line is O(1) made visible.",
+        "Repeat with adversarial keys engineered to collide (e.g. all multiples of table size under a weak hash): lookup time grows linearly with n.",
+        "Write up both curves: average-case promise kept, worst case real, and the mitigation (better hash, randomized seed, resizing) your library adopts."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Your BST benchmark with random inserts looks O(log n), but a reviewer says the test is rigged. What input must you also test?",
+        "a": "Sorted (and reverse-sorted) inserts \u2014 the degenerate case that turns a plain BST into a list. If the library claims balance, that test is where the claim is proven or refuted."
+       },
+       {
+        "q": "Why compare against a reference implementation with randomized operations instead of only hand-written tests?",
+        "a": "Hand tests check cases you imagined; randomized differential testing checks thousands of sequences you did not, catching state-corruption bugs that only appear after specific operation histories."
+       }
+      ],
+      "takeaway": "Specify the ADT, prove it with tests, verify the complexity with benchmarks \u2014 that loop is the whole discipline."
+     }
     ]
    }
   ],
@@ -17912,7 +18512,7 @@
    "project": true
   },
   "mastery_rubric": "Implement and analyze stacks, queues, linked lists, trees, hash tables and graphs, choose the right structure for a problem, and prove running time with Big-O. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-16)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-12-10)"
  },
  "CS210": {
   "modules": [
