@@ -4189,42 +4189,549 @@
    {
     "module_title": "Logic and Proofs",
     "lessons": [
-     "Propositional Logic",
-     "Predicate Logic",
-     "Proof Methods"
+     {
+      "title": "Propositional Logic",
+      "intro": "Propositional logic is the algebra of true-or-false statements. A proposition is a sentence that is either true or false \u2014 never both, never neither \u2014 and from simple propositions we build compound ones with connectives like 'and', 'or', 'not', and 'if... then'. Everything in this course, from proofs to circuits to algorithms, rests on getting these combinations exactly right.",
+      "concepts": [
+       "Proposition \u2014 a declarative sentence with a definite truth value, true or false; '2 + 2 = 4' is a proposition, 'What time is it?' is not.",
+       "Connectives \u2014 negation \u00acp ('not p'), conjunction p \u2227 q ('p and q', true only when both are true), disjunction p \u2228 q ('p or q', true when at least one is true), implication p \u2192 q, and biconditional p \u2194 q ('p if and only if q').",
+       "Implication \u2014 p \u2192 q is false in exactly one case: p true and q false. A false hypothesis makes the implication vacuously true, which surprises beginners but is essential for proofs.",
+       "Truth table \u2014 a table listing every combination of truth values for the variables and the resulting value of the compound statement; with n variables there are 2\u207f rows.",
+       "Tautology, contradiction, contingency \u2014 a tautology is always true (like p \u2228 \u00acp), a contradiction is always false (like p \u2227 \u00acp), and a contingency is sometimes true and sometimes false.",
+       "Logical equivalence \u2014 two statements are equivalent when their truth tables match in every row; De Morgan's laws say \u00ac(p \u2227 q) \u2261 \u00acp \u2228 \u00acq and \u00ac(p \u2228 q) \u2261 \u00acp \u2227 \u00acq."
+      ],
+      "example": {
+       "q": "Build the truth table for (p \u2227 q) \u2192 p and decide whether it is a tautology, a contradiction, or a contingency.",
+       "steps": [
+        "There are 2 variables, so 4 rows. Row 1 (p = T, q = T): p \u2227 q = T, so (p \u2227 q) \u2192 p is T \u2192 T = T.",
+        "Row 2 (p = T, q = F): p \u2227 q = F, so F \u2192 T = T \u2014 a false hypothesis makes the implication true.",
+        "Row 3 (p = F, q = T): p \u2227 q = F, so F \u2192 F = T. Row 4 (p = F, q = F): p \u2227 q = F, so F \u2192 F = T.",
+        "Every row gives T, so the statement is true under every assignment."
+       ],
+       "a": "The statement is a tautology \u2014 always true."
+      },
+      "practice": [
+       {
+        "q": "Use a truth table to check whether \u00ac(p \u2227 q) is logically equivalent to \u00acp \u2228 \u00acq.",
+        "a": "Yes \u2014 De Morgan's law. Both are false only in the row p = T, q = T (where \u00ac(p \u2227 q) = F and \u00acp \u2228 \u00acq = F \u2228 F = F), and true in the other three rows."
+       },
+       {
+        "q": "Let p be 'It is raining' and q be 'The ground is wet'. In what situation is p \u2192 q false?",
+        "a": "Exactly when it is raining (p true) and the ground is not wet (q false). If it is not raining, the implication is true regardless of the ground."
+       }
+      ],
+      "takeaway": "Truth tables settle every question about compound propositions: an implication fails only when a true hypothesis leads to a false conclusion, and De Morgan's laws let you push negations inside."
+     },
+     {
+      "title": "Predicate Logic",
+      "intro": "Propositional logic cannot talk about 'all numbers' or 'some student' \u2014 it has no variables. Predicate logic adds predicates, like P(x) = 'x is even', and quantifiers that range over a domain. This is the language in which real mathematical statements are written, so reading and negating quantified statements correctly is a core skill.",
+      "concepts": [
+       "Predicate \u2014 a sentence containing variables, like P(x): 'x > 5', which becomes a proposition once x is given a value.",
+       "Domain (universe of discourse) \u2014 the set of values the variables range over; the same sentence can be true over one domain and false over another.",
+       "Universal quantifier \u2200 \u2014 \u2200x P(x) means P(x) holds for every x in the domain; one counterexample disproves it.",
+       "Existential quantifier \u2203 \u2014 \u2203x P(x) means P(x) holds for at least one x in the domain; one example proves it.",
+       "Negating quantifiers \u2014 \u00ac\u2200x P(x) is equivalent to \u2203x \u00acP(x), and \u00ac\u2203x P(x) is equivalent to \u2200x \u00acP(x); negation flips the quantifier and negates the predicate.",
+       "Nested quantifiers \u2014 order matters: \u2200x \u2203y (x < y) and \u2203y \u2200x (x < y) say very different things."
+      ],
+      "example": {
+       "q": "Translate 'Every student in this class has taken calculus' into predicate logic, then write its negation in words and in symbols. Let S(x) be 'x is a student in this class' and C(x) be 'x has taken calculus'.",
+       "steps": [
+        "'Every student' is a universal claim over students, so the statement is: \u2200x (S(x) \u2192 C(x)) \u2014 for each person x, if x is a student in this class then x has taken calculus.",
+        "To negate, flip \u2200 to \u2203 and negate the inside: \u00ac\u2200x (S(x) \u2192 C(x)) \u2261 \u2203x \u00ac(S(x) \u2192 C(x)).",
+        "An implication S(x) \u2192 C(x) is false exactly when S(x) is true and C(x) is false, so \u00ac(S(x) \u2192 C(x)) \u2261 S(x) \u2227 \u00acC(x).",
+        "The negation is therefore \u2203x (S(x) \u2227 \u00acC(x))."
+       ],
+       "a": "Statement: \u2200x (S(x) \u2192 C(x)). Negation: \u2203x (S(x) \u2227 \u00acC(x)) \u2014 'There is a student in this class who has not taken calculus.'"
+      },
+      "practice": [
+       {
+        "q": "Negate the statement 'There is a prime number greater than 100.'",
+        "a": "Flip \u2203 to \u2200 and negate: 'For every integer n, if n > 100 then n is not prime' \u2014 in symbols, \u2200n (n > 100 \u2192 \u00acPrime(n))."
+       },
+       {
+        "q": "Over the integers, is \u2200x \u2203y (x < y) true? Is \u2203y \u2200x (x < y) true? Explain the difference.",
+        "a": "\u2200x \u2203y (x < y) is true: given any x, take y = x + 1. But \u2203y \u2200x (x < y) is false: it claims one integer y bigger than every integer, and y + 1 is always bigger. Order of quantifiers matters."
+       }
+      ],
+      "takeaway": "Quantifiers turn predicates into propositions; negating a quantified statement flips \u2200 to \u2203 (or the reverse) and negates the predicate \u2014 and nested quantifiers must be read in order."
+     },
+     {
+      "title": "Proof Methods",
+      "intro": "A proof is a watertight argument that a statement is true. Discrete mathematics is the first place most students meet proof as a craft, and it offers a small toolkit \u2014 direct proof, contrapositive, contradiction, and induction \u2014 that covers almost every theorem you will ever need to prove.",
+      "concepts": [
+       "Direct proof \u2014 assume the hypothesis and derive the conclusion by a chain of valid steps; the workhorse method.",
+       "Proof by contrapositive \u2014 to prove p \u2192 q, prove \u00acq \u2192 \u00acp instead; the two are logically equivalent, and sometimes the contrapositive is much easier.",
+       "Proof by contradiction \u2014 assume the statement is false and derive an impossibility; the contradiction shows the assumption was wrong.",
+       "Proof by induction \u2014 to prove P(n) for all natural numbers n: prove the base case P(1), then the inductive step, that P(k) implies P(k + 1); the two together topple every case like dominoes.",
+       "Counterexample \u2014 to disprove a universal statement \u2200x P(x), one x with \u00acP(x) is enough; a single counterexample kills the claim.",
+       "Vacuous and trivial proofs \u2014 p \u2192 q is vacuously true when p is always false, and trivially true when q is always true."
+      ],
+      "example": {
+       "q": "Prove by contradiction that \u221a2 is irrational.",
+       "steps": [
+        "Assume the opposite: \u221a2 is rational, so \u221a2 = p/q for integers p and q with q \u2260 0, in lowest terms (p and q share no common factor).",
+        "Square both sides: 2 = p\u00b2/q\u00b2, so p\u00b2 = 2q\u00b2. Thus p\u00b2 is even, and an even square means p itself is even \u2014 write p = 2k.",
+        "Substitute back: (2k)\u00b2 = 2q\u00b2, so 4k\u00b2 = 2q\u00b2 and q\u00b2 = 2k\u00b2. Thus q\u00b2 is even, so q is even too.",
+        "But p and q both even contradicts the assumption that p/q was in lowest terms. The assumption must be false."
+       ],
+       "a": "\u221a2 cannot be written as a ratio of integers \u2014 it is irrational."
+      },
+      "practice": [
+       {
+        "q": "Prove directly: if n is even, then n\u00b2 is even.",
+        "a": "Write n = 2k for some integer k. Then n\u00b2 = 4k\u00b2 = 2(2k\u00b2), which is twice an integer, so n\u00b2 is even."
+       },
+       {
+        "q": "Prove by induction that 1 + 2 + \u2026 + n = n(n + 1)/2 for all positive integers n.",
+        "a": "Base case n = 1: 1 = 1\u00b72/2 \u2713. Inductive step: assume the formula for k; then 1 + \u2026 + k + (k + 1) = k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2, which is the formula for k + 1. By induction it holds for all n."
+       }
+      ],
+      "takeaway": "Choose the method to fit the claim: direct proof for straightforward implications, contrapositive when the negation is simpler, contradiction when assuming the opposite gives you something to work with, induction for statements about all natural numbers."
+     }
     ]
    },
    {
     "module_title": "Set Theory and Functions",
     "lessons": [
-     "Sets and Operations",
-     "Functions",
-     "Cardinality"
+     {
+      "title": "Sets and Operations",
+      "intro": "Sets are the atoms of modern mathematics: nearly everything \u2014 numbers, functions, graphs, relations \u2014 is built from them. A set is just a collection of distinct objects, but the operations on sets (union, intersection, difference, complement) and the notion of a power set give you a precise language for counting and for describing collections.",
+      "concepts": [
+       "Set and element \u2014 a set is an unordered collection of distinct objects; x \u2208 A means x is an element of A, and sets are written in roster form {1, 2, 3} or set-builder form {x | x > 0}.",
+       "Subset \u2014 A \u2286 B means every element of A is in B; A is a proper subset, A \u2282 B, if A \u2286 B and A \u2260 B. The empty set \u2205 is a subset of every set.",
+       "Union and intersection \u2014 A \u222a B is everything in A or in B (or both); A \u2229 B is everything in both. A \u2212 B is everything in A but not in B.",
+       "Complement \u2014 relative to a universal set U, the complement A\u2032 (or \u0100) is everything in U that is not in A.",
+       "Power set \u2014 P(A) is the set of all subsets of A; if A has n elements, P(A) has 2\u207f elements.",
+       "Set identities \u2014 union and intersection are commutative, associative, and distributive over each other; De Morgan's laws for sets say (A \u222a B)\u2032 = A\u2032 \u2229 B\u2032 and (A \u2229 B)\u2032 = A\u2032 \u222a B\u2032."
+      ],
+      "example": {
+       "q": "Let A = {1, 2, 3, 4} and B = {3, 4, 5, 6}. Find A \u222a B, A \u2229 B, A \u2212 B, and the number of elements in the power set P(A).",
+       "steps": [
+        "Union: collect everything in either set, each once: A \u222a B = {1, 2, 3, 4, 5, 6}.",
+        "Intersection: keep only what is in both: A \u2229 B = {3, 4}.",
+        "Difference: keep what is in A but not B: A \u2212 B = {1, 2}.",
+        "Power set size: |A| = 4, so |P(A)| = 2\u2074 = 16 \u2014 every subset is a choice of in-or-out for each of the 4 elements."
+       ],
+       "a": "A \u222a B = {1, 2, 3, 4, 5, 6}; A \u2229 B = {3, 4}; A \u2212 B = {1, 2}; |P(A)| = 16."
+      },
+      "practice": [
+       {
+        "q": "List every element of the power set P({a, b}).",
+        "a": "P({a, b}) = {\u2205, {a}, {b}, {a, b}} \u2014 2\u00b2 = 4 subsets."
+       },
+       {
+        "q": "Verify De Morgan's law (A \u222a B)\u2032 = A\u2032 \u2229 B\u2032 with U = {1, 2, 3, 4, 5, 6}, A = {1, 2, 3}, B = {3, 4}.",
+        "a": "A \u222a B = {1, 2, 3, 4}, so (A \u222a B)\u2032 = {5, 6}. Meanwhile A\u2032 = {4, 5, 6} and B\u2032 = {1, 2, 5, 6}, so A\u2032 \u2229 B\u2032 = {5, 6}. Both sides agree \u2713."
+       }
+      ],
+      "takeaway": "Union, intersection, difference, and complement obey the same algebra as logical connectives \u2014 and a set with n elements has exactly 2\u207f subsets."
+     },
+     {
+      "title": "Functions",
+      "intro": "A function is a rule that assigns to each input exactly one output. Functions are the machinery of discrete mathematics: they encode counting arguments, define sequences and algorithms, and \u2014 when they are bijections \u2014 prove that two sets have the same size. The key questions are always: is it one-to-one, is it onto, and can it be undone?",
+      "concepts": [
+       "Function \u2014 f: A \u2192 B assigns to each a in the domain A exactly one f(a) in the codomain B; the range is the set of values actually attained.",
+       "Injective (one-to-one) \u2014 f(a\u2081) = f(a\u2082) forces a\u2081 = a\u2082; distinct inputs give distinct outputs, so nothing collides.",
+       "Surjective (onto) \u2014 every b in B is f(a) for some a in A; the range is the whole codomain.",
+       "Bijective \u2014 both injective and surjective; a bijection pairs up A and B perfectly, proving they have the same cardinality.",
+       "Inverse function \u2014 if f is bijective, f\u207b\u00b9 undoes it: f\u207b\u00b9(f(a)) = a and f(f\u207b\u00b9(b)) = b.",
+       "Composition \u2014 (g \u2218 f)(x) = g(f(x)): apply f first, then g. Composition is associative but not commutative \u2014 order matters."
+      ],
+      "example": {
+       "q": "Show that f(x) = 2x + 3 from \u211d to \u211d is bijective and find its inverse. Is g(x) = x\u00b2 from \u211d to \u211d injective or surjective?",
+       "steps": [
+        "Injective: if 2a + 3 = 2b + 3 then 2a = 2b, so a = b \u2014 distinct inputs give distinct outputs.",
+        "Surjective: given any y, solve 2x + 3 = y to get x = (y \u2212 3)/2, which is a real number mapping to y.",
+        "Since f is bijective it has an inverse: swap x and y in y = 2x + 3 to get x = 2y + 3, so y = (x \u2212 3)/2. Hence f\u207b\u00b9(x) = (x \u2212 3)/2.",
+        "For g(x) = x\u00b2: g(2) = g(\u22122) = 4, so g is not injective; and \u22121 has no square root in \u211d, so g is not surjective onto \u211d."
+       ],
+       "a": "f is bijective with f\u207b\u00b9(x) = (x \u2212 3)/2. g(x) = x\u00b2 is neither injective nor surjective on \u211d."
+      },
+      "practice": [
+       {
+        "q": "Show that f(x) = x\u00b3 from \u211d to \u211d is bijective and give its inverse.",
+        "a": "Strictly increasing, so injective; every real y is the cube of \u221by, so surjective. Inverse: f\u207b\u00b9(x) = \u221bx."
+       },
+       {
+        "q": "Let f(n) = 2n from \u2124 to \u2124. Is f injective? Surjective? Also compute (g \u2218 f)(2) and (f \u2218 g)(2) for f(x) = x + 1 and g(x) = x\u00b2.",
+        "a": "f is injective (2a = 2b forces a = b) but not surjective: odd integers like 1 are never hit. (g \u2218 f)(2) = g(3) = 9, while (f \u2218 g)(2) = f(4) = 5 \u2014 composition order matters."
+       }
+      ],
+      "takeaway": "Injective means no collisions, surjective means nothing missed, bijective means a perfect pairing with an inverse \u2014 and (g \u2218 f) is not the same as (f \u2218 g)."
+     },
+     {
+      "title": "Cardinality",
+      "intro": "How big is an infinite set? The surprising answer is that infinities come in different sizes. Cantor showed that the integers and the real numbers are not the same size of infinity, using a bijection to compare sets and a diagonal argument to prove that no listing of the reals can be complete. Cardinality is the theory of those sizes.",
+      "concepts": [
+       "Cardinality \u2014 |A| is the size of A; two sets have the same cardinality when there is a bijection between them.",
+       "Countable \u2014 a set is countable if it is finite or has the same cardinality as \u2115 (the natural numbers); \u2124 and \u211a are countable, surprisingly.",
+       "Uncountable \u2014 a set too large to be listed in a sequence; Cantor proved \u211d is uncountable.",
+       "Cantor's diagonal argument \u2014 given any list of real numbers in (0, 1), build a new number whose nth digit differs from the nth number's nth digit; the new number is missing from the list, so no list is complete.",
+       "Power set theorem \u2014 for any set A, |P(A)| > |A|; there is no largest infinity.",
+       "Countable unions \u2014 a countable union of countable sets is countable, which is how you show \u211a is countable (rationals with denominator n, for each n)."
+      ],
+      "example": {
+       "q": "Show the set of positive even integers is countable, and explain why the interval (0, 1) is not.",
+       "steps": [
+        "The map n \u21a6 2n is a bijection from \u2115 = {1, 2, 3, \u2026} to the positive evens {2, 4, 6, \u2026}: every even number 2n comes from exactly one n. So the evens have the same cardinality as \u2115 \u2014 countable.",
+        "Suppose (0, 1) were countable, so its numbers could be listed r\u2081, r\u2082, r\u2083, \u2026. Write each as a decimal 0.d\u2081d\u2082d\u2083\u2026.",
+        "Build a new number x whose nth decimal digit is 1 if the nth digit of r\u2099 is not 1, and 2 otherwise. Then x differs from r\u2099 in the nth digit, for every n \u2014 so x is in (0, 1) but is not on the list.",
+        "This contradiction shows no complete list exists: (0, 1) is uncountable."
+       ],
+       "a": "The positive evens are countable (bijection n \u21a6 2n); (0, 1) is uncountable by Cantor's diagonal argument."
+      },
+      "practice": [
+       {
+        "q": "Show that \u2124, the set of all integers, is countable by giving an explicit listing.",
+        "a": "List them as 0, 1, \u22121, 2, \u22122, 3, \u22123, \u2026 \u2014 formally f(0) = 0, f(2k \u2212 1) = k, f(2k) = \u2212k for k \u2265 1 is a bijection \u2115 \u2192 \u2124."
+       },
+       {
+        "q": "Is the set of all finite subsets of \u2115 countable? Why?",
+        "a": "Yes. For each n, the subsets of size n are countable (they are essentially n-tuples of naturals), and the finite subsets are the countable union over n = 0, 1, 2, \u2026 of these countable sets \u2014 and a countable union of countable sets is countable."
+       }
+      ],
+      "takeaway": "Countable means 'listable like \u2115'; Cantor's diagonal argument proves the reals cannot be listed, so some infinities are strictly bigger than others."
+     }
     ]
    },
    {
     "module_title": "Combinatorics",
     "lessons": [
-     "Counting Principles",
-     "Permutations and Combinations",
-     "Binomial Theorem"
+     {
+      "title": "Counting Principles",
+      "intro": "Counting is the heart of combinatorics, and almost every counting problem reduces to two rules: the product rule (multiply choices made in sequence) and the sum rule (add choices from disjoint cases). Add the pigeonhole principle \u2014 if you have more pigeons than holes, some hole holds two \u2014 and you can answer questions that look impossible at first glance.",
+      "concepts": [
+       "Product rule \u2014 if a task has a sequence of steps with n\u2081, n\u2082, \u2026, n\u2096 choices at each step, there are n\u2081\u00b7n\u2082\u00b7\u2026\u00b7n\u2096 ways to do the whole task.",
+       "Sum rule \u2014 if a task can be done in one of several disjoint ways, with n\u2081, n\u2082, \u2026, n\u2096 ways respectively, there are n\u2081 + n\u2082 + \u2026 + n\u2096 ways in total.",
+       "Inclusion\u2013exclusion \u2014 for two sets, |A \u222a B| = |A| + |B| \u2212 |A \u2229 B|; the overlap must be subtracted once because it was counted twice.",
+       "Pigeonhole principle \u2014 if n + 1 or more objects are placed into n boxes, some box contains at least two objects.",
+       "Generalized pigeonhole \u2014 placing N objects into k boxes puts at least \u2308N/k\u2309 objects in some box.",
+       "Complement counting \u2014 sometimes it is easier to count what you do not want and subtract from the total."
+      ],
+      "example": {
+       "q": "A password consists of 3 lowercase letters followed by 2 digits. How many passwords are possible?",
+       "steps": [
+        "The password is built in 5 steps: choose letter 1, letter 2, letter 3, digit 1, digit 2.",
+        "Each letter has 26 choices and each digit has 10 choices, and the choices are independent.",
+        "By the product rule, multiply: 26 \u00b7 26 \u00b7 26 \u00b7 10 \u00b7 10 = 26\u00b3 \u00b7 10\u00b2.",
+        "26\u00b3 = 17,576, and 17,576 \u00b7 100 = 1,757,600."
+       ],
+       "a": "1,757,600 passwords."
+      },
+      "practice": [
+       {
+        "q": "How many 4-digit PINs have a nonzero first digit?",
+        "a": "9 choices for the first digit (1\u20139) and 10 for each of the other three: 9 \u00b7 10\u00b3 = 9,000."
+       },
+       {
+        "q": "Prove that among any 367 people, at least two share a birthday (counting February 29). Among any 13 people, at least two share a birth month.",
+        "a": "There are at most 366 possible birthdays; 367 people into 366 boxes forces a shared birthday by the pigeonhole principle. Likewise 13 people into 12 months forces a shared month."
+       }
+      ],
+      "takeaway": "Sequential choices multiply, disjoint cases add, and the pigeonhole principle turns 'more objects than boxes' into a guaranteed collision."
+     },
+     {
+      "title": "Permutations and Combinations",
+      "intro": "When order matters, count permutations; when it does not, count combinations. The two are linked by a simple division \u2014 every combination of r objects can be ordered in r! ways \u2014 and that one relationship unlocks poker hands, committees, anagrams, and most of probability.",
+      "concepts": [
+       "Permutation \u2014 an ordered arrangement; P(n, r) = n\u00b7(n \u2212 1)\u00b7\u2026\u00b7(n \u2212 r + 1) = n!/(n \u2212 r)! counts ordered selections of r objects from n.",
+       "Combination \u2014 an unordered selection; C(n, r) = n!/(r!(n \u2212 r)!) counts r-subsets of an n-set. Also written as the binomial coefficient (n choose r).",
+       "Order matters or not \u2014 officers (president, VP, secretary) are a permutation; a committee is a combination. P(n, r) = C(n, r) \u00b7 r! connects them.",
+       "Symmetry \u2014 C(n, r) = C(n, n \u2212 r): choosing r objects to take is the same as choosing n \u2212 r to leave behind.",
+       "Repeated items \u2014 arrangements of n objects with n\u2081 of one type, n\u2082 of another, and so on, number n!/(n\u2081!n\u2082!\u2026); this counts anagrams.",
+       "Combinations with repetition \u2014 choosing r objects from n types with repeats allowed gives C(n + r \u2212 1, r) possibilities."
+      ],
+      "example": {
+       "q": "From 10 people, how many ways are there to choose (a) a president, vice-president, and secretary, and (b) a 3-person committee?",
+       "steps": [
+        "(a) The offices are distinct, so order matters: choose the president (10 ways), then the VP (9 remaining), then the secretary (8 remaining). P(10, 3) = 10 \u00b7 9 \u00b7 8 = 720.",
+        "(b) A committee has no order: C(10, 3) = 10!/(3!\u00b77!) = (10 \u00b7 9 \u00b7 8)/(3 \u00b7 2 \u00b7 1) = 720/6 = 120.",
+        "The ratio is 6 = 3!: each committee of 3 can be assigned the three offices in 3! ways, which is exactly why P(10, 3) = C(10, 3) \u00b7 3!."
+       ],
+       "a": "(a) 720 ways to fill the three offices; (b) 120 possible committees."
+      },
+      "practice": [
+       {
+        "q": "How many 5-card hands can be dealt from a standard 52-card deck?",
+        "a": "Order does not matter, so C(52, 5) = 52!/(5!\u00b747!) = (52\u00b751\u00b750\u00b749\u00b748)/120 = 311,875,200/120 = 2,598,960 hands."
+       },
+       {
+        "q": "How many distinct arrangements are there of the letters in LEVEL?",
+        "a": "5 letters with L twice and E twice: 5!/(2!\u00b72!) = 120/4 = 30 arrangements."
+       }
+      ],
+      "takeaway": "P(n, r) counts ordered selections, C(n, r) counts unordered ones, and they differ by exactly r! \u2014 the number of ways to order the chosen objects."
+     },
+     {
+      "title": "Binomial Theorem",
+      "intro": "The binomial theorem says exactly what (x + y)\u207f expands to: a sum of terms C(n, k)x\u207f\u207b\u1d4fy\u1d4f, where the coefficients are the binomial coefficients \u2014 the same numbers that count combinations. It turns the algebra of expanding powers into the combinatorics of choosing, and Pascal's triangle is its picture.",
+      "concepts": [
+       "Binomial theorem \u2014 (x + y)\u207f = \u03a3\u2096\u208c\u2080\u207f C(n, k) x\u207f\u207b\u1d4f y\u1d4f; the coefficient of x\u207f\u207b\u1d4fy\u1d4f is C(n, k), because that term arises by choosing y from k of the n factors.",
+       "Pascal's triangle \u2014 each entry is the sum of the two above it: C(n, k) = C(n \u2212 1, k \u2212 1) + C(n \u2212 1, k). Row n of the triangle is the coefficients of (x + y)\u207f.",
+       "Row sums \u2014 setting x = y = 1 gives \u03a3\u2096 C(n, k) = 2\u207f, which also says an n-element set has 2\u207f subsets.",
+       "Alternating sum \u2014 setting x = 1, y = \u22121 gives \u03a3\u2096 (\u22121)\u1d4f C(n, k) = 0 for n \u2265 1: a set has equally many even-sized and odd-sized subsets.",
+       "Finding one coefficient \u2014 the term with x\u1d50 in (ax + b)\u207f comes from choosing the right number of factors; compute C(n, k) times the powers of a and b."
+      ],
+      "example": {
+       "q": "Expand (x + 2)\u2074 fully, and find the coefficient of x\u00b2 in (x + 3)\u2075.",
+       "steps": [
+        "(x + 2)\u2074 = \u03a3 C(4, k) x\u2074\u207b\u1d4f 2\u1d4f: coefficients 1, 4, 6, 4, 1 from Pascal's row 4.",
+        "Terms: 1\u00b7x\u2074 + 4\u00b7x\u00b3\u00b72 + 6\u00b7x\u00b2\u00b74 + 4\u00b7x\u00b78 + 1\u00b716 = x\u2074 + 8x\u00b3 + 24x\u00b2 + 32x + 16.",
+        "For (x + 3)\u2075, the x\u00b2 term has 5 \u2212 k = 2, so k = 3: C(5, 3)\u00b7x\u00b2\u00b73\u00b3 = 10 \u00b7 27 \u00b7 x\u00b2.",
+        "So the coefficient of x\u00b2 is 270."
+       ],
+       "a": "(x + 2)\u2074 = x\u2074 + 8x\u00b3 + 24x\u00b2 + 32x + 16; the coefficient of x\u00b2 in (x + 3)\u2075 is 270."
+      },
+      "practice": [
+       {
+        "q": "Find the coefficient of x\u00b3 in (2x \u2212 1)\u2075.",
+        "a": "The x\u00b3 term needs (2x)\u00b3, so k = 2 in the expansion: C(5, 2)\u00b7(2x)\u00b3\u00b7(\u22121)\u00b2 = 10 \u00b7 8x\u00b3 \u00b7 1 = 80x\u00b3. The coefficient is 80."
+       },
+       {
+        "q": "Use the binomial theorem to prove that \u03a3\u2096\u208c\u2080\u207f C(n, k) = 2\u207f.",
+        "a": "Put x = 1, y = 1 in (x + y)\u207f = \u03a3 C(n, k) x\u207f\u207b\u1d4f y\u1d4f: the left side is (1 + 1)\u207f = 2\u207f and the right side is \u03a3 C(n, k)."
+       }
+      ],
+      "takeaway": "The coefficients of (x + y)\u207f are the binomial coefficients C(n, k); Pascal's triangle builds them, and plugging in x = y = 1 counts all subsets."
+     }
     ]
    },
    {
     "module_title": "Graph Theory",
     "lessons": [
-     "Graphs and Models",
-     "Graph Terminology",
-     "Connectivity",
-     "Euler and Hamilton Paths"
+     {
+      "title": "Graphs and Models",
+      "intro": "A graph is the simplest model of connection: dots for things, lines for relationships between them. Road networks, social networks, the internet, molecules, and tournament schedules are all graphs. Once you model a situation as a graph, centuries of graph theory start answering your questions for you.",
+      "concepts": [
+       "Graph \u2014 a pair G = (V, E): V is a set of vertices (dots) and E is a set of edges (lines joining pairs of vertices).",
+       "Simple graph \u2014 no loops (an edge from a vertex to itself) and no multiple edges between the same pair; most of this course works with simple graphs.",
+       "Directed vs. undirected \u2014 in a directed graph each edge has a direction (one-way streets, follows); in an undirected graph edges are two-way.",
+       "Complete graph K\u2099 \u2014 the simple graph on n vertices with every pair joined; it has n(n \u2212 1)/2 edges, since each of the n vertices has n \u2212 1 neighbors and each edge is counted twice.",
+       "Bipartite graph \u2014 vertices split into two groups with edges only between groups; a classic model for matching people to jobs or students to classes.",
+       "Modeling \u2014 the same graph can model friendships, flights, or circuits; the choice of what a vertex and an edge mean is the modeling step."
+      ],
+      "example": {
+       "q": "Model a road network on 4 cities A, B, C, D with roads A\u2013B, B\u2013C, C\u2013D, A\u2013D, and A\u2013C. How many roads are there, and what is the degree of each city? Also, how many edges does the complete graph K\u2085 have?",
+       "steps": [
+        "The graph has vertices {A, B, C, D} and 5 edges: AB, BC, CD, AD, AC.",
+        "Count incident edges per vertex: A touches AB, AD, AC \u2014 degree 3; B touches AB, BC \u2014 degree 2; C touches BC, CD, AC \u2014 degree 3; D touches CD, AD \u2014 degree 2.",
+        "The degree sum is 3 + 2 + 3 + 2 = 10 = 2 \u00b7 5, twice the number of edges \u2014 every edge contributes 1 to the degree of each of its two endpoints.",
+        "K\u2085 has 5 vertices each joined to the other 4, so 5 \u00b7 4 / 2 = 10 edges."
+       ],
+       "a": "5 roads; degrees A = 3, B = 2, C = 3, D = 2 (sum 10 = 2 \u00d7 edges). K\u2085 has 10 edges."
+      },
+      "practice": [
+       {
+        "q": "How many edges does the complete graph K\u2087 have?",
+        "a": "7 \u00b7 6 / 2 = 21 edges."
+       },
+       {
+        "q": "Can a simple graph on 4 vertices have a vertex of degree 4? Why or why not?",
+        "a": "No. In a simple graph a vertex can be joined to at most the other 3 vertices, so the maximum degree is 3."
+       }
+      ],
+      "takeaway": "A graph is vertices plus edges; K\u2099 has n(n \u2212 1)/2 edges, and the degrees always add up to twice the number of edges."
+     },
+     {
+      "title": "Graph Terminology",
+      "intro": "To reason about graphs you need a precise vocabulary: degree, path, cycle, connected, subgraph. The handshaking lemma \u2014 the degrees sum to twice the number of edges \u2014 is the first theorem of graph theory, and it already rules out impossible graphs before you draw a single line.",
+      "concepts": [
+       "Degree \u2014 deg(v) is the number of edges incident to vertex v (a loop counts twice). The degree sequence lists all degrees, usually in decreasing order.",
+       "Handshaking lemma \u2014 \u03a3 deg(v) = 2|E|: summing the degrees counts each edge exactly twice, once at each end. So the number of odd-degree vertices is always even.",
+       "Adjacent \u2014 two vertices joined by an edge are adjacent; two edges sharing a vertex are incident.",
+       "Walk, path, cycle \u2014 a walk is a sequence of vertices joined by edges; a path never repeats a vertex; a cycle is a closed path (except start = end) that never repeats a vertex.",
+       "Subgraph \u2014 a graph formed from some vertices and some edges of a larger graph.",
+       "Isolated vertex \u2014 a vertex of degree 0, joined to nothing; regular graph \u2014 every vertex has the same degree."
+      ],
+      "example": {
+       "q": "A graph has degree sequence 3, 3, 2, 2, 2, 0. How many edges does it have, and what can you say about its vertices?",
+       "steps": [
+        "Add the degrees: 3 + 3 + 2 + 2 + 2 + 0 = 12.",
+        "By the handshaking lemma, the degree sum is twice the number of edges, so 2|E| = 12 and |E| = 6.",
+        "The vertex of degree 0 is isolated \u2014 it has no edges at all, so the graph cannot be connected.",
+        "Two vertices have odd degree (the two 3s); the handshaking lemma guarantees the count of odd-degree vertices is even, and 2 is even, so this sequence is at least numerically possible."
+       ],
+       "a": "6 edges; one isolated vertex, and exactly two vertices of odd degree."
+      },
+      "practice": [
+       {
+        "q": "A graph has 8 edges. What is the sum of the degrees of its vertices?",
+        "a": "By the handshaking lemma, the degree sum is 2|E| = 2 \u00b7 8 = 16."
+       },
+       {
+        "q": "Can a simple graph have degree sequence 3, 3, 3, 1? Explain.",
+        "a": "No. The vertex of degree 1 is adjacent to only one vertex, but each degree-3 vertex must be adjacent to all three other vertices \u2014 including the degree-1 vertex, which would then have degree 3, a contradiction."
+       }
+      ],
+      "takeaway": "The handshaking lemma \u2014 degrees sum to twice the edges \u2014 is a quick impossibility test: any degree sequence with an odd sum, or an odd count of odd degrees, cannot be a graph."
+     },
+     {
+      "title": "Connectivity",
+      "intro": "A connected graph is one piece: you can travel from any vertex to any other along edges. Connectivity is what makes a network useful \u2014 a disconnected network has islands that cannot reach each other \u2014 and trees, the minimally connected graphs, are the cheapest way to connect n vertices.",
+      "concepts": [
+       "Connected \u2014 a graph is connected if there is a path between every pair of vertices; otherwise it is disconnected.",
+       "Connected component \u2014 a maximal connected subgraph; a disconnected graph splits into two or more components, and no edge joins different components.",
+       "Bridge \u2014 an edge whose removal increases the number of components; a cut vertex is a vertex whose removal (with its edges) disconnects the graph.",
+       "Tree \u2014 a connected graph with no cycles; a tree on n vertices has exactly n \u2212 1 edges, and there is exactly one path between any two vertices.",
+       "Spanning tree \u2014 a tree using all the vertices of a connected graph; it keeps the graph connected with the fewest possible edges.",
+       "Directed connectivity \u2014 a directed graph is strongly connected if there is a directed path both ways between every pair, and weakly connected if ignoring directions leaves a connected graph."
+      ],
+      "example": {
+       "q": "Consider the graph on vertices {a, b, c, d, e} with edges ab, bc, cd, de. Is it connected? What happens if edge cd is removed? How many edges does a tree on 5 vertices have?",
+       "steps": [
+        "The edges form a single path a\u2013b\u2013c\u2013d\u2013e, and a path reaches every vertex from every other, so the graph is connected.",
+        "Removing cd leaves edges ab, bc on one side and de on the other; there is no longer any path from {a, b, c} to {d, e}, so cd is a bridge and the graph splits into two components, {a, b, c} and {d, e}.",
+        "A tree on n vertices has exactly n \u2212 1 edges, so a tree on 5 vertices has 4 edges \u2014 exactly what this path graph has, and indeed this graph is a tree (connected, no cycles)."
+       ],
+       "a": "Connected (it is the path a\u2013b\u2013c\u2013d\u2013e). Removing cd disconnects it into {a, b, c} and {d, e}. A tree on 5 vertices has 4 edges."
+      },
+      "practice": [
+       {
+        "q": "Prove that a connected graph on n vertices has at least n \u2212 1 edges.",
+        "a": "Take a spanning tree of the graph: it is connected, uses all n vertices, and has exactly n \u2212 1 edges. The graph has at least the tree's edges, so at least n \u2212 1."
+       },
+       {
+        "q": "How many edges must be removed from K\u2085 to disconnect it?",
+        "a": "4. Every vertex has degree 4, so isolating one vertex takes removing all 4 of its edges; removing 3 or fewer leaves every vertex with degree at least 1 and the graph still connected (K\u2085 minus 3 edges has minimum degree 1 at worst, but the edge-connectivity of K\u2085 is 4)."
+       }
+      ],
+      "takeaway": "Connected means one piece with a path between every pair; a tree is the cheapest connected graph at n \u2212 1 edges, and bridges are the edges whose loss splits the graph."
+     },
+     {
+      "title": "Euler and Hamilton Paths",
+      "intro": "Two famous questions about traversing a graph: can you use every edge exactly once (Euler), and can you visit every vertex exactly once (Hamilton)? Euler solved his question completely in 1736 with a simple parity test. Hamilton's question has no such simple test \u2014 and that difference is one of the great divides in computer science.",
+      "concepts": [
+       "Euler path \u2014 a walk that uses every edge exactly once; an Euler circuit is an Euler path that starts and ends at the same vertex.",
+       "Euler's theorem \u2014 a connected graph has an Euler circuit if and only if every vertex has even degree; it has an Euler path (but no circuit) if and only if exactly two vertices have odd degree.",
+       "K\u00f6nigsberg bridges \u2014 Euler's original problem: the four land masses had degrees 3, 3, 3, and 5 \u2014 four odd vertices \u2014 so no walk could cross every bridge exactly once.",
+       "Hamilton path \u2014 a path that visits every vertex exactly once; a Hamilton circuit returns to the start. Named for William Rowan Hamilton.",
+       "No simple test \u2014 unlike Euler paths, there is no known easy condition that decides whether a Hamilton circuit exists; the problem is NP-complete.",
+       "Applications \u2014 Euler paths model route inspection and DNA sequencing; Hamilton paths model the traveling salesperson and visiting every node once."
+      ],
+      "example": {
+       "q": "Does the K\u00f6nigsberg graph have an Euler path? And does the graph with vertices a, b, c, d and edges ab, bc, cd, da, ac (a square plus a diagonal) have an Euler path or circuit? Give one if it exists.",
+       "steps": [
+        "K\u00f6nigsberg: the degrees are 3, 3, 3, and 5 \u2014 four odd-degree vertices. Euler's theorem allows 0 or 2 odd vertices for an Euler path, so no Euler path exists.",
+        "Square plus diagonal: degrees are a = 3 (edges ab, da, ac), b = 2, c = 3 (bc, cd, ac), d = 2. Exactly two odd vertices (a and c), so an Euler path exists, starting at a and ending at c, but no Euler circuit.",
+        "One Euler path: a\u2013b\u2013c\u2013a\u2013d\u2013c uses edges ab, bc, ca, ad, dc \u2014 all 5 edges exactly once, starting at a and ending at c \u2713."
+       ],
+       "a": "K\u00f6nigsberg has no Euler path (four odd vertices). The square-plus-diagonal has an Euler path, e.g. a\u2013b\u2013c\u2013a\u2013d\u2013c, but no Euler circuit."
+      },
+      "practice": [
+       {
+        "q": "Does K\u2085 have an Euler circuit? Why?",
+        "a": "Yes. Every vertex of K\u2085 has degree 4, which is even, and K\u2085 is connected \u2014 so by Euler's theorem an Euler circuit exists."
+       },
+       {
+        "q": "A connected graph has degrees 1, 2, 3, 4, 4. Does it have an Euler path? An Euler circuit?",
+        "a": "The odd-degree vertices are the ones with degrees 1 and 3 \u2014 exactly two \u2014 so an Euler path exists (from the degree-1 vertex to the degree-3 vertex). There is no Euler circuit, because not all degrees are even."
+       }
+      ],
+      "takeaway": "Count odd-degree vertices: 0 means an Euler circuit exists, 2 means an Euler path exists, anything else means neither \u2014 but Hamilton paths have no such easy test."
+     }
     ]
    },
    {
     "module_title": "Algorithms",
     "lessons": [
-     "Introduction to Algorithms",
-     "Algorithm Efficiency",
-     "Searching and Sorting Algorithms"
+     {
+      "title": "Introduction to Algorithms",
+      "intro": "An algorithm is a precise recipe: a finite sequence of unambiguous steps that takes an input and produces an output. Searching a list and sorting numbers are the two classic first algorithms, and tracing them by hand teaches you to read pseudocode, prove correctness, and \u2014 in the next lesson \u2014 measure speed.",
+      "concepts": [
+       "Algorithm \u2014 a finite, unambiguous sequence of steps with a definite input and output; an algorithm is not a program, but a program implements an algorithm.",
+       "Pseudocode \u2014 an informal, language-free description of an algorithm, detailed enough to implement and to trace by hand.",
+       "Linear search \u2014 scan the list from the first element until you find the target or run out; works on any list, sorted or not.",
+       "Binary search \u2014 on a sorted list, compare the target with the middle element and discard the half that cannot contain it; repeat until found or the interval is empty.",
+       "Correctness \u2014 an algorithm is correct if it gives the right answer for every legal input; tracing and loop invariants are how you argue correctness.",
+       "Sorting \u2014 rearranging a list into increasing order; the next lesson compares how fast different sorting methods are."
+      ],
+      "example": {
+       "q": "Trace linear search for 7 in [3, 1, 7, 9, 2], and binary search for 7 in the sorted list [1, 2, 3, 7, 9, 11, 15]. How many comparisons does each make?",
+       "steps": [
+        "Linear search: compare 3 (no), then 1 (no), then 7 (yes) \u2014 found at position 3 after 3 comparisons. In the worst case it would check all 5 elements.",
+        "Binary search: the list has 7 elements, so the middle (4th) element is 7 \u2014 compare 7 with 7 and stop immediately.",
+        "Binary search found it in 1 comparison because the target happened to sit in the middle; linear search needed 3."
+       ],
+       "a": "Linear search: 3 comparisons. Binary search: 1 comparison."
+      },
+      "practice": [
+       {
+        "q": "Trace linear search for 9 in [4, 9, 2]. How many comparisons?",
+        "a": "Compare 4 (no), then 9 (yes) \u2014 found after 2 comparisons."
+       },
+       {
+        "q": "Trace binary search for 11 in [1, 2, 3, 7, 9, 11, 15]. How many comparisons?",
+        "a": "Middle element (4th) is 7 < 11, so discard the left half and search [9, 11, 15]; its middle is 11 \u2014 found in 2 comparisons."
+       }
+      ],
+      "takeaway": "Linear search scans everything and works anywhere; binary search halves the search space each step but needs a sorted list \u2014 and both are only useful if they are correct on every input."
+     },
+     {
+      "title": "Algorithm Efficiency",
+      "intro": "Two correct algorithms can differ enormously in speed. Big-O notation measures how an algorithm's work grows as the input grows, ignoring constants and small inputs \u2014 because what matters is whether doubling the input doubles the time, squares it, or barely changes it.",
+      "concepts": [
+       "Big-O notation \u2014 f(n) is O(g(n)) if f(n) \u2264 C\u00b7g(n) for some constant C once n is large enough; it is an upper bound on growth, up to constant factors.",
+       "Common classes \u2014 O(1) constant, O(log n) logarithmic, O(n) linear, O(n log n), O(n\u00b2) quadratic, O(2\u207f) exponential; each step up is a different world of feasible input sizes.",
+       "Worst case vs. average case \u2014 worst case is the slowest possible input (linear search missing the target); average case is the expected time over typical inputs.",
+       "Dominant term \u2014 only the fastest-growing term matters asymptotically: 3n\u00b2 + 5n + 2 is O(n\u00b2), because n\u00b2 swamps 5n + 2 for large n.",
+       "Why logs are tiny \u2014 log\u2082(1,000,000) \u2248 20, so a logarithmic algorithm barely notices a million-fold input; an exponential one cannot even handle n = 100.",
+       "Trade-offs \u2014 a faster algorithm may use more memory; efficiency analysis weighs both."
+      ],
+      "example": {
+       "q": "Linear search is O(n) and binary search is O(log n). How many comparisons does each need in the worst case on a list of 1,000,000 items? And how many comparisons does bubble sort make on 1,000 items?",
+       "steps": [
+        "Linear search, worst case: it may scan the whole list \u2014 1,000,000 comparisons.",
+        "Binary search: each comparison halves the list, so after k comparisons the list has shrunk to 1,000,000/2\u1d4f items; it is done when 2\u1d4f \u2248 1,000,000, i.e. k \u2248 20 (since 2\u00b2\u2070 = 1,048,576).",
+        "Bubble sort compares adjacent pairs: about n(n \u2212 1)/2 \u2248 1,000 \u00b7 999/2 \u2248 500,000 comparisons for n = 1,000 \u2014 quadratic growth.",
+        "So on a million items, binary search needs ~20 comparisons while linear search needs up to a million \u2014 that is the power of O(log n)."
+       ],
+       "a": "Linear search: up to 1,000,000 comparisons. Binary search: about 20. Bubble sort on 1,000 items: about 500,000 comparisons."
+      },
+      "practice": [
+       {
+        "q": "What Big-O class is f(n) = 3n\u00b2 + 5n + 2? Justify it in one sentence.",
+        "a": "O(n\u00b2): the n\u00b2 term dominates, so for large n the function grows like a constant multiple of n\u00b2."
+       },
+       {
+        "q": "An O(n\u00b2) algorithm takes 1 second on n = 1,000. Roughly how long will it take on n = 2,000?",
+        "a": "About 4 seconds: doubling n multiplies n\u00b2 work by 2\u00b2 = 4."
+       }
+      ],
+      "takeaway": "Big-O describes growth, not exact time: O(log n) barely grows, O(n) grows proportionally, O(n\u00b2) quadruples when the input doubles, and O(2\u207f) explodes."
+     },
+     {
+      "title": "Searching and Sorting Algorithms",
+      "intro": "Searching and sorting are the two most-used operations in computing, and the choice of algorithm decides whether a program feels instant or hangs. Sorting is the key that unlocks binary search, and the divide-and-conquer idea behind merge sort is one of the most reusable patterns in all of computer science.",
+      "concepts": [
+       "Linear search \u2014 O(n), works on any list, checks each element in turn; average case about n/2 comparisons.",
+       "Binary search \u2014 O(log n), requires a sorted list, halves the interval each step; on a million items it needs about 20 comparisons.",
+       "Bubble sort \u2014 repeatedly swap adjacent out-of-order pairs; O(n\u00b2), simple but slow on large lists.",
+       "Insertion sort \u2014 build the sorted list one element at a time, inserting each new element into its place; O(n\u00b2) worst case but fast on nearly-sorted data.",
+       "Merge sort \u2014 divide and conquer: split the list in half, sort each half recursively, then merge the two sorted halves in linear time; O(n log n) in all cases.",
+       "Stability \u2014 a stable sort keeps equal elements in their original relative order; merge sort is stable, and stability matters when sorting by one key and then another."
+      ],
+      "example": {
+       "q": "Sort [38, 27, 43, 3, 9, 82, 10] with merge sort. Show the split, the sorted halves, and the final merge.",
+       "steps": [
+        "Split the list into [38, 27, 43, 3] and [9, 82, 10].",
+        "Sort each half recursively: [38, 27, 43, 3] becomes [3, 27, 38, 43] and [9, 82, 10] becomes [9, 10, 82].",
+        "Merge the two sorted halves by repeatedly taking the smaller front element: 3, then 9, then 10, then 27, then 38, then 43, then 82.",
+        "Result: [3, 9, 10, 27, 38, 43, 82] \u2014 sorted, in O(n log n) time."
+       ],
+       "a": "Merge sort gives [3, 9, 10, 27, 38, 43, 82]."
+      },
+      "practice": [
+       {
+        "q": "Trace bubble sort on [5, 2, 9, 1] until sorted. How many passes does it take?",
+        "a": "Pass 1: [2, 5, 1, 9] (swaps 5\u21942, 5\u21941). Pass 2: [2, 1, 5, 9] (swap 5\u21941). Pass 3: [1, 2, 5, 9] (swap 2\u21941). Sorted after 3 passes."
+       },
+       {
+        "q": "Why can binary search be used after merge sort but not after a list is left unsorted? Compare the costs on 1,000,000 items.",
+        "a": "Binary search needs a sorted list; merge sort provides one in O(n log n) time. After that, each search costs ~20 comparisons instead of ~500,000 on average for linear search \u2014 so sorting once pays for itself after a few searches."
+       }
+      ],
+      "takeaway": "Sort once with an O(n log n) method like merge sort, then search in O(log n) with binary search \u2014 the combination beats scanning every time."
+     }
     ]
    }
   ],
@@ -4235,7 +4742,7 @@
    "project": false
   },
   "mastery_rubric": "To pass, students must demonstrate a clear understanding of logical reasoning, set theory, and basic proof techniques. Proficiency in combinatorial counting, fundamental graph theory concepts, and algorithmic analysis is required. Final course grade must be 70% or higher, with at least 60% on the final exam.",
-  "source": "MathUniversity (full course, built)"
+  "source": "MathUniversity written lessons (imported 2026-12-08)"
  },
  "MATH110": {
   "modules": [
