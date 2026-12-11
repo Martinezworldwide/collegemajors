@@ -14966,41 +14966,641 @@
    {
     "module_title": "Electric Charge and Fields",
     "lessons": [
-     "Electric Charge and Coulomb's Law",
-     "The Electric Field",
-     "Gauss's Law",
-     "Electric Potential and Potential Energy",
-     "Capacitors and Dielectrics"
+     {
+      "title": "Electric Charge and Coulomb's Law",
+      "intro": "Electric charge is the property that makes matter attract or repel electrically. There are two signs, positive and negative; like charges repel, opposite charges attract, and charge is conserved \u2014 it moves, it does not appear from nothing. Coulomb's law quantifies the force between two point charges: it grows with the product of the charges and falls with the square of the distance, the same inverse-square pattern as gravity but enormously stronger and able to repel.",
+      "concepts": [
+       "Charge quantization \u2014 charge comes in multiples of the elementary charge e = 1.602\u00d710\u207b\u00b9\u2079 C. A proton carries +e, an electron \u2212e. Macroscopic charges are huge counts of these.",
+       "Conservation of charge \u2014 in any process the total charge is constant. Rubbing a balloon on hair separates charge; it does not create it.",
+       "Conductors and insulators \u2014 in conductors (metals) some electrons move freely through the material; in insulators charges stay near where they were put. Semiconductors sit in between and make electronics possible.",
+       "Coulomb's law \u2014 F = k|q\u2081q\u2082|/r\u00b2, with k = 8.99\u00d710\u2079 N\u00b7m\u00b2/C\u00b2. The force acts along the line joining the charges: attractive for opposite signs, repulsive for like signs.",
+       "Superposition \u2014 the force from several charges is the vector sum of the pairwise Coulomb forces. Draw the vectors; do not just add magnitudes."
+      ],
+      "example": {
+       "q": "Two point charges, +3.0 \u00b5C and \u22125.0 \u00b5C, sit 0.20 m apart. Find the magnitude and direction of the force on each.",
+       "steps": [
+        "Magnitudes: |q\u2081q\u2082| = (3.0\u00d710\u207b\u2076)(5.0\u00d710\u207b\u2076) = 1.5\u00d710\u207b\u00b9\u00b9 C\u00b2. r\u00b2 = 0.040 m\u00b2.",
+        "F = k|q\u2081q\u2082|/r\u00b2 = (8.99\u00d710\u2079)(1.5\u00d710\u207b\u00b9\u00b9)/0.040 \u2248 3.4 N.",
+        "Signs are opposite, so the force is attractive: each charge is pulled toward the other with 3.4 N.",
+        "Newton's third law holds \u2014 equal magnitudes, opposite directions \u2014 even though the charges differ in size."
+       ]
+      },
+      "practice": [
+       {
+        "q": "If the separation in the example doubles to 0.40 m, what is the new force?",
+        "a": "Inverse-square: doubling r quarters F, so about 0.84 N, still attractive."
+       },
+       {
+        "q": "A neutral metal sphere loses 2.0\u00d710\u00b9\u00b2 electrons. What is its net charge?",
+        "a": "Losing negative charge leaves it positive: Q = (2.0\u00d710\u00b9\u00b2)(1.602\u00d710\u207b\u00b9\u2079 C) \u2248 +3.2\u00d710\u207b\u2077 C = +0.32 \u00b5C."
+       }
+      ],
+      "takeaway": "Charge is quantized and conserved, and Coulomb's inverse-square law plus vector superposition gives every electrostatic force."
+     },
+     {
+      "title": "The Electric Field",
+      "intro": "The electric field is how a charge influences the space around it. Instead of saying two charges act on each other at a distance, we say a source charge creates a field E at every point, and any other charge placed there feels F = qE. The field exists whether or not a test charge is present to feel it \u2014 that shift in viewpoint is what later makes electromagnetic waves possible.",
+      "concepts": [
+       "Definition \u2014 E = F/q\u2080, the force per unit positive test charge, in newtons per coulomb (equivalently volts per meter). E is a vector pointing the way a positive charge would be pushed.",
+       "Point-charge field \u2014 E = k|q|/r\u00b2, directed away from a positive source and toward a negative source.",
+       "Superposition of fields \u2014 total E is the vector sum of the fields from each source. Fields add; that is why interference and shielding work the way they do.",
+       "Field lines \u2014 a map of E: lines start on positive charge, end on negative, never cross, and their density shows field strength. Tangents give direction.",
+       "Dipoles \u2014 a separated +q/\u2212q pair. Far away its field falls as 1/r\u00b3, faster than a single charge, because the two fields nearly cancel. Water molecules are dipoles, which is why water dissolves salts."
+      ],
+      "example": {
+       "q": "A +2.0 \u00b5C charge sits at the origin. Find E at a point 0.30 m to its right, and the force on a \u22124.0 \u00b5C charge placed there.",
+       "steps": [
+        "E = kq/r\u00b2 = (8.99\u00d710\u2079)(2.0\u00d710\u207b\u2076)/(0.30)\u00b2 \u2248 2.0\u00d710\u2075 N/C.",
+        "Source is positive, so E points away from it: to the right at this point.",
+        "Force on the test charge: F = qE = (\u22124.0\u00d710\u207b\u2076)(2.0\u00d710\u2075) = \u22120.80 N; the minus sign means opposite to E, i.e. to the left, toward the source.",
+        "Check with Coulomb directly: F = k(2.0\u00d710\u207b\u2076)(4.0\u00d710\u207b\u2076)/0.09 \u2248 0.80 N attractive. Same answer, as it must be."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Two equal positive charges sit side by side. Where (other than infinity) is E = 0?",
+        "a": "At the midpoint between them \u2014 the two fields there are equal in magnitude and opposite in direction, so they cancel."
+       },
+       {
+        "q": "An electron sits in a uniform field of 500 N/C pointing east. What force acts on it, and which way does it accelerate?",
+        "a": "F = qE with q = \u2212e: magnitude (1.602\u00d710\u207b\u00b9\u2079)(500) \u2248 8.0\u00d710\u207b\u00b9\u2077 N, directed west \u2014 opposite the field, because the electron is negative."
+       }
+      ],
+      "takeaway": "E = F/q turns action-at-a-distance into a field filling space; sources create E, charges respond to it with F = qE."
+     },
+     {
+      "title": "Gauss's Law",
+      "intro": "Gauss's law relates the electric flux through a closed surface to the charge enclosed inside it: \u03a6 = Q_enc/\u03b5\u2080. It is always true, but it becomes a calculating tool when symmetry lets you predict the field's pattern \u2014 spheres, cylinders, and planes. It also delivers a striking result for free: the field inside a conductor in electrostatic equilibrium is zero, which is why a metal cage shields its interior.",
+      "concepts": [
+       "Electric flux \u2014 \u03a6 = \u222e E\u00b7dA, a measure of how much field passes through a surface. Outward flux is positive; field entering counts negative.",
+       "Gauss's law \u2014 \u03a6_total = Q_enc/\u03b5\u2080, where \u03b5\u2080 = 8.85\u00d710\u207b\u00b9\u00b2 C\u00b2/(N\u00b7m\u00b2). Only enclosed charge counts; outside charges contribute zero net flux.",
+       "Choosing a Gaussian surface \u2014 pick a closed surface matching the symmetry so E is constant in magnitude and parallel (or perpendicular) to dA everywhere: sphere for point/spherical charge, cylinder for a line, pillbox for a plane.",
+       "Classic results \u2014 outside a uniformly charged sphere E looks like a point charge at the center; inside a uniformly charged spherical shell E = 0; near an infinite plane E = \u03c3/2\u03b5\u2080, independent of distance; near a conductor surface E = \u03c3/\u03b5\u2080.",
+       "Conductors in equilibrium \u2014 E = 0 inside the material, excess charge sits on the surface, and E just outside is perpendicular to the surface. A hollow conductor shields its cavity (Faraday cage)."
+      ],
+      "example": {
+       "q": "A uniformly charged solid sphere of radius R = 0.10 m carries total charge Q = 4.0 \u00b5C. Find E at r = 0.20 m and at r = 0.050 m from the center.",
+       "steps": [
+        "Outside (r > R): Gaussian sphere encloses all Q, so E = kQ/r\u00b2 = (8.99\u00d710\u2079)(4.0\u00d710\u207b\u2076)/(0.20)\u00b2 \u2248 9.0\u00d710\u2075 N/C, radially outward \u2014 as if all charge were at the center.",
+        "Inside a uniformly charged solid sphere, enclosed charge scales with volume: Q_enc = Q(r/R)\u00b3 = 4.0 \u00b5C \u00d7 (0.5)\u00b3 = 0.50 \u00b5C.",
+        "E = kQ_enc/r\u00b2 = (8.99\u00d710\u2079)(0.50\u00d710\u207b\u2076)/(0.050)\u00b2 \u2248 1.8\u00d710\u2076 N/C. Equivalently E grows linearly with r inside: E = kQr/R\u00b3.",
+        "Note the contrast with a spherical shell, where E inside is exactly zero because no charge is enclosed."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A closed surface encloses +5 \u00b5C and \u22125 \u00b5C, with a +10 \u00b5C charge outside nearby. What is the total flux through the surface?",
+        "a": "Q_enc = 0, so \u03a6 = 0. The outside charge pushes flux in one side and out the other; net zero. E on the surface is not zero \u2014 only the net flux is."
+       },
+       {
+        "q": "Why is it safe (electrostatically) inside a metal car body during a lightning strike, assuming no contact with outside conductors?",
+        "a": "The conducting shell carries the charge on its outer surface and E inside the conducting material/cavity is zero in equilibrium, so the interior is shielded \u2014 a Faraday cage."
+       }
+      ],
+      "takeaway": "Flux through a closed surface counts enclosed charge; with symmetry, Gauss's law turns hard field integrals into algebra."
+     },
+     {
+      "title": "Electric Potential and Potential Energy",
+      "intro": "Electric potential is potential energy per unit charge, measured in volts. It is a scalar, which makes it far easier to compute than the field: potentials from many charges simply add as numbers, no vector components. Every battery, circuit, and nerve impulse in this course is really a story about potential differences driving charge from high V to low V (for positive charge; electrons go the other way).",
+      "concepts": [
+       "Potential energy \u2014 U = kq\u2081q\u2082/r for a pair of point charges (zero at infinity). Like signs: U > 0, you did work pushing them together. Opposite signs: U < 0, the system is bound.",
+       "Electric potential \u2014 V = U/q, in volts (1 V = 1 J/C). For a point charge, V = kq/r. V is a scalar; add contributions algebraically.",
+       "Potential difference and work \u2014 moving charge q from A to B: \u0394U = q\u0394V = q(V_B \u2212 V_A). A charge released from rest gains kinetic energy K = \u2212q\u0394V as it falls to lower U.",
+       "Equipotential surfaces \u2014 surfaces of constant V. E is always perpendicular to them and points from high V toward low V; no work is done moving along an equipotential. For a point charge they are concentric spheres.",
+       "Field from potential \u2014 E is (minus) the gradient of V: in one dimension E_x = \u2212dV/dx. Where V changes rapidly with position, E is strong. Inside a conductor V is constant, consistent with E = 0."
+      ],
+      "example": {
+       "q": "An electron starts from rest at a point where V = 0 and is accelerated to a point where V = +100 V. How fast is it moving?",
+       "steps": [
+        "\u0394V = +100 V, but the electron's charge is q = \u2212e, so \u0394U = q\u0394V = \u2212100 eV: potential energy decreases by 100 electron-volts.",
+        "Energy conservation: K_final = 100 eV = 100 \u00d7 1.602\u00d710\u207b\u00b9\u2079 J = 1.602\u00d710\u207b\u00b9\u2077 J.",
+        "K = \u00bdmv\u00b2 with m = 9.11\u00d710\u207b\u00b3\u00b9 kg gives v = \u221a(2K/m) = \u221a(2\u00d71.602\u00d710\u207b\u00b9\u2077 / 9.11\u00d710\u207b\u00b3\u00b9) \u2248 5.9\u00d710\u2076 m/s.",
+        "This is exactly how electron guns in old TVs and oscilloscopes worked: a voltage sets the speed."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Two +1.0 \u00b5C charges are 0.10 m apart. What is the system's potential energy, and the potential midway between them?",
+        "a": "U = kq\u00b2/r = (8.99\u00d710\u2079)(1.0\u00d710\u207b\u00b9\u00b2)/0.10 \u2248 0.090 J. Midway, V = 2kq/(0.050) \u2248 3.6\u00d710\u2075 V \u2014 potentials add as scalars even though the fields cancel there."
+       },
+       {
+        "q": "A proton moves from V = 200 V to V = 50 V. Does it gain or lose kinetic energy, and by how much?",
+        "a": "\u0394U = q\u0394V = (+e)(\u2212150 V) = \u2212150 eV, so it gains 150 eV of kinetic energy falling to lower potential."
+       }
+      ],
+      "takeaway": "Potential V is energy per charge \u2014 a scalar that adds easily, with E pointing downhill in V and charges trading q\u0394V for kinetic energy."
+     },
+     {
+      "title": "Capacitors and Dielectrics",
+      "intro": "A capacitor stores separated charge \u2014 and therefore energy \u2014 on two conductors facing each other. Its capacitance C = Q/V says how much charge it holds per volt applied. Capacitors smooth power supplies, time circuits, store flash energy in cameras, and form the basis of touchscreens and computer memory. Sliding an insulating dielectric between the plates raises capacitance, a fact every capacitor design exploits.",
+      "concepts": [
+       "Capacitance \u2014 C = Q/V, in farads (1 F = 1 C/V). Q is the magnitude of charge on either plate; V is the potential difference between plates. C depends on geometry and materials, not on Q or V.",
+       "Parallel-plate capacitor \u2014 C = \u03b5\u2080A/d: bigger area or smaller gap means more capacitance. The field between ideal plates is uniform, E = \u03c3/\u03b5\u2080 = V/d.",
+       "Stored energy \u2014 U = \u00bdQV = \u00bdCV\u00b2 = Q\u00b2/2C. The \u00bd appears because voltage rises as the capacitor charges; average voltage during charging is V/2.",
+       "Combinations \u2014 capacitors in parallel add: C_eq = C\u2081 + C\u2082 (same V). In series they combine like parallel resistors: 1/C_eq = 1/C\u2081 + 1/C\u2082 (same Q), giving less than the smallest.",
+       "Dielectrics \u2014 an insulator with dielectric constant \u03ba > 1 multiplies capacitance by \u03ba (C = \u03ba\u03b5\u2080A/d), because its molecules polarize and partially cancel the field, letting more charge fit at the same voltage. Dielectrics also raise the breakdown voltage."
+      ],
+      "example": {
+       "q": "A parallel-plate capacitor has plate area A = 0.020 m\u00b2, separation d = 1.0 mm, and is charged to 12 V. Find C, Q, and stored energy (air between plates).",
+       "steps": [
+        "C = \u03b5\u2080A/d = (8.85\u00d710\u207b\u00b9\u00b2)(0.020)/(0.0010) \u2248 1.77\u00d710\u207b\u00b9\u2070 F = 177 pF.",
+        "Q = CV = (1.77\u00d710\u207b\u00b9\u2070)(12) \u2248 2.1\u00d710\u207b\u2079 C = 2.1 nC on each plate (opposite signs).",
+        "U = \u00bdCV\u00b2 = \u00bd(1.77\u00d710\u207b\u00b9\u2070)(144) \u2248 1.3\u00d710\u207b\u2078 J \u2014 tiny; real energy-storage capacitors use huge effective area (rolled foil) and thin dielectrics.",
+        "If a dielectric with \u03ba = 5 fills the gap while connected to the 12 V source, C and Q grow 5\u00d7 and U grows 5\u00d7; if disconnected first (Q fixed), V and U would instead fall by 5\u00d7."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A 4 \u00b5F and a 6 \u00b5F capacitor are connected in series across 10 V. Find C_eq and the charge on each.",
+        "a": "1/C_eq = 1/4 + 1/6 = 5/12, so C_eq = 2.4 \u00b5F. Series capacitors carry equal charge: Q = C_eq V = 24 \u00b5C on each (voltages 6 V and 4 V, summing to 10 V)."
+       },
+       {
+        "q": "Why does inserting a dielectric into an isolated (disconnected) charged capacitor lower its voltage?",
+        "a": "Q is trapped and fixed; the dielectric raises C, and V = Q/C must fall. The field does work pulling the dielectric in, paid from stored energy."
+       }
+      ],
+      "takeaway": "C = Q/V is set by geometry and dielectric; energy \u00bdCV\u00b2 is stored in the field between the plates."
+     }
     ]
    },
    {
     "module_title": "Circuits",
     "lessons": [
-     "Current, Resistance and Ohm's Law",
-     "Series and Parallel Circuits",
-     "Kirchhoff's Rules",
-     "RC Circuits and Time Constants",
-     "Household Wiring and Electrical Safety"
+     {
+      "title": "Current, Resistance and Ohm's Law",
+      "intro": "Electric current is charge in motion: I = \u0394Q/\u0394t, measured in amperes. In metals the moving charges are electrons drifting slowly \u2014 millimeters per second \u2014 even though the electrical signal races through the wire near light speed. Resistance measures how hard it is to push that current, and Ohm's law, V = IR, ties the three quantities together for a huge class of materials.",
+      "concepts": [
+       "Current \u2014 I = dQ/dt, in amperes (1 A = 1 C/s). Conventional current direction is the direction positive charge would move; electrons drift opposite to it.",
+       "Drift velocity \u2014 I = nAqv_d. With typical copper numbers v_d is ~10\u207b\u2074 m/s: the electrons crawl, but the field that pushes them is established almost instantly, so the lamp lights immediately.",
+       "Resistance and resistivity \u2014 R = \u03c1L/A: longer or thinner wires resist more; \u03c1 is a material property (copper \u2248 1.7\u00d710\u207b\u2078 \u03a9\u00b7m). R is in ohms (\u03a9 = V/A).",
+       "Ohm's law \u2014 V = IR for ohmic materials at fixed temperature. It is an empirical relation, not a law of nature: diodes and filaments (whose \u03c1 changes with temperature) are non-ohmic.",
+       "Electrical power \u2014 P = IV = I\u00b2R = V\u00b2/R, in watts. In a resistor this becomes heat (Joule heating); it is why wires warm and why power lines use high voltage and low current."
+      ],
+      "example": {
+       "q": "A copper wire (\u03c1 = 1.7\u00d710\u207b\u2078 \u03a9\u00b7m) is 10 m long with cross-sectional area 1.0 mm\u00b2. Find its resistance, and the power dissipated when 5.0 A flows through it.",
+       "steps": [
+        "A = 1.0 mm\u00b2 = 1.0\u00d710\u207b\u2076 m\u00b2. R = \u03c1L/A = (1.7\u00d710\u207b\u2078)(10)/(1.0\u00d710\u207b\u2076) = 0.17 \u03a9.",
+        "Voltage drop along the wire: V = IR = (5.0)(0.17) = 0.85 V.",
+        "Power: P = I\u00b2R = (25)(0.17) \u2248 4.3 W turned into heat in the wire.",
+        "That heat is why long extension cords warm up and why doubling wire thickness (4\u00d7 area) cuts heating fourfold at the same current."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A 12 V battery drives current through a 4.0 \u03a9 resistor. Find I and P.",
+        "a": "I = V/R = 3.0 A. P = IV = 36 W (equivalently I\u00b2R = 9\u00d74 = 36 W)."
+       },
+       {
+        "q": "A wire's length is doubled and its diameter is doubled. How does its resistance change?",
+        "a": "Length \u00d72 doubles R; diameter \u00d72 makes area \u00d74, quartering R. Net: R halves."
+       }
+      ],
+      "takeaway": "Current is charge flow, resistance is geometry times resistivity, and V = IR with P = IV runs every circuit calculation."
+     },
+     {
+      "title": "Series and Parallel Circuits",
+      "intro": "Resistors combine in two basic ways. In series they share the same current and their resistances add; in parallel they share the same voltage and their reciprocals add. Nearly every circuit \u2014 from house wiring to a phone's power rails \u2014 is built from these two patterns, and recognizing which pattern you are looking at is most of circuit analysis.",
+      "concepts": [
+       "Series \u2014 one path, same current through every element, voltages add: R_eq = R\u2081 + R\u2082 + \u2026. Removing one element breaks the whole chain (old Christmas lights).",
+       "Parallel \u2014 each element connects across the same two nodes, same voltage, currents add: 1/R_eq = 1/R\u2081 + 1/R\u2082 + \u2026. R_eq is always smaller than the smallest branch; adding a branch always lowers total resistance.",
+       "Voltage divider \u2014 in series, voltage splits in proportion to resistance: V\u2081 = V_total \u00d7 R\u2081/(R\u2081+R\u2082). The basis of volume knobs and sensor readouts.",
+       "Current divider \u2014 in parallel, current splits in inverse proportion: the smaller resistor takes the larger share.",
+       "Shorts and opens \u2014 a short (R \u2248 0) in parallel hogs essentially all current and can trip breakers or melt wires; an open (R = \u221e) in series stops all current. Real batteries also have internal resistance in series with their emf."
+      ],
+      "example": {
+       "q": "A 6 \u03a9 and a 3 \u03a9 resistor are in parallel across a 12 V battery. Find R_eq, total current, and each branch current. Then find the current if they are instead in series.",
+       "steps": [
+        "Parallel: 1/R_eq = 1/6 + 1/3 = 1/2, so R_eq = 2 \u03a9.",
+        "Total current from battery: I = V/R_eq = 12/2 = 6 A.",
+        "Branch currents: through 6 \u03a9, I = 12/6 = 2 A; through 3 \u03a9, I = 12/3 = 4 A. Sum = 6 A \u2713, and the smaller resistor takes more.",
+        "Series instead: R_eq = 9 \u03a9, I = 12/9 \u2248 1.3 A through both, with drops of 8 V and 4 V summing to 12 V."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Three 12 \u03a9 resistors are in parallel. What is R_eq?",
+        "a": "1/R_eq = 3/12 = 1/4, so R_eq = 4 \u03a9. For n equal resistors in parallel, R_eq = R/n."
+       },
+       {
+        "q": "Why are household outlets wired in parallel rather than series?",
+        "a": "Parallel gives every appliance the full line voltage (120 V) and lets each be switched independently; in series the voltage would split unpredictably and one unplugged device would kill the rest."
+       }
+      ],
+      "takeaway": "Series adds resistance and splits voltage; parallel adds paths, splits current, and always lowers total resistance."
+     },
+     {
+      "title": "Kirchhoff's Rules",
+      "intro": "Kirchhoff's rules handle circuits too tangled for series/parallel shortcuts \u2014 multiple batteries, bridges, networks. They are really two conservation laws in disguise: charge conservation at a junction, and energy conservation around a loop. Master the bookkeeping (signs!) and any DC circuit becomes a system of linear equations.",
+      "concepts": [
+       "Junction rule \u2014 the sum of currents entering a junction equals the sum leaving: \u03a3I_in = \u03a3I_out. This is charge conservation; charge does not pile up at a node.",
+       "Loop rule \u2014 around any closed loop, the algebraic sum of potential changes is zero: \u03a3\u0394V = 0. This is energy conservation for a charge making a round trip.",
+       "Sign conventions \u2014 traversing a resistor with the current: \u0394V = \u2212IR; against the current: +IR. Traversing a battery from \u2212 to +: +emf; from + to \u2212: \u2212emf.",
+       "Setting up \u2014 assign a direction to each unknown branch current (a wrong guess just yields a negative answer), write junction equations, then enough independent loop equations to match the unknowns.",
+       "Multiloop reality \u2014 batteries in parallel, charging circuits, and bridge networks all yield to this method. The same two rules, generalized, underlie all of circuit theory including AC analysis."
+      ],
+      "example": {
+       "q": "A single loop contains a 12 V battery, a 4 \u03a9 resistor, a 6 V battery opposing it (its + terminal facing the 12 V battery's + through the loop), and a 2 \u03a9 resistor, all in series. Find the current.",
+       "steps": [
+        "Assume current I flows clockwise, in the direction the 12 V battery pushes. Traverse the loop clockwise starting at the 12 V battery.",
+        "Battery \u2212 to +: +12 V. Resistor with current: \u22124I. Opposing battery + to \u2212: \u22126 V. Resistor: \u22122I. Sum = 0.",
+        "12 \u2212 4I \u2212 6 \u2212 2I = 0 \u2192 6 = 6I \u2192 I = 1.0 A clockwise.",
+        "The 6 V battery is being charged by the stronger source \u2014 this is exactly what happens when you jump-start or charge a battery, and why charging current must be limited."
+       ]
+      },
+      "practice": [
+       {
+        "q": "At a junction, currents of 3 A and 5 A flow in, and 2 A flows out through one branch. What flows through the remaining branch, and which way?",
+        "a": "In = out: 3 + 5 = 2 + I, so I = 6 A flowing out."
+       },
+       {
+        "q": "You solve a circuit and get I\u2082 = \u22120.5 A for a branch. What does the negative sign mean?",
+        "a": "The actual current is 0.5 A opposite to the direction you assumed. The magnitude and all other results stand; just flip that arrow."
+       }
+      ],
+      "takeaway": "Junction rule = charge conservation, loop rule = energy conservation; careful signs turn any DC network into solvable equations."
+     },
+     {
+      "title": "RC Circuits and Time Constants",
+      "intro": "A resistor and capacitor together do not switch instantly \u2014 they charge and discharge exponentially with time constant \u03c4 = RC. After one \u03c4 the capacitor reaches about 63% of its final charge; after about 5\u03c4 it is effectively done. RC timing runs windshield wipers, camera flashes, heart pacemakers, and the smoothing stage of every power supply.",
+      "concepts": [
+       "Charging \u2014 q(t) = Q_max(1 \u2212 e^(\u2212t/RC)) and i(t) = (emf/R)e^(\u2212t/RC): current starts at maximum (capacitor acts like a wire) and decays as the capacitor fills (eventually acting like an open switch).",
+       "Discharging \u2014 q(t) = Q\u2080e^(\u2212t/RC), with current decaying the same way. The capacitor becomes the source, driving current through R until empty.",
+       "Time constant \u2014 \u03c4 = RC, in seconds (\u03a9\u00b7F = s). It sets the pace: bigger R throttles the flow, bigger C needs more charge. ~63% in 1\u03c4, ~95% in 3\u03c4, ~99% in 5\u03c4.",
+       "Energy bookkeeping \u2014 charging from a battery, the battery supplies Q\u00b7emf = C\u00b7emf\u00b2, but the capacitor stores only \u00bdC\u00b7emf\u00b2; the other half is always lost as heat in the resistor, whatever R is. Smaller R just loses it faster.",
+       "Where it matters \u2014 RC filters separate signals by frequency (audio crossovers, noise filtering), and \u03c4 sets delays in timers and the rise time of digital signals."
+      ],
+      "example": {
+       "q": "A 10 \u00b5F capacitor charges through a 100 k\u03a9 resistor from a 9 V battery. Find \u03c4, the initial current, and the capacitor voltage after 2.0 s.",
+       "steps": [
+        "\u03c4 = RC = (1.0\u00d710\u2075 \u03a9)(1.0\u00d710\u207b\u2075 F) = 1.0 s.",
+        "Initial current (capacitor uncharged, all 9 V across R): I\u2080 = emf/R = 9/1.0\u00d710\u2075 = 9.0\u00d710\u207b\u2075 A = 90 \u00b5A.",
+        "V_C(t) = emf(1 \u2212 e^(\u2212t/\u03c4)) = 9(1 \u2212 e^(\u22122)) = 9(1 \u2212 0.135) \u2248 7.8 V after 2\u03c4.",
+        "Final charge will be Q_max = C\u00b7emf = 90 \u00b5C, approached but never quite reached \u2014 the exponential tail is why '5\u03c4 = done' is the practical rule."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A capacitor discharges with \u03c4 = 0.50 s. What fraction of its initial charge remains after 1.5 s?",
+        "a": "e^(\u2212t/\u03c4) = e^(\u22123) \u2248 0.050, so about 5% remains."
+       },
+       {
+        "q": "You need a flash unit to recharge in about 2 s (roughly 5\u03c4) with a 1000 \u00b5F capacitor. About what charging resistance gives that?",
+        "a": "\u03c4 \u2248 0.4 s, so R = \u03c4/C = 0.4/(1.0\u00d710\u207b\u00b3) = 400 \u03a9. (Real flashes use cleverer circuits to charge faster without wasting as much energy.)"
+       }
+      ],
+      "takeaway": "RC circuits relax exponentially with \u03c4 = RC \u2014 63% per time constant \u2014 governing everything from filters to flashes."
+     },
+     {
+      "title": "Household Wiring and Electrical Safety",
+      "intro": "Household electricity is engineered around one fact: current through the body is dangerous at surprisingly small values \u2014 around 10 mA you may not be able to let go, and 100 mA through the chest can be fatal. Wiring practice (parallel outlets, breakers, grounding, GFCI protection) exists to deliver 120/240 V conveniently while making sure fault current goes somewhere other than through you.",
+      "concepts": [
+       "Parallel distribution \u2014 outlets and lights are in parallel across 120 V (in North America), each drawing its own current; total current is the sum, which is what breakers monitor.",
+       "Breakers and fuses \u2014 a 15 A or 20 A breaker opens the circuit when current exceeds its rating, protecting wires from overheating. It protects the wiring, not primarily you: 15 A is far above lethal body current.",
+       "Grounding \u2014 the third prong connects appliance metal cases to earth. If a live wire touches the case, fault current rushes through the low-resistance ground path and trips the breaker instead of waiting for a person to complete the circuit.",
+       "GFCI protection \u2014 ground-fault circuit interrupters compare current out vs current back and trip in milliseconds on a mismatch of ~5 mA, the signature of current leaking through a person or water. Required near sinks and outdoors.",
+       "Why birds survive power lines \u2014 shock requires a potential difference across the body and a complete path. Standing on one wire, both feet are at nearly the same potential, so almost no current flows through the bird. Touching a second wire or the ground is the killer."
+      ],
+      "example": {
+       "q": "A kitchen circuit (120 V, 20 A breaker) runs a 1500 W microwave and a 1000 W toaster oven. Can a 1200 W coffee maker join them?",
+       "steps": [
+        "Currents: microwave 1500/120 = 12.5 A; toaster oven 1000/120 \u2248 8.3 A. Together already \u2248 20.8 A \u2014 over the 20 A rating.",
+        "Even the two together may trip the breaker after a short time; adding the coffee maker (\u224810 A) guarantees it.",
+        "The breaker tripping is the system working: without it, ~31 A in wiring rated for 20 A would heat the conductors (P = I\u00b2R) toward insulation failure and fire.",
+        "Solution: move appliances to different circuits \u2014 which is why kitchens are wired with multiple circuits."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Wet skin can drop body resistance to about 1000 \u03a9. What current would 120 V drive through that path, and why is it dangerous?",
+        "a": "I = V/R = 120/1000 = 0.12 A = 120 mA \u2014 well into the range that can cause ventricular fibrillation if it crosses the chest. Dry skin (~100 k\u03a9) would limit it to ~1.2 mA, a tingle."
+       },
+       {
+        "q": "A metal-cased drill's live wire touches its case. Compare what happens with and without a ground wire.",
+        "a": "With ground: large fault current flows through the ground wire and trips the breaker immediately; the case stays near earth potential. Without ground: the case sits at 120 V silently until a person touching it (and something grounded) becomes the path."
+       }
+      ],
+      "takeaway": "Parallel wiring delivers full voltage to each load; breakers guard wires from fire, grounding and GFCIs guard people from fault current."
+     }
     ]
    },
    {
     "module_title": "Magnetism",
     "lessons": [
-     "Magnetic Forces on Moving Charges",
-     "The Magnetic Field of a Current",
-     "Ampere's Law and Solenoids",
-     "Electromagnetic Induction and Faraday's Law",
-     "Generators, Motors and Transformers"
+     {
+      "title": "Magnetic Forces on Moving Charges",
+      "intro": "A magnetic field exerts a force only on moving charges, and that force is always perpendicular to both the velocity and the field: F = qv \u00d7 B. Because the force is perpendicular to motion, it bends paths into circles without changing speed \u2014 the principle behind mass spectrometers, cyclotrons, auroras, and the motors and generators of the next lessons. A current-carrying wire feels the same force collectively: F = IL \u00d7 B.",
+      "concepts": [
+       "Lorentz force (magnetic part) \u2014 F = qvB sin\u03b8, direction given by the right-hand rule for positive charges (reverse for electrons). \u03b8 is the angle between v and B; parallel motion feels no force.",
+       "Units \u2014 the tesla: 1 T = 1 N/(A\u00b7m). Earth's field is about 5\u00d710\u207b\u2075 T; a fridge magnet ~0.01 T; an MRI scanner 1.5\u20133 T.",
+       "Circular motion \u2014 a charge moving perpendicular to uniform B travels in a circle of radius r = mv/(|q|B), with period T = 2\u03c0m/(|q|B) independent of speed. Faster means a bigger circle, not a quicker lap.",
+       "Helical motion \u2014 velocity components parallel to B are unaffected while perpendicular components circle, so charges spiral along field lines \u2014 how Earth's field traps radiation belts and funnels aurora particles to the poles.",
+       "Force on a wire \u2014 F = ILB sin\u03b8 for a straight wire of length L carrying current I. This is the working force inside electric motors and loudspeakers; torque on a current loop is \u03c4 = NIAB sin\u03b8."
+      ],
+      "example": {
+       "q": "A proton (m = 1.67\u00d710\u207b\u00b2\u2077 kg, q = +e) moves at 2.0\u00d710\u2076 m/s perpendicular to a uniform 0.50 T field. Find the force magnitude and the radius of its circular path.",
+       "steps": [
+        "F = qvB = (1.602\u00d710\u207b\u00b9\u2079)(2.0\u00d710\u2076)(0.50) \u2248 1.6\u00d710\u207b\u00b9\u00b3 N, always perpendicular to v.",
+        "This force supplies centripetal acceleration: qvB = mv\u00b2/r, so r = mv/(qB).",
+        "r = (1.67\u00d710\u207b\u00b2\u2077)(2.0\u00d710\u2076)/[(1.602\u00d710\u207b\u00b9\u2079)(0.50)] \u2248 0.042 m \u2248 4.2 cm.",
+        "Speed stays 2.0\u00d710\u2076 m/s the whole time \u2014 the magnetic force does no work, it only steers."
+       ]
+      },
+      "practice": [
+       {
+        "q": "An electron and a proton enter the same magnetic field with the same speed, perpendicular to B. Compare their path radii and rotation directions.",
+        "a": "r = mv/(|q|B): same |q| and v, but the proton is ~1836\u00d7 more massive, so its radius is ~1836\u00d7 larger. They curve in opposite directions because their charges have opposite signs."
+       },
+       {
+        "q": "A 0.50 m wire carrying 3.0 A sits perpendicular to a 0.20 T field. What force acts on it?",
+        "a": "F = ILB = (3.0)(0.50)(0.20) = 0.30 N, perpendicular to both wire and field (right-hand rule)."
+       }
+      ],
+      "takeaway": "Magnetic forces steer moving charges sideways \u2014 F = qvB sin\u03b8 \u2014 bending them into circles without changing their speed."
+     },
+     {
+      "title": "The Magnetic Field of a Current",
+      "intro": "Currents create magnetic fields \u2014 the discovery (\u00d8rsted, 1820) that unified electricity and magnetism. Around a long straight wire the field circles the wire, weakening as 1/r. Loops and coils concentrate that field, and stacking many turns into a solenoid produces a strong, uniform field that acts like a bar magnet you can switch off.",
+      "concepts": [
+       "Right-hand rule \u2014 point your thumb along the current; your fingers curl in the direction of B around the wire. Field lines are concentric circles, with no beginning or end.",
+       "Long straight wire \u2014 B = \u03bc\u2080I/(2\u03c0r), where \u03bc\u2080 = 4\u03c0\u00d710\u207b\u2077 T\u00b7m/A. Note the 1/r falloff \u2014 slower than a point charge's 1/r\u00b2, because the source is a line.",
+       "Loop center \u2014 a circular loop of radius R carrying I produces B = \u03bc\u2080I/(2R) at its center, directed along the axis (right-hand rule: curl fingers with current, thumb gives B). N turns multiply by N.",
+       "Solenoid \u2014 a tightly wound coil: inside, B = \u03bc\u2080nI (n = turns per meter), nearly uniform and parallel to the axis; outside, the field is weak. It is an electromagnet whose strength you dial with current.",
+       "Forces between wires \u2014 parallel currents attract, antiparallel currents repel, with force per length F/L = \u03bc\u2080I\u2081I\u2082/(2\u03c0r). This force once defined the ampere."
+      ],
+      "example": {
+       "q": "A long wire carries 10 A. Find B at a distance of 2.0 cm from the wire, and compare with Earth's field (~5\u00d710\u207b\u2075 T).",
+       "steps": [
+        "B = \u03bc\u2080I/(2\u03c0r) = (4\u03c0\u00d710\u207b\u2077)(10)/(2\u03c0\u00d70.020) = (2\u00d710\u207b\u2077)(10)/0.020 = 1.0\u00d710\u207b\u2074 T.",
+        "That is about twice Earth's field \u2014 noticeable to a compass held near the wire, which is exactly how \u00d8rsted spotted the effect.",
+        "Direction: circles around the wire by the right-hand rule; at a point above the wire, B points one way, below it the opposite.",
+        "Doubling the distance halves B (1/r), unlike the inverse-square fields of point sources."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A solenoid has 500 turns over 0.25 m and carries 2.0 A. What is B inside?",
+        "a": "n = 500/0.25 = 2000 turns/m. B = \u03bc\u2080nI = (4\u03c0\u00d710\u207b\u2077)(2000)(2.0) \u2248 5.0\u00d710\u207b\u00b3 T = 5.0 mT, uniform along the axis."
+       },
+       {
+        "q": "Two parallel wires carry currents in the same direction. Attract or repel, and why?",
+        "a": "Attract. Each wire sits in the other's circular field; F = IL \u00d7 B points toward the other wire. Reverse one current and they repel."
+       }
+      ],
+      "takeaway": "Currents are the source of magnetic fields: B circles a wire as \u03bc\u2080I/2\u03c0r, and coils concentrate it into controllable electromagnets."
+     },
+     {
+      "title": "Ampere's Law and Solenoids",
+      "intro": "Amp\u00e8re's law is the magnetic counterpart of Gauss's law: the circulation of B around a closed loop equals \u03bc\u2080 times the current passing through the loop. Where symmetry is high \u2014 long wires, solenoids, toroids \u2014 it turns field calculations into algebra. It also explains why the field inside an ideal solenoid is uniform and why magnetic field lines never end: there are no magnetic monopoles in the law as written.",
+      "concepts": [
+       "Amp\u00e8re's law \u2014 \u222e B\u00b7dl = \u03bc\u2080I_enc. The line integral of B around a closed path (the Amperian loop) counts only current threading that loop, with sign by the right-hand rule.",
+       "Choosing the loop \u2014 pick a path following the symmetry so B is constant along it or perpendicular to it: circles around a straight wire, rectangles straddling a solenoid wall.",
+       "Straight wire revisited \u2014 a circular loop radius r gives B(2\u03c0r) = \u03bc\u2080I, hence B = \u03bc\u2080I/2\u03c0r, matching the earlier result in two lines.",
+       "Solenoid from Amp\u00e8re \u2014 a rectangular loop with one side inside (length L, field B) and one outside (B \u2248 0) gives BL = \u03bc\u2080(nL)I, so B = \u03bc\u2080nI inside, independent of position \u2014 uniform. Adding a ferromagnetic core multiplies B by a large factor (permeability), the basis of electromagnets and transformers.",
+       "Toroid \u2014 a solenoid bent into a donut: B = \u03bc\u2080NI/(2\u03c0r) inside the windings, essentially zero outside \u2014 field fully contained, used in inductors that must not radiate."
+      ],
+      "example": {
+       "q": "Use Amp\u00e8re's law to find B inside a long solenoid with n = 1000 turns/m carrying 3.0 A, and state B outside (ideal).",
+       "steps": [
+        "Draw a rectangular Amperian loop: one long side of length L inside the solenoid parallel to B, the opposite side outside where B \u2248 0, short sides perpendicular to B (no contribution).",
+        "Circulation: \u222e B\u00b7dl = BL + 0 + 0 + 0 = BL.",
+        "Current threading the loop: each of the nL turns carries I, so I_enc = nLI. Amp\u00e8re: BL = \u03bc\u2080nLI.",
+        "B = \u03bc\u2080nI = (4\u03c0\u00d710\u207b\u2077)(1000)(3.0) \u2248 3.8\u00d710\u207b\u00b3 T inside, uniform; \u2248 0 outside in the ideal limit."
+       ]
+      },
+      "practice": [
+       {
+        "q": "An Amperian loop encloses two wires carrying 4 A into the page and 1 A out of the page. What is \u222e B\u00b7dl, and with what sign convention?",
+        "a": "Net enclosed current = 4 \u2212 1 = 3 A into the page, so \u222e B\u00b7dl = \u03bc\u2080(3 A) \u2248 3.8\u00d710\u207b\u2076 T\u00b7m, with the loop traversed clockwise (right-hand rule: thumb into page, fingers curl clockwise)."
+       },
+       {
+        "q": "Why does inserting an iron core make an electromagnet so much stronger?",
+        "a": "The core's magnetic domains align with the coil's field, adding their own field; effectively B is multiplied by the material's relative permeability, which for iron can be hundreds to thousands (until saturation)."
+       }
+      ],
+      "takeaway": "\u222e B\u00b7dl = \u03bc\u2080I_enc: with symmetry, Amp\u00e8re's law gives fields of wires, solenoids, and toroids by algebra instead of integration."
+     },
+     {
+      "title": "Electromagnetic Induction and Faraday's Law",
+      "intro": "Faraday's law says a changing magnetic flux induces an emf: emf = \u2212N d\u03a6_B/dt. It does not matter how the flux changes \u2014 magnet moving, coil rotating, current ramping \u2014 only how fast. The minus sign is Lenz's law: the induced current fights the change that made it, which is energy conservation wearing a disguise. This single law generates essentially all the world's electricity.",
+      "concepts": [
+       "Magnetic flux \u2014 \u03a6_B = BA cos\u03b8 for uniform B through area A (\u03b8 between B and the surface normal), in webers (1 Wb = 1 T\u00b7m\u00b2).",
+       "Faraday's law \u2014 emf = \u2212N \u0394\u03a6_B/\u0394t for a coil of N turns. Faster change or more turns means more voltage; a steady field, however strong, induces nothing.",
+       "Lenz's law \u2014 induced current flows so its own magnetic field opposes the change in flux. Pushing a magnet into a coil meets resistance; that mechanical work becomes electrical energy. No opposition would mean free energy.",
+       "Motional emf \u2014 a rod of length L moving at speed v perpendicular to B develops emf = BLv, as charges in the rod are pushed sideways by qv \u00d7 B until the resulting E field balances.",
+       "Inductance preview \u2014 a coil resists changes in its own current (self-induction), storing energy \u00bdLI\u00b2 in its field; this is why unplugging an inductor can spark."
+      ],
+      "example": {
+       "q": "A 200-turn coil of area 0.010 m\u00b2 sits perpendicular to a magnetic field that rises from 0 to 0.50 T in 0.10 s. Find the induced emf magnitude.",
+       "steps": [
+        "Flux change per turn: \u0394\u03a6_B = A \u0394B = (0.010)(0.50) = 0.0050 Wb.",
+        "Rate: \u0394\u03a6_B/\u0394t = 0.0050/0.10 = 0.050 Wb/s.",
+        "emf = N \u0394\u03a6_B/\u0394t = 200 \u00d7 0.050 = 10 V.",
+        "Direction (Lenz): induced current creates a field opposing the increase, i.e. pointing against the applied field \u2014 flip the field's change and the current flips."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A magnet is pushed north-pole-first into a coil, then held still inside it. When does current flow?",
+        "a": "Only while the magnet moves (flux changing). Held still, flux is large but constant, d\u03a6/dt = 0, so no emf and no current."
+       },
+       {
+        "q": "A 0.30 m rod moves at 4.0 m/s perpendicular to a 0.60 T field. What is the motional emf between its ends?",
+        "a": "emf = BLv = (0.60)(0.30)(4.0) = 0.72 V."
+       }
+      ],
+      "takeaway": "Changing magnetic flux induces emf = \u2212N d\u03a6/dt; Lenz's opposition is energy conservation, and this law powers the grid."
+     },
+     {
+      "title": "Generators, Motors and Transformers",
+      "intro": "Motors and generators are the same machine run in opposite directions: a motor turns electrical energy into rotation via force on current-carrying coils; a generator turns rotation into electrical energy via Faraday induction. Transformers, with no moving parts at all, trade voltage for current in AC circuits \u2014 the reason power travels cross-country at hundreds of kilovolts and arrives at your wall at 120 V.",
+      "concepts": [
+       "AC generator \u2014 rotating a coil in a magnetic field makes flux vary sinusoidally, producing emf = NAB\u03c9 sin(\u03c9t): alternating current. Spin faster or add turns/area/field for more voltage.",
+       "Electric motor \u2014 current in a coil within B feels torque \u03c4 = NIAB sin\u03b8; a commutator (or electronic switching) reverses current each half-turn to keep torque in one rotational direction.",
+       "Back emf \u2014 a spinning motor is also a generator producing an emf opposing the supply. At full speed back emf nearly cancels the supply, so running current is small; at startup (no back emf) current surges \u2014 why motors draw heavy starting current and dim the lights.",
+       "Transformers \u2014 two coils on a shared iron core: V_s/V_p = N_s/N_p. Step-up raises voltage and lowers current (same power, ideally P = IV), step-down does the reverse. Transformers need changing flux, so they work only on AC.",
+       "Why high-voltage transmission \u2014 line losses are I\u00b2R. Sending the same power at 100\u00d7 the voltage means 1/100 the current and 1/10,000 the resistive loss. Transformers make that practical, which is why the grid is AC."
+      ],
+      "example": {
+       "q": "A transformer steps 120 V up to 12,000 V for transmission. The primary has 200 turns. How many turns on the secondary, and if the load draws 0.50 A at 12,000 V, what current does the primary draw (ideal transformer)?",
+       "steps": [
+        "Turns ratio: N_s/N_p = V_s/V_p = 12,000/120 = 100, so N_s = 200 \u00d7 100 = 20,000 turns.",
+        "Ideal power in = power out: P = V_s I_s = (12,000)(0.50) = 6,000 W.",
+        "Primary current: I_p = P/V_p = 6,000/120 = 50 A.",
+        "Voltage up 100\u00d7, current down 100\u00d7 \u2014 the trade that makes long-distance transmission efficient."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why can't a transformer step up the steady DC from a battery?",
+        "a": "A steady current makes steady flux; d\u03a6/dt = 0 after the initial transient, so no emf is induced in the secondary. (Switching DC rapidly \u2014 as in phone chargers \u2014 restores a changing flux.)"
+       },
+       {
+        "q": "A motor draws 20 A at startup but only 2 A running at full speed on the same supply. Explain.",
+        "a": "At startup there is no rotation and no back emf, so current is limited only by winding resistance. Spinning fast, the motor generates a back emf nearly equal to the supply voltage, leaving only a small net voltage to drive current."
+       }
+      ],
+      "takeaway": "Generators and motors convert between rotation and electricity via induction and magnetic force; transformers trade V for I so power can travel far with little loss."
+     }
     ]
    },
    {
     "module_title": "Waves and Light",
     "lessons": [
-     "Wave Motion and the Wave Equation",
-     "Electromagnetic Waves and the Spectrum",
-     "Reflection, Refraction and Lenses",
-     "Interference and Diffraction",
-     "Final Lab Project: Build and Measure a Simple Circuit"
+     {
+      "title": "Wave Motion and the Wave Equation",
+      "intro": "A wave is a disturbance that carries energy without carrying matter along. Water waves, sound, light, and seismic waves all obey the same core relations: speed equals frequency times wavelength, and the shape is governed by the wave equation. This lesson builds that shared language \u2014 amplitude, wavelength, frequency, period, phase \u2014 that the rest of the unit (and all of optics and acoustics) speaks.",
+      "concepts": [
+       "Wave basics \u2014 wavelength \u03bb (distance per cycle), frequency f (cycles per second, hertz), period T = 1/f, amplitude A (maximum displacement; energy scales as A\u00b2).",
+       "Wave speed \u2014 v = f\u03bb. The medium sets v; the source sets f; \u03bb adjusts to fit. Sound in air \u2248 343 m/s; light in vacuum c = 3.00\u00d710\u2078 m/s.",
+       "Transverse vs longitudinal \u2014 transverse waves oscillate perpendicular to travel (light, strings); longitudinal waves oscillate along travel (sound: compressions and rarefactions).",
+       "Sinusoidal wave \u2014 y(x,t) = A sin(kx \u2212 \u03c9t + \u03c6), with wave number k = 2\u03c0/\u03bb and angular frequency \u03c9 = 2\u03c0f. The phase \u03c6 sets where the cycle starts; constant phase moves at v = \u03c9/k.",
+       "Superposition and standing waves \u2014 overlapping waves add displacement-by-displacement. Two identical waves traveling oppositely create standing waves with fixed nodes \u2014 the basis of string and pipe instruments, with harmonics f_n = nv/2L for a string fixed at both ends."
+      ],
+      "example": {
+       "q": "A guitar string 0.65 m long, fixed at both ends, sounds its fundamental at 110 Hz (A2). Find the wave speed on the string and the wavelength of the sound in air (v = 343 m/s).",
+       "steps": [
+        "Fundamental on a fixed-fixed string: half a wavelength fits the string, \u03bb_string = 2L = 1.30 m.",
+        "Wave speed on string: v = f\u03bb = (110)(1.30) = 143 m/s \u2014 set by tension and mass per length, v = \u221a(F/\u03bc).",
+        "The sound in air has the same frequency, 110 Hz (the string drives the air at its own rate).",
+        "\u03bb_air = v_air/f = 343/110 \u2248 3.1 m. Same f, different medium, different v and \u03bb."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A wave has \u03bb = 0.50 m and f = 680 Hz. What is its speed, and what kind of wave might it be in air?",
+        "a": "v = f\u03bb = 340 m/s \u2014 essentially the speed of sound in air, so plausibly a 680 Hz sound wave."
+       },
+       {
+        "q": "If a wave's amplitude doubles, what happens to the energy it carries?",
+        "a": "Energy scales as A\u00b2, so it quadruples. (For sound, intensity likewise scales with amplitude squared.)"
+       }
+      ],
+      "takeaway": "v = f\u03bb, superposition, and standing-wave harmonics form the universal grammar of waves in any medium."
+     },
+     {
+      "title": "Electromagnetic Waves and the Spectrum",
+      "intro": "Maxwell's equations predicted that oscillating electric and magnetic fields sustain each other and travel through empty space at c = 1/\u221a(\u03b5\u2080\u03bc\u2080) = 3.00\u00d710\u2078 m/s \u2014 exactly the measured speed of light. Light is an electromagnetic wave, and so are radio, microwaves, infrared, ultraviolet, X-rays, and gamma rays: one spectrum, differing only in wavelength and frequency, all traveling at c in vacuum.",
+      "concepts": [
+       "Structure \u2014 E and B oscillate perpendicular to each other and to the direction of travel (transverse), in phase, with E = cB at every instant. Energy flows in the E \u00d7 B direction (Poynting vector).",
+       "Speed \u2014 c = 3.00\u00d710\u2078 m/s in vacuum for every EM wave, independent of frequency or source motion. In materials light slows to v = c/n, where n is the refractive index.",
+       "The spectrum \u2014 radio (\u03bb ~ meters\u2013km), microwaves (cm), infrared (\u00b5m), visible (~400\u2013700 nm), ultraviolet, X-rays, gamma rays (pm and below). Higher frequency means higher photon energy E = hf.",
+       "Energy and intensity \u2014 intensity I (W/m\u00b2) scales as E\u2080\u00b2; a point source spreads over a sphere, so I falls as 1/r\u00b2. Radiation pressure exists: light pushes, with p = I/c for absorption.",
+       "Production \u2014 accelerating charges radiate. Antennas shake electrons at radio frequencies; hot objects glow across a thermal spectrum; atoms emit at specific visible/UV lines. No acceleration, no radiation \u2014 a steady current's field does not detach as a wave."
+      ],
+      "example": {
+       "q": "A radio station broadcasts at 100 MHz (FM). Find the wavelength, and the period of oscillation. Compare with green light at 550 nm.",
+       "steps": [
+        "\u03bb = c/f = (3.00\u00d710\u2078)/(1.00\u00d710\u2078) = 3.0 m \u2014 which is why FM antennas are meter-scale.",
+        "Period T = 1/f = 1.0\u00d710\u207b\u2078 s = 10 ns.",
+        "Green light: f = c/\u03bb = (3.00\u00d710\u2078)/(550\u00d710\u207b\u2079) \u2248 5.5\u00d710\u00b9\u2074 Hz, period \u2248 1.8\u00d710\u207b\u00b9\u2075 s.",
+        "Same wave equation, same speed \u2014 frequencies differ by a factor of about five million, which is why one needs antennas and the other needs eyes."
+       ]
+      },
+      "practice": [
+       {
+        "q": "An EM wave in vacuum has electric-field amplitude E\u2080 = 300 V/m. What is B\u2080?",
+        "a": "B\u2080 = E\u2080/c = 300/(3.00\u00d710\u2078) = 1.0\u00d710\u207b\u2076 T = 1.0 \u00b5T \u2014 tiny compared with Earth's field, yet the wave carries real energy."
+       },
+       {
+        "q": "Order by increasing frequency: infrared, X-rays, microwaves, ultraviolet.",
+        "a": "Microwaves < infrared < ultraviolet < X-rays. (Visible sits between infrared and ultraviolet.)"
+       }
+      ],
+      "takeaway": "Light is an electromagnetic wave \u2014 E \u22a5 B \u22a5 travel at c \u2014 and the whole spectrum from radio to gamma rays is one family sorted by frequency."
+     },
+     {
+      "title": "Reflection, Refraction and Lenses",
+      "intro": "Geometric optics treats light as rays. Reflection bounces rays at equal angles; refraction bends them when light changes speed between media, obeying Snell's law. Lenses and mirrors exploit that bending and bouncing to form images \u2014 the physics inside eyes, cameras, telescopes, and microscopes. One thin-lens equation handles most of it.",
+      "concepts": [
+       "Reflection \u2014 angle of incidence equals angle of reflection, measured from the normal. Smooth surfaces give specular (mirror) reflection; rough surfaces scatter diffusely, which is how we see most objects.",
+       "Refraction and Snell's law \u2014 n\u2081 sin\u03b8\u2081 = n\u2082 sin\u03b8\u2082, where n = c/v. Entering a slower medium (higher n) bends light toward the normal; entering faster bends it away. Frequency is unchanged; wavelength scales as \u03bb/n.",
+       "Total internal reflection \u2014 going from high n to low n beyond the critical angle sin\u03b8_c = n\u2082/n\u2081, light reflects entirely inside. This traps light in optical fibers and makes diamonds sparkle.",
+       "Dispersion \u2014 n depends slightly on wavelength, so prisms and raindrops split white light into colors; blue bends more than red.",
+       "Thin lenses and mirrors \u2014 1/f = 1/d_o + 1/d_i, magnification m = \u2212d_i/d_o. Converging lenses/mirrors have f > 0 and can form real images; diverging have f < 0 and form virtual, upright, reduced images. Sign conventions must be applied consistently."
+      ],
+      "example": {
+       "q": "Light travels from air (n = 1.00) into glass (n = 1.50) at 45\u00b0 from the normal. Find the refraction angle. Then: a converging lens of f = 10 cm images an object 30 cm away \u2014 where is the image and what is m?",
+       "steps": [
+        "Snell: sin\u03b8\u2082 = (n\u2081/n\u2082) sin\u03b8\u2081 = (1.00/1.50) sin45\u00b0 = (0.667)(0.707) = 0.471, so \u03b8\u2082 \u2248 28\u00b0 \u2014 bent toward the normal in the slower medium.",
+        "Lens: 1/d_i = 1/f \u2212 1/d_o = 1/10 \u2212 1/30 = 2/30, so d_i = 15 cm on the far side of the lens (real image).",
+        "Magnification m = \u2212d_i/d_o = \u221215/30 = \u22120.50: half size and inverted, as a camera forms on its sensor.",
+        "Move the object inside f and the image flips to virtual, upright, magnified \u2014 a magnifying glass."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the critical angle for light going from glass (n = 1.50) to air (n = 1.00)?",
+        "a": "sin\u03b8_c = n\u2082/n\u2081 = 1.00/1.50 = 0.667, so \u03b8_c \u2248 41.8\u00b0. Beyond that, total internal reflection."
+       },
+       {
+        "q": "An object is placed 5 cm from a converging lens of f = 10 cm. Describe the image.",
+        "a": "1/d_i = 1/10 \u2212 1/5 = \u22121/10, so d_i = \u221210 cm: virtual image 10 cm on the same side as the object, m = \u2212(\u221210)/5 = +2, upright and doubled \u2014 magnifier mode."
+       }
+      ],
+      "takeaway": "Snell's law bends rays between media and 1/f = 1/d_o + 1/d_i locates images; total internal reflection keeps light inside fibers."
+     },
+     {
+      "title": "Interference and Diffraction",
+      "intro": "When waves overlap, they interfere: crest on crest builds up, crest on trough cancels. Interference and diffraction \u2014 the spreading of waves through openings \u2014 are the signatures of wave behavior, visible in oil-slick colors, soap bubbles, and the double-slit experiment that proved light is a wave (and later, that electrons are too). Path difference, measured in wavelengths, decides everything.",
+      "concepts": [
+       "Path difference \u2014 two waves arriving with path difference \u0394 = m\u03bb (whole wavelengths) interfere constructively; \u0394 = (m + \u00bd)\u03bb destructively. Phase, not just distance, is what counts.",
+       "Young's double slit \u2014 bright fringes at d sin\u03b8 = m\u03bb, dark at d sin\u03b8 = (m + \u00bd)\u03bb, where d is slit separation. Fringe spacing on a distant screen: \u0394y = \u03bbL/d.",
+       "Thin-film interference \u2014 reflections from the top and bottom of a thin film interfere; one reflection (off higher n) flips phase by half a wavelength. That is why soap films and oil slicks show colors that shift with thickness and angle.",
+       "Single-slit diffraction \u2014 a slit of width a spreads light into a central maximum with minima at a sin\u03b8 = m\u03bb (m = \u00b11, \u00b12, \u2026). Narrower slit, wider spread: the wave nature asserting itself.",
+       "Diffraction limit \u2014 any aperture blurs images to an angular scale ~\u03bb/D. It caps telescope and microscope resolution and is why shorter wavelengths (electron microscopes, UV lithography) see finer detail."
+      ],
+      "example": {
+       "q": "Green light (\u03bb = 550 nm) passes through two slits 0.10 mm apart onto a screen 2.0 m away. Find the spacing between bright fringes.",
+       "steps": [
+        "Fringe spacing \u0394y = \u03bbL/d for small angles.",
+        "\u0394y = (550\u00d710\u207b\u2079 m)(2.0 m)/(0.10\u00d710\u207b\u00b3 m) = (1.1\u00d710\u207b\u2076)/(1.0\u00d710\u207b\u2074) = 0.011 m = 1.1 cm.",
+        "Bright fringes sit at y = 0, \u00b11.1 cm, \u00b12.2 cm, \u2026; dark fringes halfway between.",
+        "Halving the slit separation would double the spacing \u2014 wider separation squeezes fringes together, the key scaling for interferometers."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Two speakers emit the same tone; at a point where the path difference is 1.5\u03bb, what do you hear, and why?",
+        "a": "Near-silence (destructive interference): 1.5\u03bb is a half-integer number of wavelengths, so crest meets trough and the waves cancel (assuming equal amplitudes)."
+       },
+       {
+        "q": "Why does a soap film look black just before it pops?",
+        "a": "As the film thins toward zero, the path difference between the two reflections vanishes but the half-wavelength phase flip from one reflection remains, so all visible wavelengths cancel destructively \u2014 black."
+       }
+      ],
+      "takeaway": "Path difference in wavelengths decides bright vs dark: interference and diffraction reveal and limit every wave-based instrument."
+     },
+     {
+      "title": "Final Lab Project: Build and Measure a Simple Circuit",
+      "intro": "The final project pulls the whole course together: design a simple DC circuit, predict its behavior with Ohm's law, Kirchhoff's rules, and RC timing, build it, and measure where reality agrees and disagrees. The gap between prediction and measurement \u2014 internal resistance, meter loading, component tolerances \u2014 is where real physics and engineering live.",
+      "concepts": [
+       "Design first \u2014 choose a target (e.g. light an LED safely, or time an RC discharge), sketch the schematic, and predict every voltage and current before touching hardware. Predictions written down in advance are what make measurements meaningful.",
+       "Component limits \u2014 resistors have power ratings (P = I\u00b2R must stay below them), LEDs need a series resistor to limit current (they are non-ohmic: roughly fixed voltage drop, current set by the resistor), capacitors have voltage ratings and polarity (electrolytics).",
+       "Measuring correctly \u2014 voltmeters connect in parallel (high resistance, ideally infinite); ammeters in series (low resistance, ideally zero). Swapping them can short the supply or read nonsense. Measure resistance only with power off and the component isolated.",
+       "Sources of disagreement \u2014 battery internal resistance (terminal voltage sags under load), resistor tolerance (often \u00b15%), meter input resistance loading high-resistance circuits, and contact resistance in breadboards. Quantify each before blaming the theory.",
+       "Reporting \u2014 table of predicted vs measured with percent differences, an error discussion naming the dominant effect, and a conclusion stating whether the model held within uncertainty. That structure is the same in every lab science."
+      ],
+      "example": {
+       "q": "Design: power a red LED (forward drop \u2248 2.0 V, target current 15 mA) from a 9 V battery. Choose the series resistor, check its power, and predict what a voltmeter across the resistor will read.",
+       "steps": [
+        "Voltage across resistor: 9.0 \u2212 2.0 = 7.0 V (Kirchhoff loop rule).",
+        "R = V/I = 7.0/0.015 \u2248 467 \u03a9 \u2014 choose the standard 470 \u03a9 value.",
+        "Actual current \u2248 7.0/470 \u2248 14.9 mA, essentially on target. Resistor power P = VI = (7.0)(0.015) \u2248 0.10 W, safely under a common \u00bc W rating.",
+        "Prediction to test: voltmeter across resistor \u2248 7.0 V, across LED \u2248 2.0 V, sum \u2248 battery terminal voltage (slightly under 9 V if internal resistance matters). Measure all three and compare."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Your measured battery terminal voltage drops from 9.2 V (open) to 8.7 V while supplying 0.50 A. Estimate the internal resistance.",
+        "a": "\u0394V = Ir gives r = 0.50 V / 0.50 A = 1.0 \u03a9. Model the battery as an ideal 9.2 V emf in series with 1.0 \u03a9."
+       },
+       {
+        "q": "In an RC discharge measurement, voltage falls to 37% of its start in 0.80 s with R = 10 k\u03a9. What capacitance does that imply, and what would you check if the labeled value is 47 \u00b5F?",
+        "a": "37% \u2248 1/e marks one time constant: \u03c4 = 0.80 s = RC, so C = 0.80/10,000 = 80 \u00b5F. Against a 47 \u00b5F label (expected \u03c4 \u2248 0.47 s), check resistor actual value, capacitor tolerance (electrolytics are often \u221220/+80%), and voltmeter loading adding a parallel path."
+       }
+      ],
+      "takeaway": "Predict with the course's laws, build within component limits, measure with meters connected correctly, and explain every disagreement quantitatively."
+     }
     ]
    }
   ],
@@ -15011,7 +15611,7 @@
    "project": false
   },
   "mastery_rubric": "Apply Gauss's law, Kirchhoff's rules and Faraday's law to real circuits and fields, and explain how electromagnetic waves and optics connect to everyday technology. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-15)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-12-11)"
  },
  "CHEM102": {
   "modules": [
