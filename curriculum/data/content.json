@@ -13445,41 +13445,641 @@
    {
     "module_title": "Seeing Art: The Visual Language",
     "lessons": [
-     "What Counts as Art?",
-     "Line, Shape and Form",
-     "Color: Hue, Value, Saturation",
-     "Texture, Space and Composition",
-     "How to Look at a Work for Ten Minutes"
+     {
+      "title": "What Counts as Art?",
+      "intro": "Ask ten people what art is and you will get ten answers, because 'art' names several different things at once: a skill (the art of cooking), a category of objects (paintings, songs, buildings), and a judgment (this is good art). Art appreciation does not require settling the philosophy forever. It requires noticing that definitions have consequences: whatever a culture counts as art gets preserved, taught, funded, and argued about, and whatever it excludes tends to disappear.",
+      "concepts": [
+       "Art as making \u2014 the oldest sense, from Latin ars, is skilled making. Under this definition a well-made chair, quilt, or pot is art, and the modern split between 'fine art' and 'craft' is a later, contested invention.",
+       "Art as expression \u2014 Romantic-era idea that art externalizes an artist's inner feeling or vision. It explains why originality and the artist's name matter so much in modern markets.",
+       "Art as form \u2014 formalists argue a work succeeds by how its elements (line, color, composition) are organized, whatever its subject. A painting of a bowl can matter more for its arrangement than for the bowl.",
+       "Art as institution \u2014 philosopher Arthur Danto and others noted that something becomes art partly when the 'artworld' (museums, critics, galleries) treats it as art. Marcel Duchamp's Fountain (1917), a signed urinal, is the classic test case.",
+       "Function vs. contemplation \u2014 much of the world's art was made to be used: masks danced in, icons prayed before, textiles worn. Judging it only as decoration in a glass case misses what it was for."
+      ],
+      "example": {
+       "q": "A city debates whether a large graffiti mural on a warehouse wall is 'art' worth preserving or 'vandalism' to paint over. Apply three definitions of art to the dispute.",
+       "steps": [
+        "Art as skilled making: examine the mural's technique \u2014 lettering control, color blending, scale. If it shows mastery, this definition counts it as art regardless of permission.",
+        "Art as expression/form: ask what it communicates and how its composition works on that wall, in that neighborhood. A mural speaking to local history scores differently from a copied tag.",
+        "Art as institution: notice who gets to decide \u2014 the property owner, the city arts council, residents, a museum that might photograph and archive it. The label often follows the decision-maker, not the paint.",
+        "Separate two questions the debate mixes together: 'Is it art?' and 'Was it legal / should it stay?' A work can be art and still be removed, or legal and still be weak art."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why did Duchamp's Fountain still matter a century later, even though he did not make the urinal?",
+        "a": "It forced the question of who decides what art is. By signing and submitting a mass-produced object, Duchamp showed that selection, context, and the artworld's response can make something art \u2014 shifting attention from hand skill to idea and institution."
+       },
+       {
+        "q": "A woven blanket made for daily use is displayed in a museum. Name one thing gained and one thing lost by that move.",
+        "a": "Gained: preservation, study, and public recognition of the maker's skill. Lost: its use, touch, warmth, and the social setting it was made for \u2014 it becomes something to look at rather than live with."
+       }
+      ],
+      "takeaway": "Definitions of art \u2014 making, expression, form, institution \u2014 are tools; naming which one you are using turns vague taste arguments into real analysis."
+     },
+     {
+      "title": "Line, Shape and Form",
+      "intro": "Line is the most basic mark an artist makes, and shape is what lines enclose. Together they build everything from a cave painting of a bison to the floor plan of a cathedral. Learning to see line quality \u2014 thick or thin, smooth or jagged, actual or implied \u2014 and to distinguish flat shape from three-dimensional form is the first step in describing any work precisely instead of just liking or disliking it.",
+      "concepts": [
+       "Line quality \u2014 lines can be contour (outlining an edge), gesture (fast, searching, capturing movement), hatching/cross-hatching (parallel lines building shadow), or calligraphic (varying width like a brushstroke). Quality carries mood: jagged diagonals feel tense, slow curves feel calm.",
+       "Actual vs. implied line \u2014 an implied line is not drawn but suggested: a row of windows, the direction of a figure's gaze, the edge where light meets shadow. Your eye completes it.",
+       "Shape vs. form \u2014 shape is two-dimensional (a circle, a silhouette); form is three-dimensional volume (a sphere, a head). Painters fake form on flat canvas with shading; sculptors work with real form you can walk around.",
+       "Geometric vs. organic \u2014 geometric shapes (squares, triangles) feel ordered and human-made; organic shapes (blobs, leaf-like curves) feel natural and alive. Most compositions mix both.",
+       "Positive and negative shape \u2014 the figure is positive shape; the space around and between figures is negative shape, and it is just as designed. The classic vase/faces illusion flips which is which."
+      ],
+      "example": {
+       "q": "Analyze how line and shape work in a hypothetical ink drawing of a dancer: a few sweeping curved lines for the body, a dark triangular shape for the skirt, and large blank paper around her.",
+       "steps": [
+        "Gesture lines: the sweeping curves were likely drawn fast, in one motion, so they record movement itself \u2014 the drawing feels like dancing, not like a statue.",
+        "Shape: the dark triangle of the skirt is the largest positive shape and anchors the composition; its straight edges contrast with the body's curves, making both read more clearly.",
+        "Negative shape: the blank paper is not 'nothing' \u2014 its shape around the dancer gives her room to move and tells you the stage is empty and quiet.",
+        "Implied line: her outstretched arm and gaze point off the page, implying a line your eye follows, suggesting a partner or audience outside the frame."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A portrait uses only straight, angular lines and triangular shapes. What mood does that tend to create, and why might an artist choose it?",
+        "a": "Tension, sharpness, unease or aggression \u2014 diagonals and angles feel unstable and energetic. An artist might choose it for a subject who is anxious, powerful, or confrontational, letting the mark-making match the psychology."
+       },
+       {
+        "q": "What is the difference between shape and form? Give one example of each in painting.",
+        "a": "Shape is flat and two-dimensional; form is volume in three dimensions. In painting, a red circle is a shape; that same circle shaded with a highlight and shadow reads as a spherical form, though the canvas stays flat."
+       }
+      ],
+      "takeaway": "Line carries energy and direction, shape organizes the flat surface, and form is volume \u2014 real in sculpture, illusion in painting."
+     },
+     {
+      "title": "Color: Hue, Value, Saturation",
+      "intro": "Color is the element students feel first and describe worst \u2014 'nice colors' says almost nothing. Three properties let you describe any color exactly: hue (which color), value (how light or dark), and saturation (how intense or grayed). Add the color wheel's relationships \u2014 complements, analogous schemes, warm versus cool \u2014 and you can explain why a painting glows, clashes, or recedes into mist.",
+      "concepts": [
+       "Hue \u2014 the color's name on the wheel: red, orange, yellow, green, blue, violet, and everything between. Primary colors (red, yellow, blue in pigment) mix to secondaries (orange, green, violet), then tertiaries.",
+       "Value \u2014 lightness or darkness, independent of hue. A pale yellow and a deep violet differ in value even before you name them. Squinting at a painting, or viewing it in grayscale, reveals its value structure, which does most of the work of creating depth and focus.",
+       "Saturation (intensity) \u2014 purity of a hue. Fully saturated red shouts; adding gray or its complement dulls it toward a muted, naturalistic tone. Most real-world colors are low-saturation; high saturation everywhere is exhausting, which is why artists ration it.",
+       "Complementary colors \u2014 opposites on the wheel (red/green, blue/orange, yellow/violet). Side by side they intensify each other; mixed together they neutralize toward gray or brown.",
+       "Warm vs. cool \u2014 reds/oranges/yellows advance toward the viewer and feel warm; blues/greens recede and feel cool. Painters exploit this to push backgrounds back and pull focal points forward without changing size."
+      ],
+      "example": {
+       "q": "A landscape painter wants a sunset that feels blazing but not cartoonish. Describe a color strategy using hue, value, and saturation.",
+       "steps": [
+        "Hue: build the sky from analogous warm hues \u2014 yellow near the sun through orange to red-violet at the edges \u2014 so the transition feels like real light.",
+        "Value: keep the sun area the lightest value in the painting and the foreground land the darkest; that value contrast, more than hue, creates the glare.",
+        "Saturation: reserve full saturation for a small band of orange near the horizon; gray down the rest of the sky and land. One intense passage reads as blazing precisely because its neighbors are muted.",
+        "Complement accent: add touches of blue-green in the shadowed land. As orange's complement it makes the sunset vibrate by contrast, and cool shadows recede, deepening space."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Two paintings use the same red. In one it looks electric, in the other dull. What property likely changed, and how?",
+        "a": "Saturation. The electric red is near-pure; the dull one has been mixed with gray or with its complement green, lowering intensity while the hue stays red."
+       },
+       {
+        "q": "Why do artists check a work in grayscale or squint at it?",
+        "a": "To judge value structure without hue distracting them. If the light-dark pattern reads clearly \u2014 focal point lightest or darkest, forms modeled \u2014 the painting will hold together; if values are all mid-tone mush, no color choice will save it."
+       }
+      ],
+      "takeaway": "Hue names the color, value structures the picture, saturation controls its volume \u2014 describe all three and you can explain any palette."
+     },
+     {
+      "title": "Texture, Space and Composition",
+      "intro": "Texture is how a surface feels, or looks like it would feel. Space is the illusion (or reality) of depth. Composition is how everything is arranged so the eye goes where the artist wants. These three turn a collection of lines and colors into a scene with a focal point, a path for looking, and a mood \u2014 the difference between a snapshot and a designed image.",
+      "concepts": [
+       "Actual vs. visual texture \u2014 actual texture is real surface (rough bronze, smooth marble, thick impasto paint you could touch). Visual texture is depicted: a painter rendering fur, glass, or stone on a flat canvas. Photography excels at visual texture.",
+       "Space and perspective \u2014 linear perspective uses a horizon line and vanishing points so parallel lines converge; atmospheric perspective fades distant things bluer and paler. Overlap, size change, and placement higher on the page also signal depth.",
+       "Composition principles \u2014 balance (symmetrical/formal vs. asymmetrical/informal), emphasis (the focal point), rhythm/repetition, unity and variety, proportion and scale. The rule of thirds is a beginner's shortcut for placing emphasis off-center.",
+       "Framing and cropping \u2014 where the edges cut the scene is a decision. A tight crop creates intimacy or claustrophobia; a wide one creates context or loneliness. Photographers and filmmakers compose by cropping reality.",
+       "Visual weight \u2014 dark, large, saturated, detailed, or isolated elements weigh more and pull the eye. Composition is largely balancing weights so the picture feels stable \u2014 or deliberately unstable."
+      ],
+      "example": {
+       "q": "A photographer shoots a lone lighthouse. Compare two compositions: lighthouse dead-center filling the frame, versus lighthouse small in the lower-left third with vast sky and sea.",
+       "steps": [
+        "Centered and large: symmetrical balance, immediate emphasis, monumental and stable \u2014 the lighthouse as hero or icon. Risk: static, like a product shot, with nowhere for the eye to travel.",
+        "Small in lower-left third: asymmetrical balance; the huge negative space of sky/sea outweighs the small building, creating loneliness, scale, and weather as the real subject.",
+        "Texture: in the wide shot, rough sea and smooth sky textures contrast across most of the frame; in the tight shot, the tower's stone and paint texture dominates.",
+        "Space: the wide shot uses atmospheric perspective \u2014 distant headland paler and bluer \u2014 to stretch depth; the tight shot flattens space and feels confrontational. Same subject, opposite meanings, purely from composition."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the difference between actual and visual texture? Give an example of each.",
+        "a": "Actual texture is the real surface you could touch \u2014 the ridges of thick oil paint (impasto). Visual texture is an illusion of surface on a flat medium \u2014 a photograph of sandpaper that looks rough but feels smooth."
+       },
+       {
+        "q": "A painting feels lopsided: everything interesting is on the left. Name two fixes that keep the subject where it is.",
+        "a": "Add visual weight on the right (a darker, larger, or more saturated element, even a small one), or use an implied line/gaze from the left subject pointing right so the eye travels and the empty side becomes intentional negative space."
+       }
+      ],
+      "takeaway": "Texture invites touch, space creates depth, and composition choreographs the eye \u2014 together they decide what a work emphasizes and how it feels."
+     },
+     {
+      "title": "How to Look at a Work for Ten Minutes",
+      "intro": "Most museum visitors spend under thirty seconds with a painting. Slow looking \u2014 ten deliberate minutes with one work \u2014 is a trainable skill and the core method of this course. It follows a sequence art historians use: describe before you interpret, analyze how it is made, then interpret meaning, then judge. Skipping to judgment ('I like it / it's weird') is why looking feels empty; description is where discoveries happen.",
+      "concepts": [
+       "Step 1, Description (minutes 0\u20133) \u2014 inventory only what is there: subject, medium, size, colors, lines, light, what's in each corner. No opinions, no story yet. You will notice things at minute three that were invisible at second ten.",
+       "Step 2, Analysis (minutes 3\u20136) \u2014 how is it organized? Where does your eye go first, and what sends it there (value contrast, gaze direction, diagonal)? How do elements relate \u2014 balance, rhythm, repetition, scale?",
+       "Step 3, Interpretation (minutes 6\u20138) \u2014 what might it mean or do? Consider title, date, artist, original setting and audience. Hold multiple readings; evidence from steps 1\u20132 should support each one.",
+       "Step 4, Judgment (minutes 8\u201310) \u2014 evaluate: does it succeed at what it attempts? Originality, craft, emotional or intellectual power, staying power. 'I don't like it' is allowed \u2014 now you can say why, with evidence.",
+       "Context questions \u2014 Who made it, for whom, paid by whom, shown where originally? A altarpiece, a protest poster, and an advertisement can share techniques and mean opposite things."
+      ],
+      "example": {
+       "q": "Apply the ten-minute method to a hypothetical painting: a large canvas, mostly deep blue-black, with one small lit window in the upper right and a faint path leading toward it.",
+       "steps": [
+        "Description: 'Ninety percent of the surface is near-black blue with subtle texture. One small warm yellow rectangle, upper right, with a cross-shaped mullion. A pale diagonal band runs from lower left toward it. No figures.' Notice: the window is tiny \u2014 under 2% of the canvas.",
+        "Analysis: the value contrast (darkest field, lightest accent) makes the window the unavoidable focal point despite its size. The pale path is an implied line guiding the eye there; asymmetrical balance \u2014 vast dark weight versus one bright point \u2014 creates tension.",
+        "Interpretation: readings could include hope in darkness, loneliness, home, faith, or surveillance (someone awake, watching). The title and date would tilt the reading; the visual evidence supports several.",
+        "Judgment: if the aim is quiet tension, the restraint succeeds \u2014 adding figures or detail would weaken it. Craft lies in the subtle texture keeping the dark from going dead flat."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does the method insist on description before interpretation?",
+        "a": "Because interpretation without evidence is just projection. Describing first forces you to see what is actually there \u2014 including details that contradict your first impression \u2014 so your reading is accountable to the work, not only to your mood."
+       },
+       {
+        "q": "After ten minutes you still dislike a famous painting. Has the method failed?",
+        "a": "No. The goal is not to like everything; it is to know what the work does, how, and why it matters to others, so your dislike is informed and specific rather than a shrug. Judgment is the last step, not a banned one."
+       }
+      ],
+      "takeaway": "Describe, analyze, interpret, judge \u2014 in that order, slowly \u2014 and any work, loved or hated, becomes legible."
+     }
     ]
    },
    {
     "module_title": "Media and Methods",
     "lessons": [
-     "Drawing and Printmaking",
-     "Painting: Oil, Watercolor, Acrylic",
-     "Sculpture and Installation",
-     "Architecture: Form and Function",
-     "Photography, Film and New Media"
+     {
+      "title": "Drawing and Printmaking",
+      "intro": "Drawing is the foundation medium \u2014 the fastest route from eye to hand to idea \u2014 and printmaking is its multiplier, turning one image into many. Artists draw to plan paintings and buildings, to study anatomy, and as finished art in its own right. Printmakers carve, etch, or stencil a matrix (block, plate, screen) and pull impressions from it, which historically put images into the hands of people who could never own a painting.",
+      "concepts": [
+       "Dry media \u2014 graphite (pencil), charcoal (soft, erasable, dramatic blacks), cont\u00e9 crayon, pastel (pure pigment, velvety color). Each has a characteristic line and texture; charcoal smudges for atmosphere, graphite holds fine detail.",
+       "Wet media \u2014 ink with pen or brush: permanent, high-contrast, unforgiving. Brush ink (as in East Asian calligraphy and painting) makes line width vary with pressure and speed, recording the gesture itself.",
+       "Relief printing \u2014 the image is what remains raised: woodcut and linocut. Carve away what stays white, ink the surface, press paper. Bold blacks and whites, visible knife marks; used for centuries in books and posters.",
+       "Intaglio printing \u2014 the image is cut into a metal plate (engraving, etching with acid) and holds ink in the grooves; paper is pressed into them under great pressure. Fine lines and rich tonal range; Rembrandt's etchings are the benchmark.",
+       "Planographic and stencil \u2014 lithography draws with a greasy crayon on stone or plate and exploits oil/water repulsion, preserving the drawing's touch; screen printing (silkscreen) pushes ink through a mesh stencil, one color per screen \u2014 the medium of posters, T-shirts, and Andy Warhol. Editions are numbered (e.g., 12/50) and signed."
+      ],
+      "example": {
+       "q": "An artist wants 100 affordable posters of a bold two-color protest image, and also a small edition of 20 delicate, finely lined portraits for collectors. Choose print processes for each and justify.",
+       "steps": [
+        "Protest posters: screen printing. Flat, saturated color areas, one screen per color, fast and cheap per copy, prints on cheap paper \u2014 exactly how protest and gig posters have been made for decades. Wood/linocut is the low-tech alternative.",
+        "Delicate portraits: etching (intaglio). Acid-bitten lines on copper hold fine detail and subtle tone that relief and screen cannot; the plate yields a consistent edition of 20 before wearing.",
+        "Editioning: number and sign each impression (1/20 \u2026 20/20), then cancel the plate/block so no more can be pulled \u2014 scarcity is honest and documented, unlike a photocopy.",
+        "Match medium to message: the poster's bold flatness reads across a street; the etching's fine line rewards close, quiet looking. Process is part of meaning."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the basic difference between relief and intaglio printing?",
+        "a": "In relief (woodcut), the raised surface prints and carved-away areas stay white. In intaglio (etching/engraving), ink sits in lines cut into the plate and the surface is wiped clean, so the grooves print."
+       },
+       {
+        "q": "Why did printmaking matter historically beyond art studios?",
+        "a": "It multiplied images cheaply \u2014 illustrated books, maps, religious prints, political cartoons, posters \u2014 spreading visual information and propaganda to mass audiences centuries before photography, and letting artists earn from editions instead of single sales."
+       }
+      ],
+      "takeaway": "Drawing records seeing directly; printmaking \u2014 relief, intaglio, lithography, screen \u2014 multiplies the image, and each process leaves its character in the result."
+     },
+     {
+      "title": "Painting: Oil, Watercolor, Acrylic",
+      "intro": "Paint is pigment (colored powder) plus a binder that glues it to a surface. Change the binder and you change everything: how long you can blend, whether colors glow or sit flat, how the work ages. Oil, watercolor, and acrylic are the three great families, and knowing their behavior explains a lot of art history \u2014 why Renaissance panels look luminous, why watercolors feel airy, why modern murals survive outdoors.",
+      "concepts": [
+       "Oil paint \u2014 pigment in linseed or similar oil; dries slowly (days), so artists can blend seamlessly, build translucent glazes over dry layers for depth, and rework. Rich, luminous, durable \u2014 the dominant Western medium from the 1400s to the 1900s. Needs solvent cleanup; yellows slightly with age.",
+       "Watercolor \u2014 pigment in gum arabic, diluted with water on paper; transparent, so the white of the paper is the light source. Fast, portable, unforgiving: lights must be reserved, mistakes show. Luminous washes suit landscape and illustration; it fades if light-exposed carelessly.",
+       "Acrylic \u2014 pigment in acrylic polymer emulsion, invented mid-20th century; dries in minutes, water cleanup, flexible and weather-resistant, can mimic oil or watercolor. Slight color shift as it dries darker. The workhorse of contemporary painting and murals.",
+       "Other binders \u2014 tempera (egg yolk; crisp, matte, early Renaissance panels), fresco (pigment into wet plaster; becomes part of the wall \u2014 Michelangelo's Sistine ceiling), encaustic (hot wax). Medium dictates technique and lifespan.",
+       "Support and ground \u2014 canvas, wood panel, paper, wall; usually prepared with a ground (gesso) that seals the surface and sets its tone. A toned ground unifies colors painted over it."
+      ],
+      "example": {
+       "q": "Three painters depict the same harbor at dawn. Predict how oil, watercolor, and acrylic versions will differ in process and effect.",
+       "steps": [
+        "Oil: the painter can blend the sky's gradient wet-into-wet for hours and glaze transparent warm color over the water later for glow. Thick impasto highlights on waves catch real light. Result: deep, luminous, reworked over days.",
+        "Watercolor: the painter must plan \u2014 reserve paper-white for the sun's path on water, lay pale washes first, darker last, each drying before the next. Result: airy, luminous in a different way (light through pigment to paper), but a mistake in the sky cannot be painted over opaquely.",
+        "Acrylic: fast drying forces decisive, layered strokes; the painter can paint light over dark freely (opaque when wanted) and finish in a session. Result: crisp, saturated, slightly flatter surface \u2014 well suited to a bold, graphic harbor.",
+        "Same motif, three temperaments: oil rewards patience and revision, watercolor rewards planning and restraint, acrylic rewards speed and layering."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why can't a watercolorist simply paint white highlights on top at the end, as an oil painter can?",
+        "a": "Watercolor is transparent and its white is the bare paper. White paint would be a different, opaque medium (gouache); traditional watercolor highlights are reserved \u2014 left unpainted \u2014 from the start."
+       },
+       {
+        "q": "A city wants a large outdoor mural to last decades. Which of the three media fits best and why?",
+        "a": "Acrylic (specifically mural-grade acrylic). It is flexible, weather- and UV-resistant, adheres to prepared walls, and dries fast for large-scale work \u2014 oil would crack and weather poorly outdoors, watercolor would wash away."
+       }
+      ],
+      "takeaway": "Binder is destiny: oil blends and glazes, watercolor glows through transparency, acrylic dries fast and endures \u2014 choose by the effect and conditions you need."
+     },
+     {
+      "title": "Sculpture and Installation",
+      "intro": "Sculpture is art in real space: it has weight, casts shadows, and changes as you move around it. For most of history it meant carving stone or casting bronze figures; in the last century it expanded to welded steel, found objects, earthworks, and whole rooms you walk through. Installation art completes that expansion \u2014 the environment itself is the work, and the viewer's body is part of the medium.",
+      "concepts": [
+       "Subtractive vs. additive \u2014 carving (stone, wood) removes material; modeling (clay, wax) adds and reshapes it. Casting (bronze via lost-wax) translates a modeled original into durable metal, often in editions.",
+       "Assemblage and found objects \u2014 welding scrap steel, or presenting manufactured things (Duchamp's readymades) as sculpture. Meaning comes from selection and juxtaposition, not hand-carving.",
+       "Relief vs. in-the-round \u2014 relief projects from a background (coins, temple friezes) and is viewed frontally; freestanding sculpture demands multiple viewpoints, and a good one rewards every angle.",
+       "Scale and site \u2014 a hand-sized figurine invites intimacy; a monumental public work addresses crowds and politics. Site-specific work is made for one place and loses meaning if moved (earthworks like Robert Smithson's Spiral Jetty, 1970).",
+       "Installation \u2014 a constructed environment (room, corridor, landscape) the viewer enters. Light, sound, duration, and your own movement become materials. Documentation (photos/video) is often all that remains afterward, which raises preservation questions."
+      ],
+      "example": {
+       "q": "A museum shows three works: a marble figure, a welded-steel abstract construction, and a dark room with a single shaft of light and recorded rain sounds. Compare how each uses space and the viewer.",
+       "steps": [
+        "Marble figure: subtractive carving, in-the-round; you circle it, light models the form, and its durability signals permanence \u2014 the classical contract between sculpture and eternity.",
+        "Welded steel: additive assemblage of industrial material; negative space between parts is as important as the steel. It sits on the floor without a pedestal, sharing your space rather than ruling from above it.",
+        "Installation room: no object to circle \u2014 you are inside the work. Duration matters (your eyes adjust, sounds loop), and two visitors never have identical experiences.",
+        "Progression: object \u2192 construction in space \u2192 environment. Each step gives the viewer more physical agency and the work less permanence, trading bronze's centuries for an experience that exists only while installed."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why do bronze sculptures exist in editions while marble ones usually do not?",
+        "a": "Casting uses a mold, so several bronzes can be poured from one model (traditionally limited and numbered). Carving removes stone irreversibly; each marble is a unique act, though copies can be carved by pointing machines or assistants."
+       },
+       {
+        "q": "What preservation problem does installation art pose that a bronze statue does not?",
+        "a": "It is temporary and site-bound: materials decay, technology obsolesces, and the room is dismantled. Museums preserve instructions, components, and documentation, and may re-install later \u2014 raising the question of whether the re-installation is the same work."
+       }
+      ],
+      "takeaway": "Sculpture grew from carved and cast objects to constructions and full environments; as it expanded, the viewer's body and time became part of the art."
+     },
+     {
+      "title": "Architecture: Form and Function",
+      "intro": "Architecture is the art you live inside. Every building answers to gravity, weather, budget, and use, yet buildings also carry meaning \u2014 a courthouse with columns says something different from a glass box, even if both hold offices. Reading architecture means seeing structure (how it stands), function (what it serves), and expression (what it says) at once, and noticing when those three agree or fight.",
+      "concepts": [
+       "Structure systems \u2014 post-and-lintel (columns and beams; Greek temples, stone limited spans), arch and vault (Rome; longer spans, heavy walls), dome (Pantheon to capitols), steel/concrete frame (skyscrapers; walls become skin, not support), suspension and shell structures (bridges, stadiums).",
+       "Form follows function \u2014 modernist slogan (Louis Sullivan, popularized by early 1900s modernists): design should derive from use and materials, ornament stripped away. Bauhaus, Le Corbusier, glass-and-steel towers. Critics reply that pure function can produce soulless places.",
+       "Ornament and style \u2014 classical orders, Gothic pointed arches and stained glass, Art Deco geometry, postmodern historical quotation. Style signals era, wealth, religion, and civic ambition; revival styles borrow authority from the past.",
+       "Space and light \u2014 architecture's real material is enclosed space: sequence of rooms, ceiling height, where light enters. A cathedral's vertical light and a warehouse's flat even light produce opposite feelings with similar square footage.",
+       "Context and sustainability \u2014 buildings sit in streets, climates, and histories. Orientation, shading, materials, and reuse of existing structures now matter as much as form; the greenest building is often the one already built."
+      ],
+      "example": {
+       "q": "Compare a Greek temple, a Gothic cathedral, and a modern glass office tower as answers to structure, function, and expression.",
+       "steps": [
+        "Greek temple: post-and-lintel in marble limits interior span, so the building is a sculptural object viewed from outside; function (housing a god's statue, civic ritual) and expression (harmony, proportion, democracy's self-image) merge in the colonnade.",
+        "Gothic cathedral: pointed arches, rib vaults, and flying buttresses move structure outside, freeing walls for stained glass. Function (worship, pilgrimage, civic pride) and expression (light as divine presence, vertical aspiration) are inseparable \u2014 engineering serves theology.",
+        "Glass tower: steel frame carries loads, so the facade is a non-structural curtain of glass. Function (flexible office floors, daylight, views) is honestly expressed; expression is corporate transparency and efficiency \u2014 or, critics say, anonymity.",
+        "Each era's structure enables its expression: you cannot have Gothic light without buttresses, or glass walls without the frame. Form, function, and technology co-evolve."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why did skyscrapers become possible only in the late 1800s? Name two enabling technologies.",
+        "a": "The steel (later reinforced-concrete) frame, which carried loads so walls no longer had to thicken impossibly with height, and the safety elevator (plus fireproofing and mechanical systems), which made upper floors reachable and usable."
+       },
+       {
+        "q": "A bank builds a new branch with tall columns and stone facade. What is it communicating, and at what cost?",
+        "a": "Stability, permanence, and trust \u2014 borrowing classical temple/courthouse authority to reassure depositors. Costs: higher construction expense, less daylight and flexibility, and a message that may feel intimidating or dated to some customers."
+       }
+      ],
+      "takeaway": "Read buildings on three channels \u2014 structure, function, expression \u2014 and you can explain both why they stand and what they say."
+     },
+     {
+      "title": "Photography, Film and New Media",
+      "intro": "Photography, announced in 1839, broke painting's monopoly on depicting reality and eventually became the dominant image medium of the planet. Film added time and sound; digital media added interactivity and infinite copying. Each shift restarted the same argument \u2014 is this art, or just a machine recording? \u2014 and each time artists answered by exploiting what only the new medium can do.",
+      "concepts": [
+       "Photography's claim \u2014 a photograph is indexical: light from the actual scene caused the image, so it carries evidence in a way painting does not. That truth-claim powers documentary and journalism, and makes manipulation (darkroom or Photoshop) ethically charged.",
+       "Photographic seeing \u2014 framing, moment, viewpoint, depth of field. Henri Cartier-Bresson's 'decisive moment' (geometry and gesture aligning for an instant) versus staged, constructed photographs that build scenes for the camera.",
+       "Film language \u2014 shot scale (close-up to extreme long shot), camera movement, editing/montage (meaning created by juxtaposing shots), sound design. Film is collaborative and industrial in a way painting is not; the director-as-author (auteur) idea was a critical invention to claim artistry anyway.",
+       "Video and new media \u2014 video art (Nam June Paik onward), computer-generated imagery, interactive and net art, AI-generated images. Questions shift from 'who made this mark?' to 'who designed this system, and what does participation do?'",
+       "Reproduction and aura \u2014 Walter Benjamin argued mechanical reproduction dissolves the unique artwork's 'aura.' Counterpoint: reproduction also democratized access; most people now meet art first as a screen image, which changes scale, color, and context."
+      ],
+      "example": {
+       "q": "A news photo of a flood, a staged fine-art photograph of a flooded room, and a phone video of the same flood go viral. Compare their claims and uses.",
+       "steps": [
+        "News photo: indexical evidence, framed and timed by a photojournalist; its power is 'this happened.' Cropping or staging would be a scandal because the contract is truth.",
+        "Staged art photo: the flood is constructed; its claim is metaphorical \u2014 climate, loss, domestic fragility \u2014 and it is judged like painting: composition, concept, craft. Nobody asks if the room 'really' flooded.",
+        "Phone video: immediacy and point of view ('I am here'), shaky framing as authenticity signal; spreads fastest, verifies least, and can be miscaptioned or recycled from an old flood.",
+        "Same water, three contracts: evidence, artwork, testimony. Reading images well means asking which contract each one offers before believing or judging it."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why did photography initially threaten painters, and how did painting respond?",
+        "a": "Cameras made accurate likenesses cheaper and faster than portrait painters, taking that market. Painting responded by emphasizing what cameras could not do then \u2014 color interpretation, visible brushwork, abstraction, subjective vision \u2014 helping launch modernism."
+       },
+       {
+        "q": "What does editing/montage contribute to film that a single photograph cannot?",
+        "a": "Meaning through sequence: juxtaposing shots creates ideas neither shot contains alone (a face + a bowl of soup = hunger), controls time and rhythm, and builds narrative and suspense across cuts."
+       }
+      ],
+      "takeaway": "Each new medium \u2014 photo, film, digital \u2014 trades uniqueness for reach and forces art to redefine itself around what only it can do."
+     }
     ]
    },
    {
     "module_title": "Art in History",
     "lessons": [
-     "Art of the Ancient World",
-     "The Renaissance and Baroque",
-     "Modernism: Breaking the Rules",
-     "Contemporary Art and Global Voices",
-     "Art, Power and Patronage"
+     {
+      "title": "Art of the Ancient World",
+      "intro": "For most of human history, art served gods, rulers, and the dead \u2014 not galleries. Egyptian tomb painting, Mesopotamian reliefs, Greek temples and statues, and Roman portraits each solved the same problem differently: how to make power and belief visible and durable. Understanding ancient art means reading its conventions as choices, not failures to be realistic: stylization often carried more meaning than likeness.",
+      "concepts": [
+       "Prehistoric beginnings \u2014 cave paintings (Chauvet, Lascaux, ~36,000\u201317,000 years ago) and small carved figures show image-making long before writing or farming; their purposes (ritual, teaching, magic, storytelling) are debated, but the skill is not.",
+       "Egypt: permanence \u2014 art for eternity. Composite view (head in profile, eye frontal, torso frontal) shows each body part at its most informative angle; scale signals importance (pharaoh largest); strict canon of proportions held for millennia because the afterlife demanded recognizable, complete images.",
+       "Mesopotamia: narrative power \u2014 Assyrian palace reliefs carve kings hunting lions and besieging cities in registers; the Code of Hammurabi stele pairs law text with the king receiving authority from a god. Art as state record and intimidation.",
+       "Greece: the human measure \u2014 from stiff Archaic kouroi to Classical contrapposto (weight shift, relaxed naturalism: Polykleitos, the Parthenon sculptures) to Hellenistic drama and emotion (Laoco\u00f6n). Temples proportioned like bodies; democracy and philosophy in visual form.",
+       "Rome: realism and empire \u2014 veristic portrait busts (every wrinkle, signaling experience and virtue), concrete engineering (arches, vaults, the Pantheon's dome), triumphal arches and columns narrating conquest, and copying Greek works at scale for villas and public spaces."
+      ],
+      "example": {
+       "q": "Compare an Egyptian wall painting of a pharaoh and a Classical Greek statue of an athlete: what does each culture's style reveal about its values?",
+       "steps": [
+        "Egyptian painting: composite view, hierarchical scale, flat registers, unchanging canon. The pharaoh is not a moment but an eternal office; accuracy means completeness and recognizability for the afterlife, not optical realism.",
+        "Greek statue: contrapposto, modeled musculature, balanced proportions, free-standing in real space. The athlete is an ideal human body at a moment of poised rest \u2014 human excellence as a worthy subject in itself.",
+        "Neither is 'more advanced' in a simple line: Egypt could model naturalistically (Amarna period proves it) and chose convention for religious reasons; Greece chose naturalism for philosophical ones.",
+        "Style is ideology made visible: permanence and divine order versus human measure and civic competition."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why are figures in Egyptian art shown with heads in profile but eyes and torsos frontal?",
+        "a": "Composite view: each part is shown from its most characteristic, informative angle so the figure is complete and recognizable \u2014 essential for images meant to function in the afterlife. It is a conceptual, not optical, system."
+       },
+       {
+        "q": "What did Roman veristic portraiture communicate that idealized Greek-style portraits did not?",
+        "a": "Age, experience, and republican virtue: wrinkles and stern features advertised a life of service and ancestry, suiting a culture that honored elders and lineage over youthful perfection."
+       }
+      ],
+      "takeaway": "Ancient styles are worldviews: Egypt for eternity, Greece for the human ideal, Rome for power and record \u2014 convention is meaning, not limitation."
+     },
+     {
+      "title": "The Renaissance and Baroque",
+      "intro": "Between roughly 1400 and 1700, European art reinvented itself twice. The Renaissance recovered classical antiquity, invented linear perspective, and studied anatomy to make images that behave like windows onto rational space. The Baroque that followed kept the skill but aimed it at drama \u2014 swirling movement, theatrical light, and emotion designed to overwhelm. Together they set the visual grammar the West still uses.",
+      "concepts": [
+       "Linear perspective \u2014 Brunelleschi and Alberti codified converging orthogonals to a vanishing point, making measurable, unified space on a flat panel (Masaccio, Leonardo's Last Supper). The viewer is given a fixed, privileged viewpoint \u2014 a new idea about human centrality.",
+       "Humanism and anatomy \u2014 revival of Greek/Roman texts and bodies; artists dissect, study proportion (Leonardo, Michelangelo), and sign their works as individual geniuses rather than anonymous craftsmen. Oil paint and printmaking spread the new style.",
+       "High Renaissance balance \u2014 Leonardo, Michelangelo, Raphael: harmonious composition, idealized figures, calm grandeur (Sistine ceiling, School of Athens). Patronage by popes, Medici, and courts funded it; art and power intertwined.",
+       "Baroque drama \u2014 Counter-Reformation Catholicism and absolutist courts wanted art that moves: Caravaggio's tenebrism (violent light/dark), Bernini's marble in motion, Rubens's fleshy energy, diagonal compositions, foreshortening, and illusionistic ceilings that burst architecture open.",
+       "Dutch Golden Age counterpoint \u2014 Protestant, mercantile Netherlands produced smaller, secular works for middle-class buyers: landscapes, still lifes (vanitas reminders of mortality), portraits, and Vermeer's quiet interiors \u2014 a market, not just patrons."
+      ],
+      "example": {
+       "q": "Compare Leonardo's Last Supper (1495\u201398) and a Caravaggio religious scene (c. 1600) as uses of space and light.",
+       "steps": [
+        "Leonardo: one-point perspective converges behind Christ's head; architecture is measured, figures arranged in calm groups, light even and rational. Space itself argues that this moment is ordered and central to history.",
+        "Caravaggio: figures crowd the foreground, half-swallowed by black background; a single harsh light source models faces and hands like a stage spotlight. Space is compressed and unknowable; the event feels immediate and physical.",
+        "Same faith, different strategies: Renaissance clarity persuades the intellect; Baroque drama seizes the emotions \u2014 fitting a church fighting the Reformation for hearts.",
+        "Technique follows purpose: perspective geometry versus chiaroscuro theater."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What did linear perspective change about the viewer's relationship to a painting?",
+        "a": "It constructed a single, fixed viewpoint from which space resolves perfectly, positioning the viewer as a rational observer at the center of a measurable world \u2014 a visual counterpart to humanist ideas about human centrality."
+       },
+       {
+        "q": "Why did Dutch Baroque painting favor still lifes and landscapes over huge altarpieces?",
+        "a": "The buyers were prosperous merchants and middle-class households in a Protestant republic, not popes and kings; churches were plain, homes wanted decoration, and smaller secular genres fit domestic walls and budgets."
+       }
+      ],
+      "takeaway": "Renaissance art rationalized space and the body; Baroque art weaponized light and movement for drama \u2014 skill in service of two different persuasions."
+     },
+     {
+      "title": "Modernism: Breaking the Rules",
+      "intro": "From the 1860s to the 1960s, Western artists systematically broke rules that had held for centuries: accurate perspective, natural color, finished surfaces, recognizable subjects, even the idea that art must be a unique handmade object. Modernism was not one style but a century of experiments \u2014 Impressionism, Cubism, abstraction, Dada, Surrealism, Abstract Expressionism \u2014 driven by photography, industrial cities, world wars, and new ideas about perception and the unconscious.",
+      "concepts": [
+       "Impressionism \u2014 Monet and peers painted outdoors, broken brushstrokes of unmixed color capturing light's momentary effects; subjects became modern leisure and landscape. The sketch-like finish scandalized academies that prized polished history painting.",
+       "Post-Impressionism to Fauvism/Expressionism \u2014 C\u00e9zanne rebuilt nature as geometric structure; Van Gogh and Gauguin made color emotional and symbolic; Matisse's Fauves ('wild beasts') used arbitrary, saturated color; German Expressionists distorted form for anxiety and social critique.",
+       "Cubism \u2014 Picasso and Braque fractured objects into geometric facets seen from multiple viewpoints at once, abandoning single-point perspective. Collage followed, pasting newspaper and chair-caning into paintings and blurring art/reality.",
+       "Abstraction \u2014 Kandinsky, Mondrian, Malevich removed recognizable subject matter entirely, arguing line, color, and shape alone could carry spiritual or universal meaning. Mondrian's grids and Kandinsky's improvisations are opposite poles: order vs. music.",
+       "Dada, Surrealism, and after \u2014 Dada answered WWI with absurdity and anti-art (Duchamp); Surrealism mined dreams and the unconscious (Dal\u00ed, Magritte, automatic drawing); post-WWII Abstract Expressionism (Pollock's drip, Rothko's color fields) shifted art's center to New York and made the act of painting the subject."
+      ],
+      "example": {
+       "q": "Trace one rule \u2014 'a painting shows one viewpoint of a recognizable scene' \u2014 through Impressionism, Cubism, and abstraction.",
+       "steps": [
+        "Impressionism keeps the scene recognizable but dissolves solid form into light and color sensations; viewpoint remains single, but the moment matters more than the object.",
+        "Cubism keeps objects (guitar, bottle, face) barely legible while multiplying viewpoints: front, side, and top coexist in fractured planes. The rule of single viewpoint is deliberately broken.",
+        "Abstraction drops the recognizable scene altogether: Mondrian's red-yellow-blue grid refers to universal harmony, not to a place. Painting becomes its own reality rather than a window.",
+        "Each step was argued as honesty \u2014 to perception, to knowledge of objects, to pure form \u2014 not mere rebellion. Modernism's breaks were claims about truth."
+       ]
+      },
+      "practice": [
+       {
+        "q": "How did photography push painting toward modernism?",
+        "a": "By taking over accurate depiction cheaply, photography freed (and forced) painters to justify painting differently: subjective color, visible process, multiple viewpoints, abstraction \u2014 things a camera then could not do."
+       },
+       {
+        "q": "What distinguishes Dada from the other modernist movements?",
+        "a": "Dada was anti-art: reacting to WWI's slaughter, it used nonsense, chance, and readymades to mock the culture and institutions that produced the war, questioning whether 'art' itself deserved reverence."
+       }
+      ],
+      "takeaway": "Modernism broke depiction's rules one by one \u2014 finish, color, viewpoint, subject, objecthood \u2014 each break claiming a new kind of truth."
+     },
+     {
+      "title": "Contemporary Art and Global Voices",
+      "intro": "Contemporary art \u2014 roughly art of the present, from the 1960s onward \u2014 has no single style, capital, or medium. Pop Art embraced mass media, Minimalism reduced form to industrial geometry, Conceptual Art made the idea the work, and feminist, postcolonial, and global artists challenged who gets to make art and whose history counts. Biennials from Venice to Dakar and the internet now circulate work instantly, and the market's prices make headlines that distort as much as they reveal.",
+      "concepts": [
+       "Pop and Minimalism \u2014 Warhol and Lichtenstein used advertising/comic imagery and silkscreen repetition to ask whether consumer culture is art's subject or its replacement; Judd and Flavin used industrial materials and serial forms, removing the artist's hand and expressive gesture.",
+       "Conceptual art \u2014 the idea or instruction is the work (Sol LeWitt's wall drawings executed by others; Joseph Kosuth's chair/photo/definition). Documentation and certificates replace unique objects, complicating ownership.",
+       "Identity and critique \u2014 feminist art (Judy Chicago's Dinner Party), Black, Latino, Indigenous, and queer artists, and postcolonial practices reclaim histories and expose museum/ canon exclusions. The Guerrilla Girls used statistics and gorilla masks to shame art-world sexism and racism.",
+       "Global contemporary \u2014 art centers multiplied: Lagos, Seoul, S\u00e3o Paulo, Mumbai, and diaspora scenes; biennials and fairs globalized careers while raising questions about spectacle, tourism, and who profits. Materials range from textiles and ceramics (once demoted as 'craft') to AI and bio-art.",
+       "Art and the market \u2014 auction records, speculation, and art as asset class coexist with community, activist, and socially engaged practice that may produce no sellable object at all. Price is a fact about demand, not a verdict on quality."
+      ],
+      "example": {
+       "q": "A contemporary artist exhibits a room containing a woven textile made with a women's cooperative, a video of the makers speaking, and a wall text of their names and wages. Analyze it as contemporary practice.",
+       "steps": [
+        "Medium: textile \u2014 historically demoted as women's craft \u2014 is presented as art, challenging the fine-art/craft hierarchy (a feminist and global-contemporary move).",
+        "Authorship: credit is shared with the cooperative, and wages are disclosed; the work critiques the single-genius model and the market's hidden labor.",
+        "Form: object + video + text means the piece is installation and documentary at once; removing the video would change its meaning, so documentation is part of the work.",
+        "Judgment criteria shift: besides visual quality, viewers weigh ethics, collaboration, and historical correction. Disagreement about those weights is itself a contemporary-art debate."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What makes Conceptual art hard for museums and collectors to handle?",
+        "a": "If the work is an idea or instruction, there may be no unique object to own or preserve \u2014 only documentation, certificates, and rights to re-execute. Authenticity becomes legal and archival rather than material."
+       },
+       {
+        "q": "Why is 'contemporary' not just a synonym for 'modern'?",
+        "a": "Modernism names a historical period/movement (c. 1860s\u20131960s) with shared commitments to innovation and breaking rules. Contemporary means art of now, which is plural \u2014 many styles, places, and positions at once, including critiques of modernism itself."
+       }
+      ],
+      "takeaway": "Contemporary art is plural and global: idea, identity, collaboration, and critique stand beside object-making, and no single style rules."
+     },
+     {
+      "title": "Art, Power and Patronage",
+      "intro": "Art rarely pays for itself. Someone commissions, funds, houses, censors, or buys it \u2014 pharaohs, popes, kings, corporations, governments, collectors, crowdfunding strangers \u2014 and that someone shapes what gets made. Patronage is not a corruption of pure art; it is art's normal condition across history. Reading who paid, and what they wanted said, is essential to reading the work.",
+      "concepts": [
+       "Sacred and royal patronage \u2014 temples, cathedrals, palace portraits, and triumphal monuments legitimized rulers and faiths. Michelangelo's Sistine ceiling is theology and papal propaganda at once; Versailles staged Louis XIV's absolute monarchy.",
+       "Civic and corporate patrons \u2014 city-states (Florence), guilds, and later banks and corporations commission public art and collections to signal identity and prestige. Percent-for-art programs require public buildings to include art.",
+       "The market and the dealer \u2014 from Dutch Golden Age open markets to today's galleries, fairs, and auctions: artists produce speculatively for buyers, which rewards recognizable 'brand' styles and can punish slow or unsellable work.",
+       "State support and censorship \u2014 arts councils and public broadcasters fund what markets won't, but governments also censor, defund, or demand propaganda (Nazi 'degenerate art' exhibitions; Soviet socialist realism). Freedom and funding are perennially negotiated.",
+       "Propaganda and protest \u2014 posters, monuments, and murals persuade; removing or toppling monuments is also a visual act. Who is monumentalized in public space, and who is absent, is a political fact artists and citizens contest."
+      ],
+      "example": {
+       "q": "A city proposes a heroic bronze statue of a controversial historical figure for its main square, funded by a private donor. Analyze the patronage and power questions before judging the sculpture.",
+       "steps": [
+        "Patron: a private donor funding public space buys influence over civic memory; ask what conditions, anonymity, and approval rights attach, and whether the public had a say.",
+        "Form: heroic bronze on a pedestal is a traditional language of honor \u2014 the medium itself argues the figure deserves reverence, before any plaque is read.",
+        "Site: the main square is prime symbolic real estate; placing one figure there demotes others and tells daily passersby whose story the city centers.",
+        "Alternatives: a contextual plaque, a counter-monument, rotating commissions, or a community process each redistribute power differently. The debate is about memory and authority, not only aesthetics."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Give one example of patronage enabling great art and one of it constraining art.",
+        "a": "Enabling: Medici and papal commissions funded Michelangelo and Raphael at a scale no market then could. Constraining: Soviet socialist realism required optimistic, legible depictions of workers and leaders, punishing abstraction and dissent."
+       },
+       {
+        "q": "Why do arguments over public monuments get so heated if they are 'just statues'?",
+        "a": "Because monuments are public speech in durable form: they declare who a community honors in shared space. Removing or adding one revises collective identity, which is why both sides treat bronze as a political act, not decoration."
+       }
+      ],
+      "takeaway": "Follow the money and the permission: patrons shape subjects, styles, sites, and survival \u2014 power is part of every work's meaning."
+     }
     ]
    },
    {
     "module_title": "Art and Meaning",
     "lessons": [
-     "Art and Identity",
-     "Art and Social Change",
-     "Art and Religion",
-     "Museums: Who Decides What Matters?",
-     "Final Project: Curate Your Own Mini-Exhibition"
+     {
+      "title": "Art and Identity",
+      "intro": "Artists have always pictured who they are \u2014 and who they are told to be. Self-portraits, family photographs, clothing, language, and inherited traditions become materials for exploring race, gender, sexuality, disability, faith, class, and nation. Identity in art is not just subject matter; it also asks who is behind the camera or brush, who is represented and how, and who the imagined audience is.",
+      "concepts": [
+       "Self-portraiture \u2014 from Rembrandt's aging face to Frida Kahlo's symbolic self-images to Cindy Sherman's costumed personas, the self-portrait can record appearance, construct a myth, or expose identity as performance.",
+       "Representation and stereotype \u2014 images teach viewers what groups 'look like.' Artists from underrepresented communities often work against inherited stereotypes, reclaiming imagery (Kehinde Wiley's heroic portraits of Black sitters in Old Master poses) or exposing the machinery of looking (the 'male gaze').",
+       "Cultural heritage and hybridity \u2014 diaspora and Indigenous artists negotiate tradition and contemporary life: reviving techniques, mixing languages and iconographies, refusing the demand to be either 'authentic' relic or fully assimilated.",
+       "The body \u2014 performance and photography use the artist's own body to address gender, illness, aging, and vulnerability (Ana Mendieta, Hannah Wilke). Consent, audience, and documentation become ethical parts of the work.",
+       "Authorship and access \u2014 identity also concerns who gets trained, exhibited, collected, and written into history. Recovering overlooked artists changes the canon, not just the checklist."
+      ],
+      "example": {
+       "q": "Compare a traditional commissioned portrait of a nobleman with Kehinde Wiley's portrait of a young Black man in the same pose, scale, and ornate frame.",
+       "steps": [
+        "Shared language: heroic scale, equestrian or standing pose, rich background pattern, gilt frame \u2014 the visual vocabulary of power and permanence.",
+        "Substitution: placing a contemporary Black sitter, in street clothes, inside that vocabulary asserts that he, too, merits monumental portraiture \u2014 and exposes how rarely museums offered it.",
+        "Agency: Wiley's sitters often choose poses from art-history books, so identity is negotiated, not merely assigned by the painter.",
+        "Effect: the painting works on two levels \u2014 a striking portrait, and a critique of portraiture's history. Identity art often operates exactly in that double register."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What is the 'male gaze' critique in art and film?",
+        "a": "The argument (Laura Mulvey, 1975) that much visual culture positions women as objects to be looked at by an assumed male viewer, shaping poses, framing, and narrative. Feminist artists responded by seizing the camera/brush and depicting women as subjects with their own looking."
+       },
+       {
+        "q": "Why can reviving a traditional technique be a contemporary statement, not nostalgia?",
+        "a": "When a technique was suppressed by colonization or devalued as craft, practicing it publicly reclaims heritage and asserts continuity and sovereignty \u2014 the act carries present political meaning beyond the object's beauty."
+       }
+      ],
+      "takeaway": "Identity art asks who makes, who is shown, how, and for whom \u2014 turning portraiture and tradition into arguments about belonging and power."
+     },
+     {
+      "title": "Art and Social Change",
+      "intro": "Art changes societies slowly and sometimes suddenly: a poster recruits an army, a photograph ends a policy debate, a mural reclaims a neighborhood wall, a song becomes an anthem. Social-change art ranges from state propaganda to grassroots protest graphics to long, quiet work in communities. Its effectiveness is hard to measure \u2014 which is precisely why claims for and against it need evidence, not slogans.",
+      "concepts": [
+       "Protest graphics \u2014 posters, placards, stencils, and memes are cheap, reproducible, and legible at a glance (Shepard Fairey's HOPE poster, 2008; AIDS activist graphics of ACT UP). Design constraints \u2014 one image, few words \u2014 are the point.",
+       "Documentary witness \u2014 photographs and films of war, poverty, and injustice (Dorothea Lange's Migrant Mother; civil-rights photography) create public evidence and pressure. Ethical questions follow: consent, dignity, and whether suffering is being aestheticized.",
+       "Murals and public art \u2014 Mexican muralism (Rivera, Orozco, Siqueiros) painted national history on public walls; community murals today involve residents in design and painting, so process builds the social fabric the image depicts.",
+       "Participatory / socially engaged practice \u2014 the artwork is a situation: meals, workshops, gardens, legal clinics (Theaster Gates, Tania Bruguera). Outcomes are relationships and resources, not objects; documentation and evaluation are contested.",
+       "Censorship and backlash \u2014 social art often provokes removal, defunding, or arrest, which can amplify its message (the Streisand effect) or silence it. Anticipating response is part of the practice, and safety of participants is an ethical duty."
+      ],
+      "example": {
+       "q": "A neighborhood group wants to stop a highway through their park. Design an art-based campaign and state how you would judge whether it worked.",
+       "steps": [
+        "Images: a simple, repeatable motif (a tree with roots spelling the park's name) for posters, T-shirts, and stencils \u2014 recognizable in a thumbnail and from a moving car.",
+        "Witness: residents photograph and film the park's daily life \u2014 elders, leagues, festivals \u2014 building an archive that counters the official claim that the land is 'underused.'",
+        "Participation: a community mural on the park's wall, painted in public sessions, turns supporters into co-authors and creates press-friendly events that are also organizing meetings.",
+        "Evaluation: track intermediate outcomes (attendance, press coverage, officials' statements, coalition growth) and the final decision, while admitting art is one factor among legal, economic, and political ones. Claim contribution, not sole credit."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why are posters and stencils so central to protest art?",
+        "a": "They are cheap, fast, reproducible without permission, and readable at a distance or in a photo \u2014 matching protest's constraints of low budget, urgency, and the need to communicate to strangers instantly."
+       },
+       {
+        "q": "Name an ethical risk in documentary art about suffering, and a safeguard.",
+        "a": "Risk: exploiting subjects' pain for the artist's career or viewers' voyeurism, without consent or benefit to those depicted. Safeguards: informed consent, collaboration, sharing proceeds/access, and depicting agency and context, not only misery."
+       }
+      ],
+      "takeaway": "Art for social change works through image, witness, and participation \u2014 judge it by evidence of contribution, and guard the dignity of those it depicts."
+     },
+     {
+      "title": "Art and Religion",
+      "intro": "For millennia, religion was art's greatest patron and subject: temples, icons, illuminated manuscripts, mosque calligraphy, Hindu sculpture, Buddhist mandalas. Sacred art does not merely illustrate beliefs; it mediates them \u2014 focusing prayer, teaching stories to the illiterate, housing presence. Different faiths' rules about images (including prohibitions) have produced radically different visual cultures, all of them art.",
+      "concepts": [
+       "Icon and idol debates \u2014 Byzantine iconoclasm (8th\u20139th c.) fought over whether images of Christ and saints aid devotion or become idolatry; the eventual Orthodox defense of icons shaped Eastern Christian art. Similar tensions recur in many traditions and reformations.",
+       "Aniconism and calligraphy \u2014 Islam generally avoids depicting God and, in sacred contexts, living beings; the result is a supreme art of calligraphy, geometry, and arabesque covering mosques and manuscripts \u2014 abstraction as theology, not decoration.",
+       "Narrative and teaching \u2014 stained glass, fresco cycles, and sculpture portals taught biblical stories visually ('the Bible of the illiterate'); Hindu temple sculpture and Buddhist jataka reliefs do analogous work for their traditions.",
+       "Sacred space \u2014 architecture choreographs ritual: orientation toward Mecca or east, processional paths, light and acoustics, thresholds between public and holy. Experiencing the space is part of the belief.",
+       "Art after secularization \u2014 religious imagery persists in contemporary art (quoted, critiqued, mourned, revived), and museums now house altarpieces whose devotional function has become art-historical. Context changes meaning without erasing origin."
+      ],
+      "example": {
+       "q": "Compare a Byzantine icon of Christ, an Ottoman mosque interior, and a Gothic cathedral's stained glass as three solutions to picturing the sacred.",
+       "steps": [
+        "Icon: a frontal, gold-ground face, meant for veneration and prayer; flatness and gold signal heaven, not earthly space. The image is a window/presence, not a portrait from life.",
+        "Mosque interior: no figures; Qur'anic calligraphy, geometric tile, and arabesque create infinite pattern suggesting divine unity and order, while the mihrab orients prayer. Absence of image is the theological statement.",
+        "Stained glass: colored light narrates saints' lives to a largely illiterate congregation; the building itself glows, making light a material symbol of the divine.",
+        "Three theologies, three visual logics: presence through the face, unity through pattern and word, teaching through luminous story. None is a failed version of another."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is Islamic sacred art dominated by calligraphy and geometry rather than figures?",
+        "a": "Traditional interpretation discourages depicting God and, in religious settings, living beings, to avoid idolatry. Artistic energy flowed into the written word (Qur'an), geometric pattern, and arabesque, which evoke divine order and infinity without images."
+       },
+       {
+        "q": "What changes when an altarpiece moves from a church to a museum?",
+        "a": "Its function shifts from devotional focus within ritual, architecture, and community to an object of aesthetic/historical study under neutral light. Preservation and access improve; the original use, setting, and many meanings are lost or must be reconstructed by labels."
+       }
+      ],
+      "takeaway": "Sacred art embodies theology in form \u2014 face, pattern, light, space \u2014 and even image prohibitions generate great visual cultures."
+     },
+     {
+      "title": "Museums: Who Decides What Matters?",
+      "intro": "Museums look neutral \u2014 quiet rooms, white walls, authoritative labels \u2014 but every element is a decision: what was collected, what was left out, how it is classified, whose name is on the wall. Museums preserve heritage and educate millions; they also historically absorbed looted and colonially taken objects and canonized a narrow slice of makers. Understanding museums means seeing curation as argument.",
+      "concepts": [
+       "Collecting and canon \u2014 acquisition budgets, donor tastes, and curators' training decide what survives and is shown. The 'canon' of masterpieces is partly quality, partly this filtering; recovering excluded artists revises it.",
+       "Classification \u2014 hanging by nation, period, medium, or theme tells different stories. Placing a mask in 'primitive art' versus beside modernist painting that borrowed from it changes its status and meaning.",
+       "Provenance and restitution \u2014 many holdings arrived via colonial violence, war loot, or dubious sales (Benin Bronzes, Parthenon sculptures, Nazi-looted art). Provenance research and repatriation claims are now central museum work, with legal and ethical stakes.",
+       "The label and the building \u2014 wall text voice (who speaks?), architecture (temple-like stairs vs. open community space), ticket price, and location all signal who the museum is for. Community curation and free admission are deliberate counter-moves.",
+       "Preservation vs. access \u2014 light, handling, and travel damage objects; storage keeps most of most collections unseen. Digitization widens access while raising questions about rights, sacred restrictions, and whether a scan substitutes for return."
+      ],
+      "example": {
+       "q": "A museum holds a ceremonial object taken during a colonial punitive expedition, now its most visited piece. Lay out the decision space responsibly.",
+       "steps": [
+        "Establish provenance: research and publish how it was acquired; 'collected' euphemisms hide violence. Transparency is the minimum, whatever the outcome.",
+        "Consult source community: descendants and cultural authorities may seek return, shared stewardship, restricted display, or continued exhibition with their interpretation \u2014 their standing differs from general public opinion.",
+        "Weigh claims: legal title under current law, ethical claims from coercive taking, preservation capacity, and educational value of display in each location. These can conflict; naming them honestly beats pretending one settles all.",
+        "Decide and document: return, long-term loan, co-curation, or retention with revised interpretation \u2014 each is a precedent. The label should state the history and the decision, not erase it."
+       ]
+      },
+      "practice": [
+       {
+        "q": "How can hanging/classification change a work's meaning without touching the work?",
+        "a": "Context supplies interpretation: the same textile in a design gallery reads as pattern innovation; in an ethnography hall as cultural artifact; beside contemporary feminist art as reclaimed craft. Neighbors and labels frame what viewers notice and value."
+       },
+       {
+        "q": "What is provenance, and why does it matter beyond ownership paperwork?",
+        "a": "The documented history of an object's ownership and movement. Gaps or violent transfers undermine legitimacy, affect legal claims and insurance/loans, and are part of the object's true story that honest display should tell."
+       }
+      ],
+      "takeaway": "Museums argue through collecting, classifying, and labeling; provenance and restitution ask whether preservation justifies possession \u2014 curation is never neutral."
+     },
+     {
+      "title": "Final Project: Curate Your Own Mini-Exhibition",
+      "intro": "Curation is applied art appreciation: selecting works, sequencing them, and writing the connective tissue that turns a group of objects into an argument. Your final project \u2014 a mini-exhibition of five to eight works around a theme \u2014 tests every skill in this course: slow looking, formal analysis, historical context, and judgment, now in service of an audience. A good exhibition teaches viewers to see something they could not see from any single work alone.",
+      "concepts": [
+       "Thesis first \u2014 choose a claim, not just a topic: not 'water in art' but 'three centuries of artists using water to picture uncertainty.' Every selection must earn its place by advancing the thesis.",
+       "Selection and exclusion \u2014 five to eight works maximum; each must differ enough to add information and cohere enough to converse. Document why near-misses were cut; exclusion is curation's invisible half.",
+       "Sequence and juxtaposition \u2014 order creates narrative: chronological, thematic, or formal (color/line echoes). Placing two works side by side is an assertion; check what assertion you are making.",
+       "Interpretive writing \u2014 a 150-word introductory panel (thesis, stakes, route) plus 60\u201380-word labels per work: identify (artist, title, date, medium), then one observation and one connection to the thesis. Write for an intelligent non-specialist; define jargon or drop it.",
+       "Ethics and practicalities \u2014 credit sources and rights for reproductions, note provenance concerns where relevant, consider accessibility (alt text, readable type, step-free route if physical), and state your criteria so viewers can disagree productively."
+      ],
+      "example": {
+       "q": "Build a sample five-work exhibition plan on the thesis: 'Artists use windows to picture the boundary between inner life and the world.'",
+       "steps": [
+        "Select across time/media: a Dutch interior with a window (Vermeer-type), Caspar David Friedrich's Woman at a Window (1822), Edward Hopper's rooms, a contemporary photograph of a lit apartment window at night, and an installation using an actual window frame.",
+        "Sequence: start with Friedrich (figure seen from behind, viewer shares her looking), then Dutch interior (window as light and morality), Hopper (window as isolation), photograph (window as surveillance/privacy), installation (visitor stands in the frame).",
+        "Labels: each names the formal device (back view, light source, framing rectangle) and ties it to the thesis with one sentence; the intro panel states the claim and invites viewers to test it.",
+        "Exclusion note: a famous stained-glass window was cut \u2014 beautiful, but its window is sacred light, not inner/outer boundary \u2014 showing the thesis disciplined the choices."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Your exhibition has twelve works you love but the limit is eight. How do you cut?",
+        "a": "Cut works that duplicate another's point, however beloved; keep the set that maximizes variety of period/medium/viewpoint in service of the thesis. If two works make the same argument, keep the stronger or more surprising one and note the cut in your rationale."
+       },
+       {
+        "q": "What makes a good object label versus a mini-lecture?",
+        "a": "A label identifies the work, points to something specific to look at, and connects it to the exhibition thesis in plain language \u2014 it sends eyes back to the object. A mini-lecture recites biography and general history the viewer cannot see, replacing looking with reading."
+       }
+      ],
+      "takeaway": "Curate by thesis: select ruthlessly, sequence deliberately, write to send viewers back to the works \u2014 that is art appreciation made public."
+     }
     ]
    }
   ],
@@ -13490,7 +14090,7 @@
    "project": true
   },
   "mastery_rubric": "Analyze works using the elements and principles of art, place them in historical context, and curate and justify a small exhibition with a written rationale. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-14)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-12-12)"
  },
  "HUM201": {
   "modules": [
