@@ -20871,43 +20871,703 @@
    {
     "module_title": "Managerial Accounting Foundations",
     "lessons": [
-     "Managerial vs. Financial Accounting",
-     "Cost Classifications: Fixed, Variable and Mixed",
-     "Cost Behavior and the Relevant Range",
-     "The Contribution Margin Income Statement",
-     "Cost-Volume-Profit Analysis"
+     {
+      "title": "Managerial vs. Financial Accounting",
+      "intro": "Financial accounting looks outward: it produces standardized statements so investors, lenders, and regulators can judge a whole company. Managerial accounting looks inward: it produces whatever information managers need to plan, run, and improve operations, in whatever form is most useful. The same transactions feed both systems, but the audiences, rules, time focus, and level of detail differ so much that a report perfect for one purpose can mislead in the other. This lesson draws the boundary and shows why internal decisions need their own numbers.",
+      "concepts": [
+       "Audience and rules \u2014 financial accounting serves external users and must follow GAAP (or IFRS), with audits and strict formats. Managerial accounting serves internal managers, follows no external rulebook, and is judged only by whether it improves decisions.",
+       "Time orientation \u2014 financial statements report the past, usually a quarter or year already ended. Managerial reports emphasize the future: budgets, forecasts, and what-if analyses, alongside current operating data.",
+       "Level of detail \u2014 financial accounting aggregates the whole entity into a few statements. Managerial accounting slices by product, customer, department, shift, or machine, because managers act on parts, not just totals.",
+       "Precision vs. timeliness \u2014 external reports must be verifiable and precise, even if they arrive weeks later. Internal reports often trade some precision for speed: a good estimate today beats an exact number after the decision window closes.",
+       "Behavioral focus \u2014 managerial accounting is designed to influence behavior through budgets, targets, and performance measures. How a measure is defined changes what people do, so design is part of the craft."
+      ],
+      "example": {
+       "q": "A coffee roaster's annual income statement shows a healthy overall profit, yet the owner suspects one wholesale customer loses money. Which accounting system answers her question, and how?",
+       "steps": [
+        "The financial statements cannot answer it: they aggregate all customers, and GAAP does not require customer-level profit.",
+        "Managerial accounting builds a customer profitability report: that customer's revenue minus product cost, delivery, special packaging, sales visits, and payment-term costs.",
+        "Suppose revenue is $48,000, product cost $31,000, and traceable serving costs $19,500. The customer actually loses $2,500 a year despite looking large.",
+        "The owner can now reprice, set a minimum order, or drop the account \u2014 a decision the external statements never even raised."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A manager wants a daily report of scrap by machine, estimated within the hour. Is this managerial or financial accounting, and why?",
+        "a": "Managerial accounting. It is internal, detailed by machine, timely rather than audited, and in a format chosen for operational control \u2014 none of which GAAP financial reporting provides."
+       },
+       {
+        "q": "Why can a managerial report legitimately use estimates that would be unacceptable in published financial statements?",
+        "a": "Because its users are inside the firm, understand the assumptions, and need the information before a decision deadline. Relevance and timeliness outweigh verifiable precision for internal use, whereas external users need standardized, auditable numbers."
+       }
+      ],
+      "takeaway": "Financial accounting reports the whole firm to outsiders under strict rules; managerial accounting gives insiders detailed, timely, future-oriented numbers for decisions."
+     },
+     {
+      "title": "Cost Classifications: Fixed, Variable and Mixed",
+      "intro": "Before you can predict what a decision will cost, you must know how each cost behaves when activity changes. Variable costs move in proportion to activity, fixed costs stay put within a range, and mixed costs contain both elements. Classifying costs correctly is the foundation for budgeting, pricing, and break-even analysis \u2014 misclassify rent as variable or materials as fixed and every forecast built on top will be wrong in a predictable, expensive direction.",
+      "concepts": [
+       "Variable costs \u2014 total changes in direct proportion to activity while cost per unit stays constant: direct materials, hourly labor paid per unit, sales commissions. Double production, double total materials cost.",
+       "Fixed costs \u2014 total stays constant within the relevant range while cost per unit falls as volume rises: rent, insurance, salaried supervision, straight-line depreciation. The per-unit fixed cost is an allocation, not a behavior.",
+       "Mixed (semivariable) costs \u2014 a fixed base plus a variable rate: a utility bill with a service charge plus per-kilowatt-hour charges, or a phone plan with a base fee plus data overages.",
+       "Step costs \u2014 fixed over small ranges, then jumping: one supervisor per 15 workers means supervision cost steps up at worker 16, 31, and so on. Over wide ranges they behave partly like variable costs.",
+       "Classification depends on the cost object and time horizon \u2014 labor is variable if workers can be sent home, fixed if guaranteed salaries. In the long run almost all costs become adjustable; 'fixed' always means 'fixed for now, within this range.'"
+      ],
+      "example": {
+       "q": "A bakery pays $3,000 monthly rent, uses $1.20 of ingredients per loaf, and has an electricity bill of $200 base plus $0.10 per loaf baked. Classify each cost and compute total cost at 5,000 and 8,000 loaves.",
+       "steps": [
+        "Rent is fixed: $3,000 at either volume. Ingredients are variable: $1.20 per loaf. Electricity is mixed: $200 fixed plus $0.10 per loaf.",
+        "At 5,000 loaves: rent $3,000 + ingredients $6,000 + electricity ($200 + $500) = $9,700 total, or $1.94 per loaf.",
+        "At 8,000 loaves: rent $3,000 + ingredients $9,600 + electricity ($200 + $800) = $13,600 total, or $1.70 per loaf.",
+        "Total cost rose but cost per loaf fell, because the fixed rent and base electricity were spread over more units \u2014 the signature of fixed costs."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A gym charges members a flat monthly fee and pays instructors per class taught. From the gym's perspective, classify instructor pay and the building lease.",
+        "a": "Instructor pay is variable with respect to classes taught (it rises with each class added). The lease is fixed \u2014 the same total each month regardless of how many classes run, within the lease term."
+       },
+       {
+        "q": "Total fixed costs are $24,000. What is fixed cost per unit at 4,000 units and at 6,000 units, and why does it change?",
+        "a": "$6.00 per unit at 4,000 units and $4.00 per unit at 6,000 units. The total never changed; the same $24,000 is simply spread over more units, so the allocated amount per unit falls."
+       }
+      ],
+      "takeaway": "Variable totals move with activity, fixed totals do not (within a range), and mixed costs do both \u2014 classify first, then forecast."
+     },
+     {
+      "title": "Cost Behavior and the Relevant Range",
+      "intro": "Cost formulas like 'total cost equals $12,000 plus $8 per unit' are approximations that hold only inside a relevant range \u2014 the band of activity where the firm normally operates and its cost structure stays intact. Outside that band, fixed costs step up, overtime premiums kick in, or quantity discounts change variable rates. Managers estimate these formulas from historical data, most simply with the high-low method, and must remember the range limits every time they use them.",
+      "concepts": [
+       "The cost formula \u2014 total cost = fixed cost + (variable rate x activity), written Y = a + bX. Once estimated, it predicts cost at any activity level inside the relevant range.",
+       "Relevant range \u2014 the activity band where assumptions hold. Below it, you might sublet space or cut a shift (fixed costs fall); above it, you add supervisors, rent more space, or pay overtime (fixed and variable rates rise).",
+       "High-low method \u2014 take the highest and lowest activity periods, divide the change in cost by the change in activity to get the variable rate, then solve for fixed cost. Quick, but it uses only two points and can be distorted by unusual months.",
+       "Scattergraphs and regression \u2014 plotting all periods shows whether a straight line fits and reveals outliers; least-squares regression uses every point and is the standard statistical refinement.",
+       "Choosing the activity base \u2014 the driver X must actually cause the cost: machine hours for power, orders processed for shipping, patients for hospital laundry. A weak driver produces a formula that fits history but fails in prediction."
+      ],
+      "example": {
+       "q": "A workshop's maintenance cost was $20,000 at 1,000 machine hours (low) and $36,000 at 3,000 machine hours (high). Estimate the cost formula and predict cost at 2,000 hours.",
+       "steps": [
+        "Variable rate = change in cost / change in activity = ($36,000 - $20,000) / (3,000 - 1,000) = $16,000 / 2,000 = $8 per machine hour.",
+        "Fixed cost = total - variable portion. At the high point: $36,000 - ($8 x 3,000) = $36,000 - $24,000 = $12,000. Check at the low point: $20,000 - $8,000 = $12,000. Consistent.",
+        "Cost formula: Y = $12,000 + $8X. At 2,000 hours, predicted cost = $12,000 + $16,000 = $28,000.",
+        "Use this only within roughly 1,000-3,000 hours; at 6,000 hours a second maintenance crew would likely raise the fixed component."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Using Y = $12,000 + $8X, what is total cost and cost per unit at 1,000 units and at 3,000 units?",
+        "a": "At 1,000 units: $20,000 total, $20.00 per unit. At 3,000 units: $36,000 total, $12.00 per unit. The variable $8 per unit is constant; the fixed $12,000 spreads thinner as volume grows."
+       },
+       {
+        "q": "Why is the high-low method risky when the highest-activity month also had a one-time equipment breakdown?",
+        "a": "The breakdown inflates that month's cost for reasons unrelated to activity, so the slope between the two points overstates the true variable rate and understates fixed cost. Regression or a scattergraph, which use all points and expose outliers, would be safer."
+       }
+      ],
+      "takeaway": "Estimate Y = a + bX from data, but trust it only inside the relevant range where the cost structure that produced it still holds."
+     },
+     {
+      "title": "The Contribution Margin Income Statement",
+      "intro": "The traditional income statement sorts costs by function \u2014 production versus selling and administration \u2014 which is right for external reporting but hides how profit responds to volume. The contribution margin income statement re-sorts the same costs by behavior: variable costs first, then fixed. The difference between sales and variable costs, the contribution margin, is what each sale contributes toward covering fixed costs and then profit. It is the single most useful format for internal decisions.",
+      "concepts": [
+       "Contribution margin \u2014 sales minus all variable costs (production and selling). It can be expressed in total, per unit, or as a ratio of sales, and each form answers a different question.",
+       "Contribution margin ratio \u2014 contribution margin divided by sales. It tells you how much of each additional sales dollar survives variable costs: at a 40% ratio, $10,000 more sales adds $4,000 toward fixed costs and profit, if mix and prices hold.",
+       "Unit contribution margin \u2014 price minus variable cost per unit. Multiply by units to cover fixed costs; this is the engine of break-even analysis.",
+       "Fixed costs shown whole \u2014 they are not allocated to units in this format, which prevents the illusion that fixed cost per unit is a real incremental cost of making one more item.",
+       "Segment margin extension \u2014 subtract traceable fixed costs of a product line or division to get its segment margin, separating what the segment itself earns from common costs it does not control."
+      ],
+      "example": {
+       "q": "A firm sells 10,000 units at $50 each. Variable costs are $30 per unit and fixed costs are $120,000. Build the contribution margin income statement and interpret it.",
+       "steps": [
+        "Sales = 10,000 x $50 = $500,000. Variable costs = 10,000 x $30 = $300,000.",
+        "Contribution margin = $500,000 - $300,000 = $200,000. Per unit it is $20, and the ratio is $200,000 / $500,000 = 40%.",
+        "Net operating income = $200,000 - $120,000 fixed = $80,000.",
+        "Interpretation: each extra unit sold adds $20 to profit (fixed costs already covered), and each extra $1 of sales adds $0.40. If sales rose 10% to $550,000, profit would rise by 40% x $50,000 = $20,000, to $100,000."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Price is $25, variable cost per unit is $15, and fixed costs are $60,000. What is the contribution margin ratio, and how many units cover fixed costs exactly?",
+        "a": "Unit contribution margin is $10, so the ratio is $10 / $25 = 40%. Units to cover fixed costs = $60,000 / $10 = 6,000 units."
+       },
+       {
+        "q": "Why is allocating fixed costs to units dangerous for a decision about accepting one extra order?",
+        "a": "Allocated fixed cost per unit is not incurred again when one more unit is made \u2014 total fixed cost stays the same. Treating it as incremental overstates the order's true cost and can cause rejecting orders that would have added profit."
+       }
+      ],
+      "takeaway": "Sort costs by behavior and the contribution margin tells you exactly what each unit and each sales dollar contribute toward fixed costs and profit."
+     },
+     {
+      "title": "Cost-Volume-Profit Analysis",
+      "intro": "Cost-volume-profit (CVP) analysis connects price, variable cost, fixed cost, volume, and profit into one model that answers the questions managers ask most: How much must we sell to break even? What volume earns a target profit? How much cushion do we have before losses begin? Its assumptions \u2014 constant price, constant variable rate, fixed costs fixed within the range, constant sales mix \u2014 are simplifications, but within those limits the arithmetic is exact and the insights are sharp.",
+      "concepts": [
+       "Break-even point \u2014 the volume where contribution margin exactly equals fixed costs: break-even units = fixed costs / unit contribution margin; break-even sales dollars = fixed costs / contribution margin ratio.",
+       "Target profit volume \u2014 add desired profit to fixed costs in the numerator: units = (fixed costs + target profit) / unit contribution margin. For after-tax targets, gross up the profit by dividing by (1 - tax rate) first.",
+       "Margin of safety \u2014 actual or budgeted sales minus break-even sales, in dollars or percent. It measures how far sales can fall before losses start; a thin margin means high risk.",
+       "Operating leverage \u2014 the degree to which fixed costs dominate the cost structure. High leverage magnifies profit swings: degree of operating leverage = contribution margin / net operating income, approximating the percent profit change per percent sales change.",
+       "Sales mix \u2014 with multiple products, CVP uses a weighted-average contribution margin based on the expected mix. If the mix shifts toward low-margin products, break-even rises even at the same total units."
+      ],
+      "example": {
+       "q": "A product sells for $80, variable cost is $50 per unit, and fixed costs are $180,000. Find break-even units and sales, the volume for $90,000 profit, and the margin of safety if expected sales are 9,000 units.",
+       "steps": [
+        "Unit contribution margin = $80 - $50 = $30. Contribution margin ratio = $30 / $80 = 37.5%.",
+        "Break-even units = $180,000 / $30 = 6,000 units. Break-even sales = 6,000 x $80 = $480,000 (check: $180,000 / 0.375 = $480,000).",
+        "Target profit volume = ($180,000 + $90,000) / $30 = $270,000 / $30 = 9,000 units.",
+        "At expected sales of 9,000 units ($720,000), margin of safety = $720,000 - $480,000 = $240,000, or 33.3% of sales. Sales could fall by a third before losses begin."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Fixed costs are $96,000, price is $40, and variable cost is $24 per unit. What is break-even in units and in sales dollars?",
+        "a": "Unit contribution margin is $16, so break-even is $96,000 / $16 = 6,000 units. Break-even sales = 6,000 x $40 = $240,000 (ratio 40%; $96,000 / 0.40 = $240,000)."
+       },
+       {
+        "q": "A firm has contribution margin of $200,000 and net operating income of $50,000. What is its degree of operating leverage, and what happens to profit if sales rise 10%?",
+        "a": "Degree of operating leverage = $200,000 / $50,000 = 4. A 10% sales increase should raise profit by about 40%, from $50,000 to roughly $70,000, assuming prices, costs, and mix stay constant."
+       }
+      ],
+      "takeaway": "CVP turns price, unit margin, and fixed costs into break-even, target-profit volume, margin of safety, and leverage \u2014 the core planning arithmetic."
+     }
     ]
    },
    {
     "module_title": "Costing Systems",
     "lessons": [
-     "Job-Order Costing",
-     "Process Costing",
-     "Activity-Based Costing",
-     "Cost Allocation and Overhead Rates",
-     "Joint Costs and By-Products",
-     "Lean Accounting in Brief"
+     {
+      "title": "Job-Order Costing",
+      "intro": "When each job is distinct \u2014 a custom home, a legal case, a batch of printed invitations, a repaired engine \u2014 costs must be traced job by job. Job-order costing accumulates direct materials and direct labor on a job cost sheet and applies manufacturing overhead with a predetermined rate, because actual overhead is known only after the period ends but managers need job costs now. It is the costing system of customization, and its logic extends to services as naturally as to factories.",
+      "concepts": [
+       "Job cost sheet \u2014 the record for one job: direct materials requisitioned, direct labor hours and cost, and overhead applied. The sum is the job's total cost; divided by units, its unit cost.",
+       "Predetermined overhead rate \u2014 estimated total manufacturing overhead divided by the estimated total allocation base (direct labor hours, machine hours, direct labor cost), computed before the period begins.",
+       "Overhead applied \u2014 rate times the job's actual use of the base. Applied overhead rarely equals actual overhead; the difference is underapplied or overapplied overhead, usually closed to cost of goods sold at period end if immaterial.",
+       "Work in process flow \u2014 costs move from raw materials to work in process as jobs are worked, to finished goods when jobs complete, and to cost of goods sold when sold. The job sheets of unfinished jobs sum to the work in process balance.",
+       "Service applications \u2014 law firms, hospitals, repair shops, and consultancies job-cost with professional hours as the base and support costs as 'overhead,' enabling pricing and profitability analysis per client or case."
+      ],
+      "example": {
+       "q": "A print shop estimates annual overhead of $240,000 and 12,000 direct labor hours. Job 417 uses $8,000 of materials, 300 direct labor hours costing $4,500, and produces 500 units. Cost the job.",
+       "steps": [
+        "Predetermined overhead rate = $240,000 / 12,000 hours = $20 per direct labor hour.",
+        "Overhead applied to Job 417 = 300 hours x $20 = $6,000.",
+        "Total job cost = direct materials $8,000 + direct labor $4,500 + overhead applied $6,000 = $18,500.",
+        "Unit cost = $18,500 / 500 units = $37 per unit. If the customer was quoted $45 per unit, the job earns $8 per unit before selling and administrative costs."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Estimated overhead is $150,000 and estimated machine hours are 10,000. A job uses 40 machine hours. How much overhead is applied?",
+        "a": "Rate = $150,000 / 10,000 = $15 per machine hour. Applied overhead = 40 x $15 = $600."
+       },
+       {
+        "q": "At year end, actual overhead was $252,000 but only $240,000 was applied. Is overhead underapplied or overapplied, by how much, and what does it mean?",
+        "a": "Underapplied by $12,000: jobs were charged less overhead than actually incurred, so job costs and cost of goods sold are understated until the $12,000 is closed, typically into cost of goods sold."
+       }
+      ],
+      "takeaway": "Job-order costing traces materials and labor to each distinct job and applies overhead at a predetermined rate so job costs are known when decisions are made."
+     },
+     {
+      "title": "Process Costing",
+      "intro": "Oil refineries, paint plants, cereal makers, and paper mills do not make distinct jobs; they run a continuous flow of identical units through departments. Process costing fits that world: accumulate each department's costs for a period, then divide by the equivalent units produced \u2014 counting partially finished units as fractions of whole ones. The equivalent-unit idea is the heart of the method, because at any month end the pipeline is full of half-done work that has consumed some, but not all, of its costs.",
+      "concepts": [
+       "Equivalent units \u2014 the number of complete units that could have been made with the effort expended. Ten units 40% complete for conversion equal four equivalent units of conversion work.",
+       "Separate calculations by cost type \u2014 materials are often added at the start (so work in process is 100% complete for materials) while conversion costs (labor plus overhead) accrue evenly. Each gets its own equivalent units and unit cost.",
+       "Weighted-average method \u2014 blends beginning inventory costs with current period costs and averages over all equivalent units. Simple and common; the FIFO method instead isolates current-period performance.",
+       "Cost flow between departments \u2014 when units transfer out, their accumulated cost transfers with them as 'transferred-in' cost, treated like a material added at the start of the next department.",
+       "Production report \u2014 the department's summary: units to account for, equivalent units, cost per equivalent unit, and assignment of costs to units transferred out and ending work in process. The two cost totals must reconcile."
+      ],
+      "example": {
+       "q": "A department completes 10,000 units and has 2,000 units in ending work in process, 100% complete for materials and 50% for conversion. Materials cost $60,000 and conversion cost $44,000 for the period (no beginning inventory). Find unit costs and assign total cost.",
+       "steps": [
+        "Equivalent units for materials = 10,000 completed + 2,000 x 100% = 12,000. Materials cost per equivalent unit = $60,000 / 12,000 = $5.",
+        "Equivalent units for conversion = 10,000 + 2,000 x 50% = 11,000. Conversion cost per equivalent unit = $44,000 / 11,000 = $4.",
+        "Total unit cost = $5 + $4 = $9. Units transferred out: 10,000 x $9 = $90,000.",
+        "Ending work in process: materials 2,000 x $5 = $10,000, plus conversion 1,000 equivalent units x $4 = $4,000, total $14,000. Reconciliation: $90,000 + $14,000 = $104,000 = $60,000 + $44,000. It balances."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Ending work in process is 4,000 units, 25% complete for conversion, and 16,000 units were completed. What are equivalent units for conversion?",
+        "a": "16,000 + (4,000 x 25%) = 16,000 + 1,000 = 17,000 equivalent units."
+       },
+       {
+        "q": "Why are materials and conversion usually given separate equivalent-unit calculations?",
+        "a": "Because they enter production at different rates \u2014 materials often all at the start, conversion evenly over time \u2014 so a partially finished unit is typically complete for one and partial for the other. One blended percentage would misstate both unit costs."
+       }
+      ],
+      "takeaway": "Process costing divides department costs by equivalent units \u2014 partial units counted as fractions \u2014 separately for materials and conversion."
+     },
+     {
+      "title": "Activity-Based Costing",
+      "intro": "A single plantwide overhead rate based on labor hours quietly assumes every product consumes overhead in proportion to labor. When products differ \u2014 one high-volume and simple, one low-volume and fussy \u2014 that assumption overcosts the simple product and undercosts the complex one, and managers then push exactly the wrong products. Activity-based costing (ABC) fixes this by tracing overhead to the activities that cause it \u2014 setups, inspections, orders, machine runs \u2014 and charging products for the activities they actually use.",
+      "concepts": [
+       "Activity cost pools \u2014 overhead is grouped by activity (machine setups, quality inspections, purchase orders, machining) instead of one lump, each pool with its own cost driver.",
+       "Cost drivers \u2014 the measurable cause of an activity's cost: number of setups, inspection hours, number of orders. A good driver is one products consume in genuinely different proportions.",
+       "Activity rates \u2014 pool cost divided by total driver volume, then applied to each product by its driver usage. This replaces one blunt rate with several precise ones.",
+       "Unit-level vs. batch-level vs. product-level costs \u2014 machining scales with units, setups with batches, engineering support with the existence of a product line. ABC's hierarchy reveals why low-volume products are expensive per unit.",
+       "When ABC matters most \u2014 diverse products, significant overhead, and overhead not driven by volume. If all products are similar, ABC adds bookkeeping without changing decisions; where they differ, it can reverse apparent profitability."
+      ],
+      "example": {
+       "q": "Overhead pools: setups $90,000 for 300 setups, and machining $200,000 for 10,000 machine hours. Product A uses 100 setups and 2,000 machine hours for 5,000 units. Assign overhead to A.",
+       "steps": [
+        "Setup rate = $90,000 / 300 setups = $300 per setup. Machining rate = $200,000 / 10,000 hours = $20 per machine hour.",
+        "Setups assigned to A: 100 x $300 = $30,000. Machining assigned: 2,000 x $20 = $40,000.",
+        "Total overhead for A = $70,000, or $70,000 / 5,000 units = $14 per unit.",
+        "Note the batch effect: if A were made in half as many, larger batches, setup cost per unit would halve \u2014 a lever a plantwide rate would never reveal."
+       ]
+      },
+      "practice": [
+       {
+        "q": "An inspection pool costs $48,000 and 1,200 inspections are performed. Product B requires 150 inspections. How much inspection cost is assigned to B?",
+        "a": "Rate = $48,000 / 1,200 = $40 per inspection. Assigned to B: 150 x $40 = $6,000."
+       },
+       {
+        "q": "Why does a plantwide labor-hour rate tend to overcost high-volume simple products?",
+        "a": "Simple high-volume products consume lots of labor hours but few setups, inspections, and orders. Charging all overhead by labor hours loads them with batch and product-level costs actually caused by complex low-volume products, inflating their unit cost and understating the complex products'."
+       }
+      ],
+      "takeaway": "ABC charges products for the activities they actually consume \u2014 setups, inspections, orders \u2014 instead of spreading all overhead by one volume measure."
+     },
+     {
+      "title": "Cost Allocation and Overhead Rates",
+      "intro": "Support departments \u2014 maintenance, IT, human resources, the cafeteria \u2014 exist to serve producing departments, so their costs must eventually be allocated to products or nothing is fully costed. But allocation is as much about incentives as arithmetic: allocate carelessly and managers dispute bills they cannot control, overuse free services, or cut corners to dodge charges. This lesson covers the main allocation methods and the design choices that make rates fair and useful.",
+      "concepts": [
+       "Direct method \u2014 allocates each service department's cost straight to producing departments, ignoring services exchanged between service departments. Simple, but understates costs where service departments serve each other heavily.",
+       "Step-down method \u2014 allocates service departments one at a time in sequence, partially recognizing inter-service flows. Order matters; usually the department serving the most others goes first.",
+       "Reciprocal method \u2014 solves simultaneous equations to fully recognize mutual services between departments. Most accurate, most complex, and now easy with software.",
+       "Allocation bases should reflect cause and effect \u2014 maintenance by machine hours or work orders, HR by headcount, IT by users or tickets. A base managers can influence gives them a lever; a base they cannot feels like a tax.",
+       "Predetermined vs. actual rates \u2014 charging users a budgeted rate per unit of service (with the service department keeping its own efficiency variance) prevents one department's waste from being billed to another and stabilizes product costs."
+      ],
+      "example": {
+       "q": "Maintenance costs $60,000 and serves Assembly (6,000 machine hours) and Finishing (4,000 machine hours). Allocate by the direct method, then show the predetermined-rate alternative.",
+       "steps": [
+        "Total base = 10,000 machine hours, so the allocation rate is $60,000 / 10,000 = $6 per machine hour.",
+        "Assembly is allocated 6,000 x $6 = $36,000; Finishing 4,000 x $6 = $24,000. The $60,000 is fully assigned.",
+        "Predetermined alternative: budget maintenance at $5.50 per machine hour before the year. Users are charged $5.50 per hour actually used, whatever maintenance really spends.",
+        "If maintenance overspends, the overrun stays in maintenance's variance report instead of inflating Assembly's and Finishing's product costs \u2014 accountability lands where control sits."
+       ]
+      },
+      "practice": [
+       {
+        "q": "HR costs $90,000 and serves departments with 50 and 100 employees respectively. Allocate HR cost by headcount.",
+        "a": "Total headcount is 150, so $90,000 / 150 = $600 per employee. The departments are allocated $30,000 and $60,000 respectively."
+       },
+       {
+        "q": "Why can allocating a fixed support cost by actual usage create a 'death spiral'?",
+        "a": "If usage falls, the rate per unit rises to spread the same fixed cost, making the service look even more expensive, which drives more users away or to outside providers, raising the rate again. Charging a predetermined rate and separating fixed capacity cost from variable usage cost breaks the spiral."
+       }
+      ],
+      "takeaway": "Allocate support costs on cause-and-effect bases, preferably at predetermined rates, so users see fair prices and providers keep their own variances."
+     },
+     {
+      "title": "Joint Costs and By-Products",
+      "intro": "Some processes inevitably produce several products at once: refining crude oil yields gasoline, diesel, and asphalt; processing milk yields cream and skim. Up to the split-off point their costs are joint \u2014 incurred together, inseparable by any physical logic. Accountants allocate joint costs for inventory valuation, but the allocation is arbitrary, and using it for decisions like dropping a product is a classic error. What matters for decisions is only what happens after split-off.",
+      "concepts": [
+       "Joint products vs. by-products \u2014 joint products have substantial sales value each; by-products are incidental outputs of minor value, often accounted for by reducing joint cost by their net realizable value.",
+       "Split-off point \u2014 where joint products become separately identifiable. Costs before it are joint; costs after it (separable costs) belong to individual products and are traceable.",
+       "Sales value at split-off method \u2014 allocates joint cost in proportion to each product's sales value at split-off. It assumes higher-value products should bear more cost and is the most common allocation.",
+       "Net realizable value method \u2014 when products have no market at split-off, allocate by final sales value minus separable processing costs, estimating their value at split-off.",
+       "The decision rule \u2014 sell at split-off or process further by comparing incremental revenue from further processing with separable costs. Allocated joint cost is sunk for this decision and must be ignored."
+      ],
+      "example": {
+       "q": "A process incurs $100,000 joint cost and yields Product A (sales value at split-off $120,000) and Product B ($80,000). Allocate the joint cost, then evaluate processing B further: separable costs $25,000 would raise B's sales value to $115,000.",
+       "steps": [
+        "Total sales value at split-off = $200,000. A is 60% and B is 40% of the total.",
+        "Joint cost allocated: A receives 60% x $100,000 = $60,000; B receives 40% x $100,000 = $40,000. (For inventory valuation only.)",
+        "Process-further decision for B: incremental revenue = $115,000 - $80,000 = $35,000. Separable costs are $25,000.",
+        "Incremental profit = $35,000 - $25,000 = $10,000, so process B further. The $40,000 allocated joint cost is irrelevant \u2014 it is incurred either way."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Joint cost is $50,000. Products X and Y have split-off sales values of $30,000 and $70,000. Allocate the joint cost by sales value.",
+        "a": "Total value is $100,000, so X is 30% and Y is 70%. X is allocated $15,000 and Y is allocated $35,000."
+       },
+       {
+        "q": "A joint product shows a loss after allocated joint costs. Why might dropping it still be a mistake?",
+        "a": "The joint cost does not disappear if the product is dropped \u2014 the process still yields it, or its share is simply reallocated to the remaining products. If its sales value exceeds its separable costs, it contributes cash toward the joint cost, and dropping it makes the firm worse off."
+       }
+      ],
+      "takeaway": "Allocate joint costs for inventory if you must, but decide sell-or-process-further on incremental revenue versus separable costs alone."
+     },
+     {
+      "title": "Lean Accounting in Brief",
+      "intro": "Lean production \u2014 small batches, pull systems, minimal inventory, continuous flow \u2014 breaks the assumptions traditional costing was built on. When inventory is tiny and labor is a small share of cost, elaborate overhead allocation and standard-cost variance chasing add paperwork without insight, and worse, they reward overproduction: making units nobody ordered absorbs overhead and flatters reported profit. Lean accounting replaces much of that machinery with value-stream costing and simple, visual performance measures.",
+      "concepts": [
+       "Value streams \u2014 costs are collected for an entire value stream (all steps serving a product family) for a period, rather than traced to individual jobs or allocated through departments. With low inventory, period cost approximates product cost well.",
+       "Box scores \u2014 a one-page report combining operational measures (lead time, on-time delivery, quality), capacity use (productive, nonproductive, available), and financial results for the value stream.",
+       "Inventory and overproduction \u2014 traditional absorption costing can make profit rise when inventory piles up, because fixed overhead hides in unsold units. Lean measures expose this by valuing flow, lead time, and inventory turns directly.",
+       "Plain-language, visual control \u2014 performance boards at the work cell show hourly output, defects, and problems where they occur, so correction is immediate rather than waiting for month-end variance reports.",
+       "What lean accounting drops \u2014 detailed labor tracking, complex allocations, and most standard-cost variances, on the grounds that in a lean cell these cost more to maintain than the decisions they inform are worth."
+      ],
+      "example": {
+       "q": "A value stream sells $400,000 of product in a month. Its period costs are materials $180,000, labor $70,000, machine and cell costs $60,000, and support $30,000. Inventory barely changed. Compute value-stream profit and interpret the box score.",
+       "steps": [
+        "Total value-stream cost = $180,000 + $70,000 + $60,000 + $30,000 = $340,000.",
+        "Value-stream profit = $400,000 - $340,000 = $60,000, a 15% margin on sales.",
+        "Because inventory is low and stable, this period profit is a faithful picture \u2014 no overhead is hiding in a growing stockpile.",
+        "The box score would pair this $60,000 with lead time, first-pass quality, and capacity figures, so a profit gained by rushing defects out the door would show up immediately in the operational columns."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does traditional absorption costing reward overproduction, and how does lean accounting counter it?",
+        "a": "Under absorption costing, fixed overhead attached to unsold units sits in inventory instead of expense, so producing more raises reported profit even without sales. Lean accounting costs the value stream by period and tracks inventory and lead time explicitly, so overproduction shows up as cost and clutter, not profit."
+       },
+       {
+        "q": "Name the three sections of a lean box score and one measure in each.",
+        "a": "Operational (e.g., lead time or on-time delivery), capacity (e.g., percent of capacity available for growth), and financial (e.g., value-stream profit). Together they prevent improving one dimension by wrecking another."
+       }
+      ],
+      "takeaway": "Lean accounting costs whole value streams by period and reports operations, capacity, and finance together \u2014 measuring flow instead of rewarding inventory."
+     }
     ]
    },
    {
     "module_title": "Planning, Budgets and Decisions",
     "lessons": [
-     "The Master Budget",
-     "Flexible Budgets and Variance Analysis",
-     "Standard Costs",
-     "Capital Budgeting: NPV and IRR",
-     "Decision Making: Make-or-Buy and Special Orders"
+     {
+      "title": "The Master Budget",
+      "intro": "The master budget is the firm's coordinated plan for a period, expressed in numbers: sales forecast first, then production, materials, labor, overhead, and selling budgets, finally flowing into budgeted income statement, balance sheet, and cash budget. Its power is coordination \u2014 every department's plan must mesh with the others \u2014 and its discipline is that assumptions become explicit, debatable, and revisable before money is spent rather than after.",
+      "concepts": [
+       "Sales budget first \u2014 expected unit sales times price drives everything else. It is the hardest number to forecast and the one all other budgets inherit error from.",
+       "Production budget \u2014 units to produce = budgeted sales + desired ending finished goods inventory - beginning finished goods inventory. Inventory policy (e.g., ending stock = 20% of next month's sales) links months together.",
+       "Direct materials, labor, and overhead budgets \u2014 production units times input requirements and prices; materials purchases add desired ending raw inventory and subtract beginning, mirroring the production logic.",
+       "Cash budget \u2014 collections from customers (often lagging sales due to credit terms), payments for materials, labor, and expenses, plus financing. It reveals borrowing needs months ahead, when they are cheap to arrange.",
+       "Budgeted financial statements \u2014 the operating budgets assemble into a budgeted income statement; the cash budget and capital plans complete a budgeted balance sheet, letting management test the plan's overall feasibility."
+      ],
+      "example": {
+       "q": "January sales are budgeted at 10,000 units and February at 12,000 units. Ending finished goods inventory is 20% of next month's sales; January beginning inventory is 2,000 units. Price is $20. Build January's sales and production budgets.",
+       "steps": [
+        "January sales budget: 10,000 units x $20 = $200,000 expected revenue.",
+        "Desired ending inventory for January = 20% x February sales of 12,000 = 2,400 units.",
+        "Units to produce in January = sales 10,000 + ending inventory 2,400 - beginning inventory 2,000 = 10,400 units.",
+        "That 10,400 then drives materials purchases, labor hours, and overhead for January \u2014 one change in the sales forecast cascades through the whole master budget."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Budgeted sales are 8,000 units, desired ending inventory is 1,500 units, and beginning inventory is 1,000 units. How many units must be produced?",
+        "a": "Production = 8,000 + 1,500 - 1,000 = 8,500 units."
+       },
+       {
+        "q": "Why does the cash budget often show a cash shortage in a month when the budgeted income statement shows a profit?",
+        "a": "Profit is accrual-based; cash lags. Sales on credit are collected weeks later while materials and wages are paid now, and inventory buildups consume cash without appearing as expense. The cash budget exists precisely to surface that timing gap."
+       }
+      ],
+      "takeaway": "The master budget cascades from the sales forecast through production and input budgets to cash and budgeted statements, coordinating the whole firm on one set of assumptions."
+     },
+     {
+      "title": "Flexible Budgets and Variance Analysis",
+      "intro": "Comparing actual costs with a budget built for a different volume punishes or rewards managers for volume changes they may not control. A flexible budget fixes this by restating the budget at the actual activity level: variable costs scale, fixed costs stay, and the remaining difference is a genuine spending or efficiency variance. Variance analysis then asks of every significant difference: favorable or unfavorable, how big, why, and who can act on it?",
+      "concepts": [
+       "Static vs. flexible budget \u2014 the static (planning) budget is built for one expected volume; the flexible budget is a formula that produces the right budget for whatever volume actually occurred.",
+       "Activity variance \u2014 the difference between the static budget and the flexible budget, caused purely by volume differing from plan. It explains forecast error, not operational performance.",
+       "Spending (flexible budget) variance \u2014 actual results minus the flexible budget at actual volume. This is the operational variance managers are accountable for.",
+       "Favorable and unfavorable \u2014 favorable means actual profit impact is better than budget (revenue higher, cost lower); unfavorable the reverse. Labels describe direction, not blame: an unfavorable variance can reflect a wise decision.",
+       "Management by exception \u2014 investigate variances that are large in dollars or percent, recurring, or controllable, rather than every line. The point is corrective action and better future budgets, not fault-finding."
+      ],
+      "example": {
+       "q": "A department budgeted variable costs of $6 per unit and fixed costs of $30,000 at a planned 10,000 units. Actual volume was 12,000 units and actual cost was $105,000. Analyze the variances.",
+       "steps": [
+        "Static budget at 10,000 units: ($6 x 10,000) + $30,000 = $90,000. Actual cost of $105,000 looks $15,000 over budget \u2014 but volume also rose.",
+        "Flexible budget at actual 12,000 units: ($6 x 12,000) + $30,000 = $102,000. This is what cost should have been at the volume actually handled.",
+        "Activity variance = $102,000 - $90,000 = $12,000, explained entirely by the extra 2,000 units.",
+        "Spending variance = $105,000 actual - $102,000 flexible = $3,000 unfavorable. Only this $3,000 needs operational explanation \u2014 overtime, waste, or price increases."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Variable cost is $4 per unit and fixed cost is $20,000. What is the flexible budget at 7,500 units?",
+        "a": "($4 x 7,500) + $20,000 = $30,000 + $20,000 = $50,000."
+       },
+       {
+        "q": "Actual revenue exceeded the static budget, but the flexible budget at actual volume shows revenue below what volume alone predicts. What does that suggest?",
+        "a": "Volume helped, but price or sales mix hurt: the firm sold more units than planned yet collected less per unit than budgeted \u2014 possibly discounting, or a mix shift toward cheaper products. The activity variance is favorable while the revenue (price/mix) variance is unfavorable."
+       }
+      ],
+      "takeaway": "Flex the budget to actual volume first; then the activity variance explains volume and the spending variance judges operations."
+     },
+     {
+      "title": "Standard Costs",
+      "intro": "A standard cost is a carefully set benchmark: what one unit should cost in materials, labor, and overhead under efficient but attainable conditions. Comparing actual input prices and quantities with standards splits every cost overrun into a price part and a quantity part, pointing at purchasing or at production respectively. Standards also simplify inventory valuation and budgeting \u2014 but set them as unattainable ideals or padded cushions and they corrupt both motivation and information.",
+      "concepts": [
+       "Setting standards \u2014 quantity standards come from engineering studies and observed efficient practice; price standards from expected purchase prices and wage rates. Practical standards allow normal waste and downtime; ideal standards assume perfection and usually demotivate.",
+       "Materials price variance \u2014 (actual price - standard price) x actual quantity purchased. It isolates purchasing performance and market price movements from shop-floor usage.",
+       "Materials quantity variance \u2014 (actual quantity used - standard quantity allowed for actual output) x standard price. It measures waste, scrap, and efficiency in production, valued at standard price so price noise does not contaminate it.",
+       "Labor rate and efficiency variances \u2014 the same split for labor: (actual rate - standard rate) x actual hours, and (actual hours - standard hours allowed) x standard rate.",
+       "Overhead variances \u2014 variable overhead gets spending and efficiency variances like labor; fixed overhead adds a volume variance reflecting capacity utilization versus the denominator level used to set the rate."
+      ],
+      "example": {
+       "q": "Standard materials cost is 2 pounds at $5 per pound per unit. The firm made 5,000 units, used 10,500 pounds, and paid $5.20 per pound. Compute the materials variances.",
+       "steps": [
+        "Standard quantity allowed = 5,000 units x 2 pounds = 10,000 pounds. Standard cost allowed = 10,000 x $5 = $50,000.",
+        "Price variance = (actual price - standard price) x actual quantity = ($5.20 - $5.00) x 10,500 = $0.20 x 10,500 = $2,100 unfavorable.",
+        "Quantity variance = (actual quantity - standard quantity allowed) x standard price = (10,500 - 10,000) x $5 = $2,500 unfavorable.",
+        "Total materials variance = $2,100 + $2,500 = $4,600 unfavorable. Check: actual cost 10,500 x $5.20 = $54,600, versus $50,000 standard \u2014 a $4,600 difference. Purchasing owns the price part; production owns the extra 500 pounds."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Standard labor is 0.5 hours at $20 per hour. For 2,000 units, actual hours were 1,100 at $19 per hour. Compute rate and efficiency variances.",
+        "a": "Standard hours allowed = 1,000. Rate variance = ($19 - $20) x 1,100 = $1,100 favorable. Efficiency variance = (1,100 - 1,000) x $20 = $2,000 unfavorable. Net $900 unfavorable \u2014 cheaper labor, but more hours used, a pattern worth investigating for skill or quality effects."
+       },
+       {
+        "q": "Why value the quantity variance at standard price rather than actual price?",
+        "a": "So production is judged only on how much it used, not on price changes it does not control. Mixing actual price in would blend purchasing's variance into production's and blur accountability."
+       }
+      ],
+      "takeaway": "Standard costs split every overrun into price and quantity parts, assigning each to the function that controls it."
+     },
+     {
+      "title": "Capital Budgeting: NPV and IRR",
+      "intro": "Capital budgeting decides which long-lived investments \u2014 equipment, facilities, product lines, acquisitions \u2014 deserve the firm's scarce capital. Because cash arrives over years, a dollar later is worth less than a dollar now, so sound methods discount future cash flows. Net present value (NPV) measures wealth created in today's dollars; the internal rate of return (IRR) expresses the same economics as a percentage. Used together, with honest cash-flow estimates, they discipline the biggest checks a firm writes.",
+      "concepts": [
+       "Relevant cash flows \u2014 incremental after-tax cash flows only: initial investment, operating cash inflows, working capital changes, salvage value, and tax effects including depreciation shields. Sunk costs and allocated overhead that does not change are excluded.",
+       "Net present value \u2014 discount all future cash flows at the required rate of return (cost of capital) and subtract the investment. Positive NPV means the project earns more than the required return and adds value; accept, subject to capital constraints.",
+       "Internal rate of return \u2014 the discount rate that makes NPV exactly zero. Accept if IRR exceeds the required return. It communicates well but can mislead when comparing projects of different scale or with unconventional cash flows.",
+       "Payback period \u2014 time to recover the investment from undiscounted (or discounted) cash flows. Crude, ignores cash after payback, but useful as a liquidity and risk screen alongside NPV.",
+       "Risk and sensitivity \u2014 estimates are forecasts, so test how NPV moves with sales, price, and cost assumptions, and demand higher required returns for riskier projects. Post-audits compare outcomes with proposals to improve future estimates."
+      ],
+      "example": {
+       "q": "A machine costs $100,000, generates $45,000 of after-tax cash inflow at each year end for three years, and has no salvage value. The required return is 10%. Evaluate with NPV and estimate IRR.",
+       "steps": [
+        "Present value of an annuity of $45,000 for 3 years at 10%: the annuity factor is 2.4869, so PV = $45,000 x 2.4869 = $111,908 (approximately).",
+        "NPV = $111,908 - $100,000 = $11,908 positive. The project earns more than 10% and adds about $11,900 of value in today's dollars.",
+        "IRR is the rate where the annuity factor equals $100,000 / $45,000 = 2.2222. At 16% the 3-year factor is about 2.2459; at 17% about 2.2096, so IRR is roughly 16.7%.",
+        "Since IRR of about 16.7% exceeds the 10% required return and NPV is positive, both methods say accept \u2014 assuming the $45,000 inflows are realistic."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A project costs $60,000 and returns $25,000 a year for 3 years. At a 10% discount rate (annuity factor 2.4869), what is NPV?",
+        "a": "PV of inflows = $25,000 x 2.4869 = $62,172. NPV = $62,172 - $60,000 = $2,172 positive, so it clears the 10% hurdle, though narrowly \u2014 small estimate errors could reverse it."
+       },
+       {
+        "q": "Project A has NPV of $50,000 and IRR of 15%; Project B has NPV of $20,000 and IRR of 30%. If only one can be funded, which creates more wealth and why can IRR mislead here?",
+        "a": "Project A creates more wealth \u2014 NPV measures dollars of value added, and $50,000 exceeds $20,000. IRR is a percentage that ignores scale; a small project can have a dazzling rate while adding little total value. For mutually exclusive projects, NPV is the reliable criterion."
+       }
+      ],
+      "takeaway": "Discount incremental after-tax cash flows: accept positive NPV, use IRR as a supporting percentage, and stress-test the estimates."
+     },
+     {
+      "title": "Decision Making: Make-or-Buy and Special Orders",
+      "intro": "Most short-run decisions reduce to one discipline: compare only the costs and benefits that differ between alternatives. Costs that stay the same either way \u2014 sunk costs, unavoidable fixed costs, allocated overhead \u2014 are irrelevant, however large they look on a full-cost report. Make-or-buy (outsourcing) and special-order pricing are the classic applications, and both are routinely botched by including costs that do not change.",
+      "concepts": [
+       "Relevant costs \u2014 future costs that differ between alternatives. Variable costs usually qualify; fixed costs qualify only if the decision actually avoids or adds them. Opportunity costs \u2014 benefits forgone, like rent from freed space \u2014 are relevant even though no cash changes hands.",
+       "Make-or-buy analysis \u2014 compare the purchase price with the avoidable costs of making: direct materials, direct labor, variable overhead, and any fixed costs that truly disappear, plus opportunity value of freed capacity.",
+       "Special orders \u2014 a one-time order at a reduced price is profitable if price exceeds incremental (usually variable) cost and idle capacity exists. Watch for effects on regular customers' pricing expectations and future capacity.",
+       "Capacity constraints \u2014 when a resource is scarce, rank products by contribution margin per unit of the constrained resource (per machine hour, per labor hour), not per unit of product.",
+       "Qualitative factors \u2014 quality control, supplier reliability, employee morale, strategic capability, and customer relationships can outweigh a small quantitative edge, but name them explicitly rather than letting them smuggle in irrelevant costs."
+      ],
+      "example": {
+       "q": "A part used 5,000 units a year costs, per unit: materials $10, labor $8, variable overhead $4, allocated fixed overhead $6 (of which $2 is avoidable if production stops). A supplier offers the part at $26. Make or buy?",
+       "steps": [
+        "Full cost looks like $28 per unit, which seems to favor buying at $26 \u2014 but $4 of the fixed overhead continues either way and is irrelevant.",
+        "Relevant cost of making = $10 + $8 + $4 + $2 avoidable fixed = $24 per unit.",
+        "Buying costs $26 per unit, which is $2 more than the $24 relevant cost of making. On 5,000 units, buying would cost an extra $10,000 a year.",
+        "Decision: keep making, unless freed capacity has an opportunity value above $10,000 a year or qualitative factors (quality, focus, risk) justify paying the premium."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A firm with idle capacity is offered a one-time order for 2,000 units at $18 each. Variable cost is $14 per unit; fixed costs are unchanged. Should it accept, and what is the profit effect?",
+        "a": "Yes, on quantitative grounds. Incremental contribution is ($18 - $14) x 2,000 = $8,000 of added profit, since fixed costs do not change and capacity is idle \u2014 provided the order does not undermine regular pricing or future capacity."
+       },
+       {
+        "q": "A machine is the bottleneck with 1,000 hours available. Product X earns $30 contribution per unit using 2 machine hours; Product Y earns $20 using 1 hour. Which gets priority?",
+        "a": "Y. Contribution per bottleneck hour is $15 for X ($30 / 2) versus $20 for Y ($20 / 1). With scarce hours, margin per constrained hour, not per unit, maximizes total profit."
+       }
+      ],
+      "takeaway": "Compare only what differs: avoidable and opportunity costs count, sunk and unavoidable allocated costs do not."
+     }
     ]
    },
    {
     "module_title": "Performance Measurement",
     "lessons": [
-     "Responsibility Centers",
-     "Return on Investment and Residual Income",
-     "The Balanced Scorecard",
-     "Transfer Pricing",
-     "Ethics and Incentives in Performance Measurement",
-     "Final Project: Budget and Cost Analysis for a Small Business"
+     {
+      "title": "Responsibility Centers",
+      "intro": "Decentralized firms delegate decisions to units, and responsibility accounting measures each unit on what its manager actually controls. The four classic center types \u2014 cost, revenue, profit, and investment \u2014 match increasing scope of authority. Matching the measure to the authority is the whole game: hold a manager accountable for costs she cannot influence and you get gaming and resentment; measure too narrowly and local optimization damages the whole firm.",
+      "concepts": [
+       "Cost center \u2014 manager controls costs but not revenue or investment: a production department, a service unit. Measured by cost against budget or standard, ideally with quality and timeliness guardrails.",
+       "Revenue center \u2014 manager controls revenue generation but not the cost of goods sold: a sales office. Measured by sales against target, sometimes with selling-expense control.",
+       "Profit center \u2014 manager controls both revenue and costs: a product line, a store, a division without capital authority. Measured by segment profit, using controllable costs and traceable fixed costs.",
+       "Investment center \u2014 manager also controls capital invested: measured by return on investment or residual income, so asset hunger is disciplined, not just profit chased.",
+       "Controllability principle \u2014 performance reports separate controllable items from allocated common costs. A manager may be shown full costs for information, but evaluation and bonuses should rest on what she can influence."
+      ],
+      "example": {
+       "q": "Classify four units: (1) a factory maintenance department, (2) a regional sales office that does not set production costs, (3) a restaurant location whose manager sets menu prices, staffing, and local marketing, (4) a subsidiary whose president approves its own capital projects.",
+       "steps": [
+        "Maintenance is a cost center: it controls its spending and service quality, but sells nothing. Judge it on cost versus budget plus downtime and response time.",
+        "The sales office is a revenue center: it controls sales effort and revenue, while product cost is set elsewhere. Judge it on revenue versus target.",
+        "The restaurant is a profit center: its manager controls both revenue levers and operating costs, so location profit (controllable portion) is the right measure.",
+        "The subsidiary is an investment center: with capital authority, it must be judged on profit relative to assets employed \u2014 ROI or residual income \u2014 not profit alone."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A division manager is evaluated on profit after an allocation of headquarters costs that rose 20% this year. What principle is violated and what behavior might result?",
+        "a": "The controllability principle: she is judged on costs she cannot influence. Likely results include disputes over allocations, lobbying instead of operating, and possibly cutting controllable spending that actually helps the firm, just to offset the allocation."
+       },
+       {
+        "q": "Why is a cost center measured only on minimizing cost a dangerous design?",
+        "a": "The cheapest way to cut cost is often to cut quality, maintenance, training, or service, exporting larger costs elsewhere or into the future. Cost centers need paired quality, timeliness, and internal-customer measures to prevent false economy."
+       }
+      ],
+      "takeaway": "Match the measure to the authority \u2014 cost, revenue, profit, or investment center \u2014 and evaluate managers on what they control."
+     },
+     {
+      "title": "Return on Investment and Residual Income",
+      "intro": "An investment center can always raise profit by piling up assets; the question is whether the return justifies the capital tied up. Return on investment (ROI) expresses profit as a percentage of assets employed, while residual income subtracts a capital charge and reports the dollar surplus. They usually agree, but when they conflict, residual income points the way that builds firm value \u2014 a difference with real consequences for which projects divisions accept.",
+      "concepts": [
+       "ROI formula \u2014 net operating income divided by average operating assets. It decomposes into margin (income/sales) times turnover (sales/assets), showing whether returns come from profitability or asset efficiency.",
+       "Improving ROI \u2014 raise margin (price, cost control), raise turnover (sell more with the same assets, or shed idle assets), or both. Watching the components prevents one-dimensional fixes.",
+       "Residual income \u2014 net operating income minus (required rate of return x average operating assets). Positive residual income means the division earned more than its capital charge.",
+       "The goal-congruence problem \u2014 a division earning 15% ROI may reject a 13% project that exceeds the firm's 12% required return, because the project dilutes its ROI even though it creates value. Residual income accepts it, since it adds positive dollars above the charge.",
+       "Measurement choices \u2014 operating assets versus total assets, historical cost versus current value, and averaging conventions all move the numbers. Consistency and controllability matter more than theoretical purity."
+      ],
+      "example": {
+       "q": "A division earns $180,000 on average operating assets of $1,200,000. The required return is 12%. Compute ROI and residual income, then evaluate a proposed $100,000 project returning $13,000 a year.",
+       "steps": [
+        "ROI = $180,000 / $1,200,000 = 15%.",
+        "Residual income = $180,000 - (12% x $1,200,000) = $180,000 - $144,000 = $36,000. The division earns $36,000 above its capital charge.",
+        "The project returns $13,000 / $100,000 = 13%, above the 12% required return. Its residual income is $13,000 - $12,000 = $1,000 positive.",
+        "Under ROI evaluation the manager might reject it, since blending 13% into 15% lowers division ROI to about 14.8%. Under residual income she accepts, correctly: firm value rises by the project's surplus."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Income is $90,000, sales are $900,000, and average operating assets are $600,000. Compute margin, turnover, and ROI.",
+        "a": "Margin = $90,000 / $900,000 = 10%. Turnover = $900,000 / $600,000 = 1.5. ROI = 10% x 1.5 = 15% (check: $90,000 / $600,000 = 15%)."
+       },
+       {
+        "q": "A division with residual income of $36,000 considers a project adding $8,000 income on $100,000 assets, with a 12% required return. What happens to residual income and should it accept?",
+        "a": "The project's capital charge is $12,000, so it would reduce residual income by $4,000, to $32,000. Reject: its 8% return is below the 12% required return, so it destroys value despite adding accounting profit."
+       }
+      ],
+      "takeaway": "ROI is profit over assets; residual income is profit minus a capital charge \u2014 and residual income accepts every value-creating project ROI might reject."
+     },
+     {
+      "title": "The Balanced Scorecard",
+      "intro": "Financial measures report the results of past decisions; by the time profit falls, the causes \u2014 unhappy customers, decaying processes, demoralized staff \u2014 have been festering for quarters. The balanced scorecard, developed by Kaplan and Norton, supplements financial outcomes with the drivers that produce them, organized into four perspectives linked by cause and effect. Done well, it translates strategy into a handful of measures every manager can see and influence.",
+      "concepts": [
+       "Financial perspective \u2014 the ultimate outcomes for owners: revenue growth, margin, ROI, cash flow. Necessary, but lagging indicators of decisions already made.",
+       "Customer perspective \u2014 what customers value and whether they stay: satisfaction, retention, market share, on-time delivery, defect rates as experienced by the customer. These lead future revenue.",
+       "Internal business process perspective \u2014 the operations that create customer value: cycle time, first-pass yield, cost per transaction, innovation pipeline. Excellence here drives the customer measures.",
+       "Learning and growth perspective \u2014 the foundation: employee skills, training, information systems, culture. Investment here enables process improvement, which delights customers, which produces financial results \u2014 the scorecard's causal chain.",
+       "Leading vs. lagging indicators \u2014 each perspective mixes outcome measures (lagging) with performance drivers (leading). A scorecard of only outcomes is a report card; drivers make it a management tool. Strategy maps draw the hypothesized links so they can be tested."
+      ],
+      "example": {
+       "q": "A regional logistics firm adopts a scorecard. Sketch one measure per perspective and the causal story connecting them.",
+       "steps": [
+        "Learning and growth: percent of drivers certified in route-planning software, and dispatcher training hours. Skilled people use the system well.",
+        "Internal process: on-time pickup rate and cost per shipment. Better planning raises reliability and lowers cost.",
+        "Customer: client retention rate and satisfaction score. Reliable, cheaper service keeps shippers from switching carriers.",
+        "Financial: revenue growth and operating margin. Retained customers and lower unit costs convert into profit \u2014 and if profit rises while retention falls, the scorecard warns the gain is borrowed from the future."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Classify each measure by perspective: employee turnover, customer retention, cycle time, return on investment.",
+        "a": "Employee turnover is learning and growth; customer retention is the customer perspective; cycle time is internal business process; return on investment is financial."
+       },
+       {
+        "q": "Why is a scorecard with forty measures usually worse than one with twelve?",
+        "a": "Attention is scarce. Forty measures dilute focus, invite cherry-picking, and bury the causal story. A balanced scorecard works by selecting the few drivers that embody the strategy, so managers know what to move and can see whether the strategy is working."
+       }
+      ],
+      "takeaway": "The balanced scorecard links learning, processes, customers, and financial results into one causal chain of leading and lagging measures."
+     },
+     {
+      "title": "Transfer Pricing",
+      "intro": "When one division sells to another \u2014 components to assembly, services to operating units \u2014 the internal price chosen moves profit between divisions without changing the firm's total. That makes transfer pricing simultaneously an accounting choice, an incentive system, and a tax issue across borders. The right price is the one that leads each division, acting in its own interest, to make the decision that is best for the whole company.",
+      "concepts": [
+       "Market-based prices \u2014 when a competitive external market exists, the market price is the natural transfer price: the selling division earns what it could outside, the buying division pays no more than it would outside, and both decisions align with the firm's interest.",
+       "Cost-based prices \u2014 variable cost, full cost, or cost-plus. Simple when no market exists, but full-cost-plus can make the buying division reject orders that would profit the firm, and gives the seller no efficiency incentive.",
+       "Negotiated prices \u2014 divisions bargain within bounds. Preserves autonomy and local knowledge, but consumes management time and can reward bargaining skill over performance.",
+       "The general rule \u2014 minimum transfer price equals incremental (variable) cost per unit plus opportunity cost of capacity used. With idle capacity, opportunity cost is zero; at full capacity, it is the contribution forgone from external sales.",
+       "International and tax dimension \u2014 transfer prices shift taxable income between countries, so tax authorities require arm's-length pricing with documentation. The managerial ideal and the tax-compliant price must be reconciled legally."
+      ],
+      "example": {
+       "q": "Division S makes a component with variable cost $20 per unit; the external market price is $35. Division B wants 1,000 units. Find the acceptable transfer price range when S has idle capacity, and when S is at full capacity.",
+       "steps": [
+        "Idle capacity: S's minimum is its incremental cost, $20, since opportunity cost is zero. B's maximum is the $35 market price it would pay outside. Any price from $20 to $35 benefits both and the firm.",
+        "At a negotiated $28, S earns $8 per unit of contribution it would otherwise miss, and B saves $7 per unit versus buying outside. Firm-wide, the internal transfer costs only the $20 variable cost.",
+        "Full capacity: every unit transferred displaces an external sale contributing $35 - $20 = $15. S's minimum becomes $20 + $15 = $35.",
+        "At full capacity the transfer price should be $35 \u2014 the market price \u2014 so B buys internally only if it truly values the component at least as much as external customers do."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Selling division variable cost is $12, market price is $20, and capacity is idle. The buying division can sell its finished product for $30 with $10 of its own additional variable cost. Would a transfer price of $22 cause a wrong decision?",
+        "a": "Yes. At $22 the buyer sees cost of $22 + $10 = $32 against a $30 price and rejects, yet the firm's true incremental cost is $12 + $10 = $22, leaving $8 of contribution. The inflated transfer price kills a profitable sale; any price between $12 and $20 would align decisions."
+       },
+       {
+        "q": "Why does cost-plus transfer pricing weaken the selling division's incentive to control costs?",
+        "a": "If price is set as cost plus a markup, higher costs automatically produce a higher transfer price and protected profit. The seller is rewarded for spending more, and the buyer bears inefficiency it does not control."
+       }
+      ],
+      "takeaway": "Set transfer prices so divisional self-interest matches firm interest: market price when a market exists, otherwise incremental cost plus opportunity cost as the floor."
+     },
+     {
+      "title": "Ethics and Incentives in Performance Measurement",
+      "intro": "Every performance measure creates incentives, and people \u2014 reasonably \u2014 respond to them. Tie bonuses to a single number and you will get that number, possibly by methods that harm the firm: budgets padded with slack, sales pulled forward, maintenance deferred, quality quietly trimmed. Managerial accounting is therefore partly an ethics and design discipline: anticipating gaming, balancing measures, and keeping the reporting honest when honesty is personally costly.",
+      "concepts": [
+       "Budgetary slack \u2014 managers lowball revenue forecasts or pad cost budgets to make targets easy. It protects bonuses but corrupts planning: resources are allocated and prices set on numbers nobody believes.",
+       "Gaming the measure \u2014 hitting the metric while missing the goal: shipping unordered goods at quarter end to make sales, deferring needed maintenance to make cost targets, rejecting good projects that dilute ROI. Goodhart's law in action: when a measure becomes a target, it stops measuring well.",
+       "Short-termism \u2014 annual profit targets discourage investments in training, brand, research, and customer relationships whose payoff arrives later. Multi-year measures and balanced scorecards counteract this.",
+       "Design safeguards \u2014 multiple balanced measures, controllable-cost reporting, rolling forecasts separated from bonus targets, post-audits of capital proposals, and clawbacks. Separation of forecasting (for planning) from target-setting (for pay) reduces slack incentives.",
+       "Professional ethics \u2014 management accountants owe competence, confidentiality, integrity, and credibility: no knowingly false reports, disclose conflicts, and refuse to misstate results even under pressure, escalating through proper channels when ordered to."
+      ],
+      "example": {
+       "q": "A plant manager's bonus depends on meeting this year's cost budget. In November she cancels scheduled preventive maintenance and training, saving $60,000 and earning her bonus. Analyze the ethics and the accounting-design failure.",
+       "steps": [
+        "Short term, the cost variance looks favorable and the bonus is earned. The costs do not vanish; they convert into future breakdowns, scrap, safety risk, and skill gaps.",
+        "This is gaming: the measure (this year's cost) was hit by damaging the goal (efficient, reliable production). It also borders on an integrity failure if she concealed the deferral's consequences from superiors.",
+        "Design contributed: a single-year, single-measure bonus with no guardrails invited exactly this. The firm measured what was easy, not what mattered.",
+        "Fixes: pair cost with downtime, quality, and safety measures; require maintenance completion reporting; evaluate over multiple years; and audit deferrals. Balanced measures make the trade visible before it pays."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A sales manager offers customers deep discounts to book orders in December that they would have placed in January anyway. Which incentive problem is this, and name one safeguard.",
+        "a": "Pulling sales forward to hit an annual target \u2014 gaming with short-termism, borrowing next year's revenue at a discount. Safeguards include multi-year or rolling targets, measuring margin rather than revenue alone, and clawing back bonuses on cancelled or returned orders."
+       },
+       {
+        "q": "Why does separating the planning forecast from the bonus target reduce budgetary slack?",
+        "a": "If one number serves both purposes, managers shade it to make the bonus easy, poisoning the plan. When the forecast is used only for planning and resource decisions, and targets are set separately (often with external benchmarks), honesty in forecasting no longer costs the manager her bonus."
+       }
+      ],
+      "takeaway": "Measures create behavior: design balanced, multi-period, controllable measures and hold the line on honest reporting, or the numbers will be hit and the goals missed."
+     },
+     {
+      "title": "Final Project: Budget and Cost Analysis for a Small Business",
+      "intro": "This project integrates the course: classify a small business's costs, build its contribution margin statement, find break-even, prepare a simple master budget, and stress-test decisions with variance and what-if thinking. The setting is a neighborhood bakery-cafe, but the method transfers to any venture. The deliverable is not just numbers \u2014 it is a short, defensible story about where the business makes money, where it is fragile, and what to do next.",
+      "concepts": [
+       "Step 1, cost behavior \u2014 list every cost and classify it fixed, variable, or mixed with respect to sales volume: ingredients and hourly labor variable; rent, insurance, and the manager's salary fixed; utilities mixed, split with a simple estimate.",
+       "Step 2, contribution and break-even \u2014 compute the contribution margin ratio, then break-even sales = fixed costs / ratio. Compare with current sales to get the margin of safety.",
+       "Step 3, master budget \u2014 forecast sales by month with seasonality, derive production and purchasing needs, and build a cash budget that respects payment lags for card settlements, supplier terms, and payroll dates.",
+       "Step 4, decisions \u2014 evaluate at least two: a special catering order (incremental analysis), a price change (CVP sensitivity), or make-or-buy on a product line. State relevant costs explicitly and name qualitative factors.",
+       "Step 5, control plan \u2014 choose a small balanced scorecard: margin and cash, customer repeat rate, waste percentage and on-time catering, staff training. Define how variances will be reviewed monthly, flexed to actual volume."
+      ],
+      "example": {
+       "q": "A bakery-cafe has annual sales of $300,000, variable costs of 55% of sales, and fixed costs of $110,000. Build its contribution statement, break-even, and margin of safety, then test a catering order.",
+       "steps": [
+        "Variable costs = 55% x $300,000 = $165,000. Contribution margin = $300,000 - $165,000 = $135,000, a ratio of 45%.",
+        "Operating income = $135,000 - $110,000 fixed = $25,000. Break-even sales = $110,000 / 0.45 = $244,444 (approximately).",
+        "Margin of safety = $300,000 - $244,444 = $55,556, about 18.5% of sales. Sales could fall roughly a fifth before losses begin \u2014 workable, not comfortable.",
+        "Catering test: a one-time $4,000 order with incremental ingredient and labor cost of $2,600 and no effect on regular sales adds $1,400 of contribution. Accept it, and use the same incremental logic \u2014 never full allocated cost \u2014 for every special order."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Fixed costs rise to $126,000 after a rent increase, with the contribution margin ratio still 45%. What is the new break-even sales level, and what sales are needed for $27,000 profit?",
+        "a": "Break-even = $126,000 / 0.45 = $280,000. For $27,000 profit: ($126,000 + $27,000) / 0.45 = $153,000 / 0.45 = $340,000 of sales."
+       },
+       {
+        "q": "In your project, actual monthly cost exceeds the static budget by $6,000 but volume was 15% above plan. What must you do before concluding the manager overspent?",
+        "a": "Flex the budget to actual volume: scale variable costs by the higher activity, keep fixed costs, and compare actual cost with the flexible budget. Only the remaining spending variance reflects operational performance; the rest is explained by volume."
+       }
+      ],
+      "takeaway": "Classify costs, compute contribution and break-even, budget the year including cash, test decisions incrementally, and control with a small balanced scorecard."
+     }
     ]
    }
   ],
@@ -20918,7 +21578,7 @@
    "project": true
   },
   "mastery_rubric": "Classify and analyze costs, build budgets and variance reports, apply capital-budgeting tools, and evaluate performance with ROI and the balanced scorecard. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-17)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-12-13)"
  },
  "MGMT301": {
   "modules": [
