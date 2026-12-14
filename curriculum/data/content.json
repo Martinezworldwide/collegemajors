@@ -14873,41 +14873,727 @@
    {
     "module_title": "Measuring the Macroeconomy",
     "lessons": [
-     "GDP: What It Measures and What It Misses",
-     "Unemployment: Types and Measurement",
-     "Inflation and the Price Level",
-     "Business Cycles: Expansions and Recessions",
-     "The Circular Flow of Income"
+     {
+      "title": "GDP: What It Measures and What It Misses",
+      "intro": "Gross domestic product, or GDP, is the most widely reported summary of an economy's size and growth. It measures the market value of all final goods and services produced within a country's borders during a given period, usually a quarter or a year. Policymakers, businesses, and households watch GDP because rising production generally means more income, jobs, and tax revenue. Yet GDP was never designed to measure happiness, fairness, or environmental health. Understanding both its construction and its blind spots is essential before using it to judge whether living standards are truly improving.",
+      "concepts": [
+       "GDP counts final goods and services only, not intermediate inputs, to avoid double counting. The wheat sold to a miller, flour sold to a baker, and bread sold to a household would otherwise be counted three times. Economists either count the final bread's price or sum the value added at each production stage, which gives the same total.",
+       "The expenditure approach adds four components: consumption by households, investment by firms and homebuyers, government purchases of goods and services, and net exports, meaning exports minus imports. This identity, GDP equals C plus I plus G plus NX, shows where demand for domestic output originates and helps analysts identify which sector is driving growth or contraction.",
+       "Nominal GDP values output at current prices, so it rises when either quantities or prices increase. Real GDP adjusts for price changes using a base period or chain weighting, isolating changes in actual production. Comparing real GDP per person over time is therefore a better guide to material living standards than nominal GDP alone.",
+       "GDP misses much valuable activity that has no market price. Unpaid caregiving, household cooking and cleaning, volunteer work, and do-it-yourself repairs are excluded, even though they improve welfare. If families shift from unpaid childcare to paid childcare, measured GDP rises even if the same children receive essentially the same care as before.",
+       "GDP also ignores distribution, leisure, environmental damage, and resource depletion. Growth concentrated among a small group can raise GDP while median income stagnates. Pollution cleanup adds to GDP, but the original harm is not subtracted. For these reasons economists supplement GDP with measures of income distribution, health, education, and environmental sustainability."
+      ],
+      "example": {
+       "q": "An economy has consumption of $700 billion, investment of $180 billion, government purchases of $200 billion, exports of $150 billion, and imports of $190 billion. Calculate GDP and net exports.",
+       "steps": [
+        "Use the expenditure identity: GDP = C + I + G + NX, where NX = exports - imports.",
+        "Net exports NX = $150 billion - $190 billion = -$40 billion, so the economy runs a trade deficit.",
+        "Add domestic spending: C + I + G = $700 + $180 + $200 = $1,080 billion.",
+        "Add net exports: GDP = $1,080 billion + (-$40 billion) = $1,040 billion.",
+        "Interpretation: domestic production is $1.04 trillion, less than domestic spending because part of that spending bought foreign-produced goods."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A farmer sells wheat for $2, a miller sells flour for $3, and a baker sells bread for $5. How much does this chain add to GDP?",
+        "a": "It adds $5, the value of the final good. Equivalently, value added is $2 by the farmer, $1 by the miller ($3-$2), and $2 by the baker ($5-$3), totaling $5. Counting all sales would double count intermediate goods."
+       },
+       {
+        "q": "Nominal GDP rises 6 percent while prices rise 4 percent. Approximately how much did real GDP grow?",
+        "a": "Real growth is approximately nominal growth minus inflation: 6 percent - 4 percent = 2 percent. Most of the nominal increase reflects higher prices rather than greater production."
+       },
+       {
+        "q": "Why can GDP rise after a natural disaster even though welfare has fallen?",
+        "a": "Rebuilding homes, roads, and businesses counts as new production and investment, raising GDP. GDP does not subtract the value of destroyed capital or the suffering caused, so measured output can increase while the community is worse off than before the disaster."
+       }
+      ],
+      "takeaway": "GDP measures the market value of final domestic production and is indispensable for tracking growth, but it omits unpaid work, distribution, leisure, and environmental costs, so it is not a complete measure of well-being."
+     },
+     {
+      "title": "Unemployment: Types and Measurement",
+      "intro": "Unemployment is more than a statistic; it represents lost income, skills, and confidence for workers and lost output for the economy. Yet not everyone without a job is counted as unemployed, and not all unemployment has the same cause or remedy. Some people are briefly between jobs, others lack skills employers currently demand, and still others lose work because overall spending has fallen. Distinguishing these types helps explain why unemployment never reaches zero even in healthy economies and why different policies are needed in different situations.",
+      "concepts": [
+       "The labor force consists of people who are employed plus people who are unemployed but actively looking for work. The unemployment rate equals the number unemployed divided by the labor force, multiplied by one hundred. People who are retired, in school full time, or not seeking work are not in the labor force.",
+       "Frictional unemployment arises from normal job search and matching. Graduates seeking a first job, workers relocating, and employees leaving one job for a better match may be briefly unemployed. This type is generally short term and can even be healthy, because careful matching improves productivity and job satisfaction over time.",
+       "Structural unemployment occurs when workers' skills, location, or experience no longer match available jobs. Automation, trade shifts, or declining industries can leave workers unemployed for long periods. Remedies often involve retraining, education, relocation assistance, or wage subsidies rather than simply increasing overall demand in the economy.",
+       "Cyclical unemployment rises during recessions when total spending and production fall. Firms lay off workers not because their skills are obsolete but because customers have disappeared. This type typically declines as the economy recovers, and fiscal or monetary stimulus can reduce it by supporting demand for goods and services.",
+       "The headline rate can understate labor market weakness. Discouraged workers who stop searching leave the labor force and are no longer counted as unemployed. Part-time workers who want full-time hours are counted as employed. Broader measures include these groups to give a fuller picture of underused labor."
+      ],
+      "example": {
+       "q": "A town has 95,000 employed people, 5,000 unemployed people actively searching, and 40,000 people not in the labor force. Calculate the labor force and unemployment rate.",
+       "steps": [
+        "Labor force = employed + unemployed = 95,000 + 5,000 = 100,000 people.",
+        "The 40,000 people not searching are excluded from both the numerator and denominator.",
+        "Unemployment rate = unemployed / labor force x 100 = 5,000 / 100,000 x 100.",
+        "5,000 / 100,000 = 0.05, so the unemployment rate is 5 percent."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A coal miner loses his job as mines close and lacks skills for local technology jobs. What type of unemployment is this?",
+        "a": "Structural unemployment. The mismatch is between the worker's skills and available jobs, driven by long-term industry change rather than a temporary downturn or normal job search. Retraining or relocation is the relevant remedy."
+       },
+       {
+        "q": "If 2,000 discouraged workers stop searching, what happens to the measured unemployment rate, other things equal?",
+        "a": "It falls. Discouraged workers leave both the unemployed count and the labor force, so the ratio declines even though no one found a job. This is why the headline rate can improve for a discouraging reason."
+       },
+       {
+        "q": "Why is the natural rate of unemployment above zero?",
+        "a": "Even at full employment, frictional and structural unemployment remain as people search, move, graduate, and industries evolve. The natural rate is the unemployment rate when cyclical unemployment is zero, not when every person has a job."
+       }
+      ],
+      "takeaway": "The unemployment rate measures job seekers as a share of the labor force, and separating frictional, structural, and cyclical causes reveals whether the remedy is better matching, retraining, or stronger overall demand."
+     },
+     {
+      "title": "Inflation and the Price Level",
+      "intro": "Inflation is a sustained rise in the general level of prices, meaning each dollar buys less than before. A single product becoming more expensive is not necessarily inflation; what matters is broad increases across many goods and services. Moderate, predictable inflation is common in modern economies, but rapid or unexpected inflation distorts saving, borrowing, and planning. Deflation, a falling price level, can be equally damaging because it encourages delayed spending and raises real debt burdens. Measuring prices accurately is therefore central to monetary policy and everyday contracts.",
+      "concepts": [
+       "The consumer price index, or CPI, tracks the cost of a representative basket of goods and services bought by typical households, including food, housing, transportation, and medical care. Inflation is the percentage change in this index over time. Because baskets differ, the CPI may not match any one household's personal experience exactly.",
+       "The GDP deflator measures prices of all domestically produced final goods and services, making it broader than the CPI. The CPI includes imported consumer goods but excludes investment goods and government purchases. Policymakers often watch core inflation, which excludes volatile food and energy prices, to see underlying trends more clearly.",
+       "Demand-pull inflation occurs when total spending grows faster than the economy's capacity to produce, bidding prices upward. Cost-push inflation begins with rising production costs, such as oil or wages, that firms pass to customers. In practice both forces can interact, especially when expectations of future inflation become embedded in wage and price setting.",
+       "Unexpected inflation redistributes wealth between borrowers and lenders. Borrowers repay loans in dollars worth less than expected, gaining at lenders' expense, while savers holding cash lose purchasing power. Anticipated inflation is less harmful because interest rates and contracts can adjust, though it still creates menu costs and tax distortions.",
+       "The real interest rate equals the nominal interest rate minus expected inflation, approximating the true return to saving or cost of borrowing. If a savings account pays five percent while inflation is three percent, purchasing power grows by roughly two percent. Central banks target low, stable inflation to anchor expectations and preserve money's usefulness."
+      ],
+      "example": {
+       "q": "The CPI was 250 last year and is 260 this year. A worker's nominal wage rose from $20.00 to $20.40 per hour. Calculate inflation and assess the real wage change.",
+       "steps": [
+        "Inflation = (260 - 250) / 250 x 100 = 10 / 250 x 100 = 4 percent.",
+        "Nominal wage growth = ($20.40 - $20.00) / $20.00 x 100 = $0.40 / $20.00 x 100 = 2 percent.",
+        "Approximate real wage growth = nominal growth - inflation = 2 percent - 4 percent = -2 percent.",
+        "Interpretation: despite a pay raise, the worker's purchasing power fell by about 2 percent because prices rose faster than wages."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A loan charges 7 percent nominal interest and expected inflation is 3 percent. What is the expected real interest rate?",
+        "a": "Approximately 7 percent - 3 percent = 4 percent. The lender expects purchasing power to grow by about 4 percent, and the borrower faces a real cost of about 4 percent."
+       },
+       {
+        "q": "Why might core inflation be more useful to a central bank than headline inflation?",
+        "a": "Core inflation excludes food and energy, whose prices swing sharply with weather and geopolitics. Removing that volatility reveals the underlying trend driven by demand and expectations, which monetary policy can influence more reliably."
+       },
+       {
+        "q": "Who gains from unexpected inflation: a fixed-rate mortgage borrower or the bank that lent the money?",
+        "a": "The borrower gains. Monthly payments are fixed in nominal dollars, but those dollars are worth less than expected, so the real burden of the debt falls. The bank receives repayments with lower purchasing power than anticipated."
+       }
+      ],
+      "takeaway": "Inflation is a broad, sustained rise in prices measured by indexes such as the CPI; its harm depends heavily on whether it is expected, because surprises redistribute wealth and distort economic decisions."
+     },
+     {
+      "title": "Business Cycles: Expansions and Recessions",
+      "intro": "Economies rarely grow at a steady pace. Periods of expanding production, employment, and income alternate with downturns in which output falls and unemployment rises. This recurring pattern is the business cycle. Understanding its phases helps explain why good times can sow excess borrowing and overinvestment, and why recessions, though painful, eventually give way to recovery. Although each cycle has unique triggers, from financial crises to pandemics, the movements of spending, production, and jobs follow recognizable patterns that policymakers try to moderate without eliminating entirely.",
+      "concepts": [
+       "A business cycle has four phases: expansion, peak, contraction, and trough. During expansion, real GDP, employment, and incomes generally rise. The peak is the turning point before decline, contraction is the falling phase, and the trough marks the bottom before recovery begins. Cycles vary greatly in length and severity.",
+       "A recession is a significant decline in economic activity spread across the economy and lasting more than a few months, judged by output, employment, income, and sales. The popular rule of two consecutive quarters of falling real GDP is a rough guide, but official dating in the United States uses broader indicators.",
+       "Many variables move together over the cycle. Consumption, investment, industrial production, and employment are procyclical, rising in expansions and falling in contractions. Investment is especially volatile because firms can postpone equipment purchases quickly. Unemployment is countercyclical, typically rising after output begins falling and remaining high into early recovery.",
+       "Cycles can be triggered by demand shocks, such as collapsing consumer confidence or tighter monetary policy, and by supply shocks, such as oil price spikes or disruptions to production. Financial crises amplify downturns when falling asset prices damage banks and credit freezes, forcing otherwise healthy firms and households to cut spending.",
+       "Potential output is the level of production the economy can sustain with normal use of labor and capital without accelerating inflation. The output gap compares actual GDP with potential. A negative gap during recession signals slack and cyclical unemployment, while a positive gap may signal overheating and inflationary pressure ahead."
+      ],
+      "example": {
+       "q": "Potential GDP is $22 trillion and actual real GDP is $21.34 trillion. Calculate the output gap in dollars and as a percentage of potential GDP.",
+       "steps": [
+        "Output gap = actual GDP - potential GDP = $21.34 trillion - $22.00 trillion = -$0.66 trillion.",
+        "Convert to billions if helpful: -$0.66 trillion equals -$660 billion.",
+        "Percentage gap = -$0.66 / $22.00 x 100 = -0.03 x 100 = -3 percent.",
+        "Interpretation: the economy is producing 3 percent below its sustainable potential, indicating slack consistent with a recession or weak recovery."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does unemployment often keep rising after a recession officially ends?",
+        "a": "Employment lags output. Firms first meet recovering demand by increasing hours and productivity of existing staff, and they hire cautiously until confident sales will last. Workers also reenter the labor force, which can raise measured unemployment during early recovery."
+       },
+       {
+        "q": "Classify investment and unemployment as procyclical or countercyclical.",
+        "a": "Investment is procyclical and highly volatile, surging in expansions and collapsing in contractions. Unemployment is countercyclical, falling during expansions and rising during and shortly after contractions."
+       },
+       {
+        "q": "What distinguishes a supply-shock recession from a demand-shock recession?",
+        "a": "A demand shock reduces total spending, lowering both output and inflationary pressure. A supply shock raises production costs or reduces capacity, lowering output while pushing prices up, creating a harder dilemma for policymakers who cannot fix both with one tool."
+       }
+      ],
+      "takeaway": "Business cycles alternate between expansion and contraction around potential output; recognizing phases, triggers, and the output gap clarifies why unemployment lags and why policy responses differ by shock type."
+     },
+     {
+      "title": "The Circular Flow of Income",
+      "intro": "The circular flow model shows how income moves through an economy as households and firms exchange resources, goods, and payments. Households supply labor, land, capital, and entrepreneurship to firms, and firms pay wages, rent, interest, and profits in return. Households then spend that income on goods and services, sending revenue back to firms. Adding government, financial markets, and foreign trade completes the picture. This simple framework underlies national income accounting and explains why one person's spending becomes another person's income throughout the economy.",
+      "concepts": [
+       "In the basic two-sector model, households own the factors of production and firms produce goods and services. Real flows move in one direction: resources flow from households to firms, and finished products flow back. Money flows move oppositely: firms pay factor incomes to households, and households pay firms for their output.",
+       "Every dollar of spending by a buyer becomes a dollar of income for a seller, so total expenditure equals total income in the aggregate. This is why GDP measured by spending should equal GDP measured by incomes earned in production. A fall in spending therefore reduces incomes, which can further reduce spending in a downturn.",
+       "Leakages withdraw money from the circular flow: saving by households, taxes paid to government, and spending on imports. Injections add money: investment by firms, government spending, and export earnings from foreigners. When injections equal leakages, income tends to be stable; imbalances drive expansion or contraction of overall activity.",
+       "Financial markets channel household saving toward firms that wish to invest in equipment, buildings, and inventories. Banks, bond markets, and stock markets perform this intermediation. If saving sits idle or credit freezes, investment falls even when households are thrifty, showing that saving does not automatically become productive spending.",
+       "Government participates by taxing households and firms, purchasing goods and services, and making transfer payments such as pensions and unemployment benefits. The foreign sector adds exports, which inject income, and imports, which leak spending abroad. Together these sectors connect the model directly to the expenditure components of GDP."
+      ],
+      "example": {
+       "q": "In an economy, saving is $300 billion, taxes are $400 billion, and imports are $250 billion. Investment is $280 billion, government spending is $420 billion, and exports are $230 billion. Compare leakages and injections.",
+       "steps": [
+        "Total leakages = saving + taxes + imports = $300 + $400 + $250 = $950 billion.",
+        "Total injections = investment + government spending + exports = $280 + $420 + $230 = $930 billion.",
+        "Difference = injections - leakages = $930 billion - $950 billion = -$20 billion.",
+        "Interpretation: leakages exceed injections by $20 billion, suggesting downward pressure on income unless behavior or policy changes restore balance."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A household deposits savings in a bank, which lends to a bakery to buy an oven. Trace this through the circular flow.",
+        "a": "Household saving is a leakage from consumption spending, but the bank channels it to the bakery as investment, an injection. The bakery's oven purchase becomes income for the oven maker, keeping money circulating rather than sitting idle."
+       },
+       {
+        "q": "Why are transfer payments treated differently from government purchases in GDP?",
+        "a": "Government purchases buy newly produced goods and services, directly counting in GDP. Transfer payments, such as pensions, redistribute existing income without a current production exchange, so they enter GDP only later when recipients spend the money on goods and services."
+       },
+       {
+        "q": "If exports rise while all else stays constant, what happens in circular flow terms?",
+        "a": "Exports are an injection of foreign spending into domestic income. Firms receive more revenue, pay more factor incomes, and households spend more in turn, tending to expand total income through successive rounds of spending."
+       }
+      ],
+      "takeaway": "The circular flow links spending, production, and income: leakages of saving, taxes, and imports must be offset by injections of investment, government spending, and exports for income to remain stable."
+     }
     ]
    },
    {
     "module_title": "The Aggregate Economy",
     "lessons": [
-     "Aggregate Demand and Aggregate Supply",
-     "Short-Run vs. Long-Run Equilibrium",
-     "The Multiplier Effect",
-     "The Phillips Curve Debate",
-     "Economic Growth: Sources and Policies"
+     {
+      "title": "Aggregate Demand and Aggregate Supply",
+      "intro": "Macroeconomists summarize an entire economy with two curves. Aggregate demand shows how much real output households, firms, government, and foreign buyers plan to purchase at each overall price level. Aggregate supply shows how much firms plan to produce at each price level. Their intersection gives equilibrium real GDP and the price level. Shifting either curve helps explain recessions, booms, inflation, and stagflation, and it provides the main framework for evaluating fiscal and monetary policy in the short run and over longer adjustment periods as well.",
+      "concepts": [
+       "Aggregate demand, or AD, slopes downward for three reasons. A lower price level raises the real value of money holdings, encouraging consumption through the wealth effect. It also lowers interest rates, stimulating investment and interest-sensitive spending. Finally, domestic goods become relatively cheaper abroad, increasing net exports. These effects operate when nominal money, expectations, and foreign prices are held constant.",
+       "AD shifts when planned spending changes at every price level. Higher consumer confidence, government purchases, investment optimism, or net exports shift AD right. Higher taxes, tighter monetary policy, weaker foreign income, or a stronger currency shift it left. A change in the price level itself causes movement along AD, not a shift of the curve.",
+       "Short-run aggregate supply, or SRAS, slopes upward because some wages and input prices adjust slowly. When output prices rise faster than costs, firms expand production and hire more workers. When prices fall relative to sticky costs, margins shrink and output declines. The slope is flatter when there is substantial slack and steeper near full capacity.",
+       "SRAS shifts with production costs and productivity. Higher wages, energy prices, business taxes, or supply disruptions shift SRAS left, reducing output and raising prices. Better technology, cheaper inputs, or more available resources shift it right. Expectations matter too: if workers and firms expect higher inflation, wage and price setting can shift SRAS left before inflation fully occurs.",
+       "Long-run aggregate supply, or LRAS, is vertical at potential output because wages and prices eventually adjust fully. Potential output depends on labor, capital, human capital, natural resources, and technology, not on the price level. An AD increase can raise output temporarily, but in the long run it mainly raises prices unless it also expands productive capacity."
+      ],
+      "example": {
+       "q": "An economy starts at real GDP of $20.0 trillion and a price index of 100. Government purchases rise by $0.4 trillion, shifting AD right. At the new short-run equilibrium, real GDP is $20.6 trillion and the price index is 102. What changed, and why did GDP rise by more than government purchases?",
+       "steps": [
+        "The initial increase in government purchases is $0.4 trillion, which shifts aggregate demand to the right.",
+        "Higher demand raises production, employment, and household income; households then spend part of that added income, creating further rounds of demand.",
+        "Real GDP rises from $20.0 trillion to $20.6 trillion, an increase of $0.6 trillion.",
+        "The implied spending multiplier is $0.6 trillion divided by $0.4 trillion, or 1.5.",
+        "Because SRAS slopes upward, part of the demand increase appears as a higher price index, from 100 to 102, rather than entirely as extra output."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What happens to AD, SRAS, real GDP, and the price level if oil prices rise sharply while other factors remain unchanged?",
+        "a": "Higher oil prices raise production and transportation costs, shifting SRAS left. AD does not shift directly. The new short-run equilibrium has lower real GDP and a higher price level, a combination called stagflation when it produces stagnation together with inflation."
+       },
+       {
+        "q": "Why does a fall in the price level increase quantity of real GDP demanded through the interest-rate effect?",
+        "a": "A lower price level means households and firms need less money for transactions. With the money supply given, interest rates tend to fall. Cheaper borrowing encourages investment and purchases of durable goods and housing, increasing planned spending."
+       },
+       {
+        "q": "If potential output is $21 trillion and current real GDP is $20.4 trillion, what is the output gap in dollars and percent?",
+        "a": "The gap is $20.4 trillion minus $21 trillion, or negative $0.6 trillion. As a percentage of potential output, negative $0.6 trillion divided by $21 trillion is about negative 2.9 percent, indicating a recessionary gap."
+       }
+      ],
+      "takeaway": "AD summarizes planned spending, SRAS reflects sticky costs and capacity, and LRAS marks potential output. Identifying which curve shifted is the first step in diagnosing booms, recessions, inflation, and stagflation."
+     },
+     {
+      "title": "Short-Run vs. Long-Run Equilibrium",
+      "intro": "An economy can settle temporarily away from its potential output. In short-run equilibrium, aggregate demand equals short-run aggregate supply, but unemployment may be unusually high or low. Over time, wages, contracts, and expectations adjust, shifting short-run supply until output returns toward potential. Comparing short-run and long-run equilibrium explains why demand shocks can affect jobs and production at first, yet mainly affect prices after full adjustment, unless the shock also changes productive capacity in a lasting and measurable way for the whole economy.",
+      "concepts": [
+       "Short-run equilibrium occurs where AD intersects SRAS. It need not equal potential output. If real GDP is below potential, cyclical unemployment is positive and resources are underused. If real GDP is above potential, unemployment is below its natural rate, firms use overtime, and bottlenecks become more likely. Either position can persist while wages and prices remain sticky.",
+       "A recessionary gap creates downward pressure on wages and input prices because workers compete for scarce jobs and firms face weak demand. As nominal wages and other costs fall, SRAS shifts right. Output gradually rises back toward potential while the price level falls relative to where it would otherwise have been, assuming no new shocks or policy response.",
+       "An inflationary gap creates upward pressure on wages and costs because firms compete for workers and materials. As contracts reset at higher nominal wages, SRAS shifts left. Real GDP returns toward potential, but at a higher price level. This is why an overheated economy often experiences accelerating inflation rather than permanently higher output.",
+       "Long-run equilibrium is where AD, SRAS, and LRAS intersect together. Real GDP equals potential output, unemployment equals the natural rate, and expected inflation is consistent with actual inflation. It does not mean zero unemployment, stable prices in every market, or no business-cycle risk; it means aggregate adjustment pressures are balanced.",
+       "Policy can shorten adjustment but involves trade-offs and timing problems. Expansionary fiscal or monetary policy can close a recessionary gap faster, yet overshooting may create inflation. Contractionary policy can cool an inflationary gap but may raise unemployment. Supply-side improvements are distinctive because they can raise potential output itself, improving both employment capacity and price stability."
+      ],
+      "example": {
+       "q": "Potential output is $18.0 trillion. A demand shock moves short-run real GDP to $17.1 trillion. Calculate the output gap, identify its type, and describe the long-run adjustment if policy does nothing.",
+       "steps": [
+        "Output gap equals actual output minus potential output: $17.1 trillion minus $18.0 trillion equals negative $0.9 trillion.",
+        "As a percentage of potential output, negative $0.9 trillion divided by $18.0 trillion equals negative 5 percent.",
+        "Because actual output is below potential, this is a recessionary gap with cyclical unemployment above zero.",
+        "Weak labor demand eventually puts downward pressure on nominal wage growth and other input costs.",
+        "Lower costs shift SRAS right until real GDP returns toward $18.0 trillion, generally at a lower price level than in the initial short-run equilibrium."
+       ]
+      },
+      "practice": [
+       {
+        "q": "An economy has potential output of $12 trillion and actual output of $12.36 trillion. What is the percentage output gap and what adjustment pressure follows?",
+        "a": "The gap is $0.36 trillion divided by $12 trillion, or positive 3 percent. This inflationary gap creates upward pressure on wages and input costs, shifting SRAS left over time and returning output toward potential at a higher price level."
+       },
+       {
+        "q": "Why can expansionary policy raise real GDP in the short run but not permanently above potential?",
+        "a": "Higher aggregate demand initially induces firms to produce more because some wages and costs are sticky. As workers and suppliers renegotiate higher nominal payments, SRAS shifts left. Output returns toward potential, while the lasting effect is mainly a higher price level."
+       },
+       {
+        "q": "What distinguishes long-run equilibrium from simply having AD equal SRAS?",
+        "a": "AD equal to SRAS is short-run equilibrium and may involve a recessionary or inflationary gap. Long-run equilibrium also requires real GDP to equal potential output on LRAS, with unemployment at its natural rate and inflation expectations aligned with outcomes."
+       }
+      ],
+      "takeaway": "Short-run equilibrium can leave the economy below or above potential. Wage and cost adjustment gradually moves SRAS, restoring output toward potential while changing the price level."
+     },
+     {
+      "title": "The Multiplier Effect",
+      "intro": "One person's spending becomes another person's income, so an initial change in demand can generate several rounds of additional spending. This chain reaction is the multiplier effect. It explains why government purchases, investment, exports, or tax changes can move real GDP by more than their initial amount. The size of the multiplier depends on how much of each new dollar of income is spent domestically, how much leaks into saving, taxes, and imports, and whether the economy has spare capacity.",
+      "concepts": [
+       "The marginal propensity to consume, or MPC, is the fraction of an additional dollar of disposable income that households spend. If income rises by $1,000 and consumption rises by $750, the MPC is 0.75. The remaining fraction is saved, so the marginal propensity to save is 0.25 in this simple model. Higher MPC values produce larger multipliers.",
+       "In the simplest closed-economy model with no taxes or imports, the spending multiplier equals one divided by one minus the MPC. With an MPC of 0.8, the multiplier is five: a $10 billion autonomous spending increase can raise equilibrium GDP by $50 billion. This assumes prices are fixed and firms can expand output to meet demand.",
+       "Real economies have leakages that reduce the multiplier. Taxes take part of each income round, saving withdraws spending, and imports send demand abroad. Interest-rate increases, capacity constraints, and price increases can also offset demand. Therefore empirical multipliers are usually much smaller than the simple textbook formula suggests, especially near full employment.",
+       "Tax changes work indirectly because households save part of a tax cut. The tax multiplier is negative and smaller in absolute value than the government-purchases multiplier: in the simple model it equals negative MPC divided by one minus MPC. A tax increase reduces disposable income and consumption, while a tax cut raises them, but the first-round spending change is only part of the tax change.",
+       "The multiplier also operates in reverse. A fall in investment or exports reduces income, causing consumption to fall in later rounds and deepening a downturn. Automatic stabilizers such as unemployment insurance and progressive taxes cushion these rounds. Discretionary stimulus is most powerful when unemployment is high, monetary policy is accommodative, and spending targets domestic production."
+      ],
+      "example": {
+       "q": "Suppose the MPC is 0.75 and government purchases increase by $40 billion in an economy with substantial slack. Using the simple multiplier model, calculate the multiplier and total change in real GDP.",
+       "steps": [
+        "The simple spending multiplier is 1 divided by (1 minus MPC).",
+        "Substitute MPC equals 0.75: 1 divided by 0.25 equals 4.",
+        "Multiply the initial $40 billion increase in government purchases by 4.",
+        "Total predicted increase in real GDP equals $160 billion.",
+        "The first round is $40 billion; later consumption rounds add $30 billion, $22.5 billion, $16.875 billion, and so on, approaching another $120 billion in total."
+       ]
+      },
+      "practice": [
+       {
+        "q": "If the MPC is 0.6, what is the simple spending multiplier, and what GDP change follows a $25 billion fall in investment?",
+        "a": "The multiplier is 1 divided by (1 minus 0.6), which equals 2.5. A $25 billion fall in investment therefore reduces equilibrium GDP by $25 billion times 2.5, or $62.5 billion, in the simple fixed-price model."
+       },
+       {
+        "q": "With an MPC of 0.8, calculate the simple tax multiplier and the GDP effect of a $30 billion tax cut.",
+        "a": "The tax multiplier is negative 0.8 divided by 0.2, or negative 4. A tax cut is a negative change in taxes, so negative 4 times negative $30 billion equals a $120 billion increase in GDP in the simple model."
+       },
+       {
+        "q": "Why is the actual multiplier usually smaller than one divided by one minus the MPC?",
+        "a": "Taxes and imports leak demand from each spending round, interest rates may rise, firms may raise prices instead of output, and households may save temporary income or repay debt. Capacity limits also mean extra demand produces more inflation and less real GDP."
+       }
+      ],
+      "takeaway": "The multiplier magnifies autonomous spending changes through repeated income-and-consumption rounds. Its real size depends on the MPC, leakages, monetary response, and available slack."
+     },
+     {
+      "title": "The Phillips Curve Debate",
+      "intro": "The Phillips curve describes a relationship between unemployment and inflation, but economists debate whether that relationship is stable enough to exploit. Early evidence suggested governments could accept higher inflation to obtain lower unemployment. Later experience showed that expectations shift the curve: once people expect inflation, maintaining unusually low unemployment requires inflation to keep rising. Modern debate focuses on expectations, supply shocks, labor-market slack, credibility, and how flat the short-run curve has become in recent decades across advanced economies and different labor market institutions today.",
+      "concepts": [
+       "The original Phillips curve showed an inverse relationship between wage growth or inflation and unemployment. When labor markets are tight, workers bargain for larger raises and firms pass costs into prices. When unemployment is high, wage and price pressure weakens. In aggregate demand and supply terms, stronger demand moves the economy toward lower unemployment and higher inflation along SRAS.",
+       "The expectations-augmented Phillips curve adds expected inflation. Actual inflation tends to equal expected inflation plus pressure from unemployment below or above the natural rate, plus supply shocks. If unemployment equals the natural rate and there is no shock, inflation remains near what people expected rather than automatically falling to zero.",
+       "The long-run Phillips curve is vertical at the natural rate of unemployment. Policymakers cannot permanently buy lower unemployment with a fixed higher inflation rate because workers and firms eventually build that inflation into wages and prices. Trying to hold unemployment below the natural rate causes inflation to accelerate, a result associated with Friedman and Phelps.",
+       "Supply shocks complicate the trade-off. An energy-price surge can raise inflation and unemployment simultaneously, shifting the short-run Phillips curve upward. Weak productivity, import-price changes, and changes in markups have similar effects. This explains why inflation can rise during a weak economy and why demand restraint alone may be costly for restoring price stability.",
+       "Recent debate concerns slope and measurement. Globalization, anchored expectations, online price competition, and changes in worker bargaining power may have flattened the curve, so unemployment changes produce smaller inflation responses. Yet nonlinear effects may appear when labor markets become extremely tight or supply chains congested. Credible central banks help keep expectations anchored and reduce the unemployment cost of disinflation."
+      ],
+      "example": {
+       "q": "Use the equation inflation = expected inflation - 0.5(unemployment - natural rate) + supply shock. Expected inflation is 2 percent, unemployment is 3 percent, the natural rate is 5 percent, and there is no supply shock. Calculate inflation, then recalculate if a supply shock adds 3 percentage points.",
+       "steps": [
+        "The unemployment gap is 3 percent minus 5 percent, or negative 2 percentage points.",
+        "Multiply the gap by negative 0.5: negative 0.5 times negative 2 equals positive 1 percentage point.",
+        "Without a shock, inflation equals 2 percent plus 1 percentage point, or 3 percent.",
+        "Add the 3-percentage-point supply shock to the 3 percent result.",
+        "Inflation becomes 6 percent, showing how tight labor markets and adverse supply conditions can reinforce each other."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does higher expected inflation shift the short-run Phillips curve upward?",
+        "a": "Workers demand higher nominal wages to protect purchasing power, and firms raise prices in anticipation of higher costs. At any given unemployment rate, actual inflation is therefore higher, so the whole short-run trade-off shifts upward."
+       },
+       {
+        "q": "Expected inflation is 4 percent, unemployment equals the natural rate, and there is no supply shock. What is predicted inflation, and why?",
+        "a": "Predicted inflation is 4 percent. With unemployment at its natural rate, there is no cyclical pressure pushing inflation above or below expectations, and no shock adds or subtracts inflation."
+       },
+       {
+        "q": "What does a vertical long-run Phillips curve imply for monetary and fiscal policy?",
+        "a": "It implies demand policy cannot permanently reduce unemployment below its natural rate by accepting a stable higher inflation rate. Sustained attempts to do so raise expected inflation and eventually require ever-rising inflation, while long-run unemployment returns toward the natural rate."
+       }
+      ],
+      "takeaway": "A short-run inflation-unemployment trade-off can exist, but expectations and supply shocks shift it. In the long run, unemployment returns toward its natural rate, so policy cannot permanently trade higher inflation for lower unemployment."
+     },
+     {
+      "title": "Economic Growth: Sources and Policies",
+      "intro": "Economic growth means a sustained increase in real GDP, and growth in real GDP per person is what raises average living standards. It comes from more and better labor, capital, technology, and institutions that allow resources to be used productively. Demand policies can move an economy toward potential output, but long-run growth requires expanding potential itself. Understanding the sources of growth helps distinguish temporary recoveries from durable improvements in productivity, income, and overall economic opportunity for households and businesses over time.",
+      "concepts": [
+       "Labor input grows through population, immigration, and higher labor-force participation, while human capital grows through education, training, and health. More workers can raise total GDP, but GDP per person rises only if output grows faster than population. Skilled and healthy workers also adopt technology more effectively and complement physical capital, raising productivity across firms.",
+       "Physical capital includes machinery, buildings, infrastructure, and software. Investment adds to the capital stock, but depreciation wears it out. Because of diminishing returns, adding capital to a fixed workforce eventually yields smaller gains. Saving, financial markets, property rights, and stable policy encourage investment, yet capital accumulation alone cannot sustain per-person growth forever.",
+       "Technological progress is the central long-run growth engine. New products, better production methods, improved management, and scientific knowledge let the same inputs produce more output. Innovation depends on research, competition, entrepreneurship, education, and the diffusion of ideas. Unlike a machine, knowledge can be reused widely, creating spillovers that markets may underprovide without public support.",
+       "Institutions and policy shape incentives to save, invest, innovate, and allocate resources efficiently. Secure property rights, rule of law, open trade, competitive markets, sound infrastructure, and macroeconomic stability support growth. Corruption, excessive barriers to entry, unpredictable regulation, and poor public services can misallocate talent and capital even when resources appear plentiful.",
+       "Growth accounting decomposes output growth into contributions from labor, capital, and total factor productivity. Policies can target each source: education and health for human capital, infrastructure and investment incentives for capital, research funding and patent balance for innovation, and reforms that move resources toward productive firms. Environmental sustainability matters because depleting natural capital can raise measured GDP while reducing future capacity."
+      ],
+      "example": {
+       "q": "Real GDP grows from $20.0 trillion to $20.8 trillion in one year, while population grows from 330 million to 333.3 million. Calculate real GDP growth, population growth, and approximate growth in real GDP per person.",
+       "steps": [
+        "Real GDP growth equals ($20.8 trillion minus $20.0 trillion) divided by $20.0 trillion, or 4.0 percent.",
+        "Population growth equals (333.3 million minus 330 million) divided by 330 million, or 1.0 percent.",
+        "Approximate per-person growth equals real GDP growth minus population growth: 4.0 percent minus 1.0 percent equals 3.0 percent.",
+        "Check with levels: initial GDP per person is about $60,606, and final GDP per person is about $62,406.",
+        "The exact per-person increase is about 2.97 percent, close to the 3.0 percent approximation."
+       ]
+      },
+      "practice": [
+       {
+        "q": "If real GDP grows 2.5 percent and population grows 0.5 percent, approximately how fast does real GDP per person grow?",
+        "a": "Real GDP per person grows by approximately 2.5 percent minus 0.5 percent, or 2.0 percent. This is the relevant approximation for average living standards."
+       },
+       {
+        "q": "Why does diminishing returns limit growth from capital accumulation alone?",
+        "a": "Each additional unit of capital per worker adds less output than the previous one when labor and technology are fixed. Eventually investment mainly replaces depreciated capital, so sustained per-person growth requires technological progress or continuing improvements in human capital and efficiency."
+       },
+       {
+        "q": "A country raises investment but directs it to protected, low-productivity firms. Why might growth disappoint?",
+        "a": "Growth depends not only on the quantity of capital but also on its allocation. If resources flow to firms that use them poorly, total factor productivity stays low, innovation is discouraged, and the return on investment is weak despite higher spending."
+       }
+      ],
+      "takeaway": "Long-run growth expands potential output through labor, human and physical capital, technology, and effective institutions. Productivity growth is essential for sustained increases in living standards."
+     }
     ]
    },
    {
     "module_title": "Money, Banking and Monetary Policy",
     "lessons": [
-     "What Money Is and How Banks Create It",
-     "The Federal Reserve and Its Tools",
-     "How Monetary Policy Moves the Economy",
-     "Interest Rates and Investment",
-     "Financial Crises and the Lender of Last Resort"
+     {
+      "title": "What Money Is and How Banks Create It",
+      "intro": "Money is anything widely accepted in exchange for goods and services, and in a modern economy most of it is not printed cash but deposits created inside the banking system. A central bank supplies currency and reserves, yet commercial banks expand the money supply whenever they make loans and credit borrowers' accounts. Understanding that process explains why lending, repayment, and confidence matter so much for spending, inflation, and financial stability. This lesson traces that creation process, separates reserves from deposits, and shows where the simple textbook multiplier helps and where it misleads in a modern ample-reserves system with active bank risk management.",
+      "concepts": [
+       "Money serves three main functions: a medium of exchange that avoids barter, a unit of account for quoting prices and debts, and a store of value for carrying purchasing power into the future. An asset works well as money when it is widely accepted, divisible, durable, portable, and reasonably stable in value. Inflation weakens the store-of-value function even when the other functions remain.",
+       "Economists measure money in layers. The monetary base, sometimes called high-powered money, is currency in circulation plus reserves banks hold at the central bank. M1 includes currency held by the public plus checkable deposits. M2 adds savings deposits, small time deposits, and retail money market funds. Broader measures capture assets that are close substitutes for spendable money.",
+       "Banks create deposit money by lending. When a bank approves a loan, it typically credits the borrower's checking account, creating a new deposit rather than handing over someone else's savings. The borrower spends, the deposit moves to another bank, and reserves shift between banks to settle payments. Repaying a loan reverses the process and destroys that deposit money.",
+       "Reserve requirements once limited this expansion through a simple money multiplier, but the United States reduced reserve requirement ratios to zero in March 2020. Banks still need reserves for payment settlement, liquidity, regulation, and risk management, and they need creditworthy borrowers and adequate capital. Lending is therefore constrained by profitability and safety, not by a mechanical multiplier alone.",
+       "A bank's balance sheet must balance: assets such as loans, securities, and reserves equal liabilities such as deposits and borrowing, plus owners' equity. Capital is the loss-absorbing cushion between assets and liabilities. If loan losses exceed capital, the bank becomes insolvent. Liquidity is different: a solvent bank can still fail if depositors demand cash faster than assets can be sold."
+      ],
+      "example": {
+       "q": "A bank receives a new $10,000 deposit and, for illustration, keeps 10 percent as reserves while lending the rest. If every loan is redeposited and every bank lends 90 percent, how much total deposit money can the system create from the initial deposit?",
+       "steps": [
+        "The simple money multiplier is 1 divided by the reserve ratio: 1 / 0.10 = 10.",
+        "Total deposits supported = $10,000 x 10 = $100,000.",
+        "The first bank lends $9,000, the next lends $8,100, then $7,290, and so on, with the series converging to $100,000 in deposits.",
+        "This is an upper-bound illustration only; in practice cash leakage, excess reserves, capital rules, and weak loan demand make actual creation smaller."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why is a credit card not itself money, even though it is used to buy things?",
+        "a": "A credit card is a borrowing device, not a final means of payment. When you charge a purchase, the card issuer pays the merchant and you owe the issuer a debt. Money moves when that bill is later paid from a deposit account. The card provides short-term credit and payment convenience, but the underlying money is still the bank deposit used to settle the debt."
+       },
+       {
+        "q": "A bank makes a $50,000 business loan by crediting the firm's checking account. What happens immediately to deposits and to the money supply?",
+        "a": "Deposits rise by $50,000 and, because checkable deposits are part of M1 and M2, the money supply rises by $50,000 at the moment the loan is credited. No depositor's account was reduced. When the firm later repays principal, its deposit is debited and that deposit money is extinguished, shrinking the money supply."
+       },
+       {
+        "q": "What is the difference between a bank being illiquid and being insolvent?",
+        "a": "An illiquid bank has assets worth more than its liabilities but cannot convert them to cash quickly enough to meet withdrawals without large losses. An insolvent bank's liabilities exceed the value of its assets, so its capital is wiped out. Illiquidity can become insolvency if forced asset sales realize big losses, which is why runs are so dangerous."
+       }
+      ],
+      "takeaway": "Most modern money is bank deposits created by lending and destroyed by repayment; banks are constrained by capital, liquidity, risk, and borrower demand, not just by reserves."
+     },
+     {
+      "title": "The Federal Reserve and Its Tools",
+      "intro": "The Federal Reserve is the central bank of the United States, created by Congress in 1913 to provide a safer, more flexible monetary and financial system. It conducts monetary policy through the Federal Open Market Committee, supervises banks, operates payment systems, and acts as lender of last resort. Its everyday tools have changed since 2008: administered interest rates now do most of the work that scarce reserves once did. This lesson maps the Fed's structure and mandate, then explains each major tool and when it is used, from routine rate control to emergency lending during severe financial stress.",
+      "concepts": [
+       "The Federal Reserve System combines a Board of Governors in Washington with twelve regional Reserve Banks. The Federal Open Market Committee, made up of the seven governors and five Reserve Bank presidents on rotation, sets the target range for the federal funds rate, the overnight rate banks charge one another for reserves. Congress gave the Fed a dual mandate: maximum employment and stable prices.",
+       "The Fed's primary modern tool is interest on reserve balances, paid to banks on reserves held at the Fed. Raising this rate gives banks a risk-free return for parking funds, so they will not lend reserves overnight for much less, pulling market rates up. Lowering it has the opposite effect. This administered rate anchors short-term interest rates in an ample-reserves system.",
+       "The overnight reverse repurchase agreement facility, or ON RRP, complements interest on reserves. Eligible money market funds and other counterparties place cash at the Fed overnight in exchange for Treasury securities and earn a set rate. That rate forms a floor under money market rates for institutions that cannot earn interest on reserves, keeping the federal funds rate inside its target range.",
+       "Open market operations are purchases and sales of Treasury and agency mortgage-backed securities by the New York Fed's trading desk. In normal times small operations manage reserve supply. In quantitative easing, large-scale purchases push down longer-term yields and ease financial conditions when the policy rate is near zero; quantitative tightening lets holdings run off, draining reserves and tightening conditions.",
+       "The discount window lets depository institutions borrow reserves directly from the Fed against pledged collateral, normally at a rate above the target range. It is a backstop for liquidity, though stigma sometimes discourages use. Reserve requirements, once a major tool, were set to zero in 2020 and are no longer an active instrument, because ample reserves make them unnecessary for rate control."
+      ],
+      "example": {
+       "q": "The FOMC raises its target range for the federal funds rate from 4.25-4.50 percent to 4.50-4.75 percent. How would the Fed normally implement this with administered rates, and what happens to a bank deciding whether to lend reserves overnight at 4.40 percent?",
+       "steps": [
+        "The Fed raises interest on reserve balances by about 25 basis points, for example from 4.40 percent to 4.65 percent, and raises the ON RRP rate similarly.",
+        "A bank can now earn 4.65 percent risk-free by leaving reserves at the Fed.",
+        "Lending reserves overnight at 4.40 percent pays less than the risk-free alternative, so the bank refuses or demands at least about 4.65 percent.",
+        "Market overnight rates therefore rise into the new 4.50-4.75 percent target range without the Fed needing to drain a specific quantity of reserves."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why does the Fed need both interest on reserve balances and the ON RRP facility?",
+        "a": "Only depository institutions can earn interest on reserve balances. Important cash holders such as money market funds cannot, so without another floor they might lend at rates below the target range. The ON RRP gives those counterparties a risk-free overnight rate at the Fed, supporting a floor under money market rates and keeping the federal funds rate within its target range."
+       },
+       {
+        "q": "What is the difference between open market operations for rate control and quantitative easing?",
+        "a": "Routine operations adjust reserve supply to keep overnight rates on target. Quantitative easing is a large-scale, longer-term purchase program of Treasury and mortgage-backed securities used mainly when the policy rate is near zero; its goal is to lower longer-term interest rates, raise asset prices, and ease financial conditions rather than merely fine-tune overnight reserves."
+       },
+       {
+        "q": "Why might a healthy bank avoid borrowing from the discount window even when it needs liquidity?",
+        "a": "Because of stigma: managers fear that borrowing will signal weakness to regulators, markets, or counterparties if it becomes known, even though the Fed publishes borrower details only with a long lag. Banks may instead pay more in private markets. The Fed has encouraged use and improved terms, but stigma remains a practical limit on the backstop."
+       }
+      ],
+      "takeaway": "The modern Fed steers interest rates mainly with administered rates \u2014 interest on reserve balances and the ON RRP floor \u2014 backed by open market operations and the discount window."
+     },
+     {
+      "title": "How Monetary Policy Moves the Economy",
+      "intro": "Monetary policy affects the real economy indirectly, through financial conditions rather than by directly setting output or prices. When the central bank raises or lowers its policy rate, the change ripples through market interest rates, asset prices, exchange rates, credit supply, and expectations. Those ripples alter spending by households and firms, and with long and variable lags, employment and inflation respond. This lesson follows those transmission channels step by step, explains why expectations and credibility matter as much as the rate itself, and why policymakers must act before the full effects are visible.",
+      "concepts": [
+       "The interest-rate channel is the main transmission path. A higher policy rate raises borrowing costs for mortgages, auto loans, credit cards, and business investment, discouraging interest-sensitive spending. A lower policy rate does the reverse. Because many loans are fixed-rate, the effect builds gradually as new borrowing occurs and old debts are refinanced at the new rates.",
+       "Asset prices and the exchange rate amplify policy. Lower rates raise the present value of stocks and houses, increasing household wealth and collateral, which supports consumption and borrowing. Lower rates also tend to depreciate the currency, making exports cheaper and imports dearer. Tightening reverses these effects: wealth falls, the currency appreciates, and net exports weaken.",
+       "The credit channel works through banks and borrowers' balance sheets. Tightening reduces bank lending capacity and raises the external finance premium, the extra cost firms pay over safe rates, especially for small firms without bond market access. Falling collateral values worsen adverse selection and moral hazard, so credit can contract more than the policy rate change alone would suggest.",
+       "Expectations are central because spending depends on real interest rates and anticipated future policy. If the public believes the central bank will keep inflation near its 2 percent target, long-term rates stay anchored and policy works predictably. Forward guidance \u2014 communication about the likely future path of rates \u2014 can move long-term yields today even before the policy rate changes.",
+       "Policy operates with long and variable lags, often estimated at one to two years for the full effect on inflation. That makes timing difficult: acting too late lets inflation entrench, while acting too aggressively can cause an unnecessary recession. Central banks therefore move gradually when possible, watch incoming data, and distinguish temporary price shocks from persistent inflation."
+      ],
+      "example": {
+       "q": "The Fed cuts its policy rate by 1 percentage point. A household refinances a $300,000 mortgage from 7 percent to 6 percent on a 30-year fixed loan. Roughly how much does the monthly principal-and-interest payment fall, and why does this matter for aggregate demand?",
+       "steps": [
+        "At 7 percent over 360 months, the monthly payment on $300,000 is about $1,996.",
+        "At 6 percent over 360 months, the monthly payment is about $1,799.",
+        "The household saves about $1,996 - $1,799 = $197 per month, or roughly $2,364 per year.",
+        "Multiplied across millions of borrowers, lower debt-service costs free cash for consumption, while cheaper credit also encourages home purchases and business investment, raising aggregate demand."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why can a central bank cut its policy rate yet see long-term mortgage rates rise?",
+        "a": "Long-term rates reflect expected future short rates plus a term premium for risk and inflation uncertainty. If investors think the cut will fuel inflation, or if heavy government borrowing increases bond supply, long-term yields can rise despite the cut. Markets price the whole expected path and risks, not just today's policy rate, so transmission is not mechanical."
+       },
+       {
+        "q": "How does a currency depreciation help transmit easier monetary policy?",
+        "a": "Lower domestic interest rates make domestic assets less attractive relative to foreign ones, tending to depreciate the currency. Exports become cheaper abroad and imports become more expensive at home, so net exports rise and aggregate demand increases. The downside is imported inflation through higher prices for foreign goods and inputs, which limits how far this channel can be pushed."
+       },
+       {
+        "q": "Why do long and variable lags argue for gradual, data-dependent policy moves?",
+        "a": "Because today's decision mostly affects output and inflation many months later, policymakers are steering by forecasts that may be wrong. Large moves risk overshooting into recession or overheating before the effects are visible. Smaller, data-dependent steps let the central bank observe transmission, correct course, and avoid destabilizing the economy with excessive swings."
+       }
+      ],
+      "takeaway": "Monetary policy works through interest rates, asset prices, exchange rates, credit, and expectations \u2014 powerfully, but indirectly and with long lags."
+     },
+     {
+      "title": "Interest Rates and Investment",
+      "intro": "Interest rates are the price of borrowing and the reward for saving, and they link financial markets to real investment decisions. Firms invest when the expected return on a project exceeds its cost of financing, so higher rates shelve marginal projects while lower rates bring them to life. Because investment is volatile and forward-looking, this link is a key source of business-cycle swings. This lesson connects nominal and real rates, present-value calculations, the yield curve, and risk spreads to the practical question every firm faces: is this project worth financing at today's cost of capital?",
+      "concepts": [
+       "The nominal interest rate is the stated rate on a loan or bond; the real interest rate subtracts expected inflation, approximating the change in purchasing power. The Fisher relation states nominal rate equals real rate plus expected inflation. Savers and investors care mainly about the real rate, while contracts are usually written in nominal terms, so unexpected inflation redistributes between borrowers and lenders.",
+       "A firm evaluates a project by discounting its expected future cash flows at the cost of capital and comparing the result with the upfront cost. If net present value is positive, the project creates value and should be undertaken. A higher discount rate lowers present value, especially for distant cash flows, so long-lived investments like factories and research are most rate-sensitive.",
+       "The marginal efficiency of capital schedule slopes down: the most profitable projects are done first, and each additional unit of investment earns a lower expected return. Investment proceeds until the expected return equals the real interest rate. Shifts in expected sales, technology, taxes, or business confidence move the whole schedule, which is why investment can surge or collapse even at unchanged rates.",
+       "The yield curve plots interest rates against maturity. Normally it slopes up because lenders demand a term premium for locking money up and bearing inflation risk. An inverted yield curve, with short rates above long rates, often signals tight policy now and expected cuts later, and has preceded many recessions, though it is a signal, not a mechanical cause.",
+       "Risk spreads separate safe rates from what actual borrowers pay. Corporate bonds, mortgages, and small-business loans carry premiums for default risk, illiquidity, and information costs. In stress, spreads widen sharply, so borrowing costs for risky firms can rise even as Treasury yields fall. Financial conditions, not the policy rate alone, determine the true cost of investment finance."
+      ],
+      "example": {
+       "q": "A machine costs $100,000 today and is expected to generate $60,000 at the end of year 1 and $60,000 at the end of year 2, with no salvage value. Should the firm buy it if the discount rate is 10 percent? What if the rate is 15 percent?",
+       "steps": [
+        "At 10 percent, present value = $60,000/1.10 + $60,000/1.10^2 = $54,545 + $49,587 = $104,132.",
+        "Net present value = $104,132 - $100,000 = +$4,132, so the project is worthwhile at 10 percent.",
+        "At 15 percent, present value = $60,000/1.15 + $60,000/1.15^2 = $52,174 + $45,369 = $97,543.",
+        "Net present value = $97,543 - $100,000 = -$2,457, so the same project is rejected at 15 percent; higher rates kill marginal investment."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A loan charges 8 percent nominal interest and expected inflation is 3 percent. What is the expected real rate, and who gains if inflation turns out to be 5 percent?",
+        "a": "The expected real rate is approximately 8 - 3 = 5 percent. If actual inflation is 5 percent, the realized real rate is about 8 - 5 = 3 percent. The borrower gains because repayment dollars are worth less than expected, while the lender loses purchasing power relative to the contract's expectation. Unexpected inflation transfers wealth from lenders to borrowers."
+       },
+       {
+        "q": "Why is business investment more volatile than consumption over the business cycle?",
+        "a": "Investment depends on expected future sales and profitability, which swing sharply with confidence, and projects can be postponed when uncertainty rises. Capital goods are durable, so firms can delay replacement in downturns and rush to expand in booms. Financing conditions and risk spreads also move procyclically. Consumption, by contrast, is smoothed against lifetime income and changes more gradually."
+       },
+       {
+        "q": "What does an inverted yield curve usually indicate, and why is it not a guarantee of recession?",
+        "a": "It indicates that short-term rates are high, often due to tight monetary policy, while investors expect lower rates later, possibly because growth or inflation will slow. It has preceded many recessions, but the signal can reflect global demand for safe long bonds, term-premium distortions, or policy that successfully cools inflation without a downturn. It is informative, not deterministic."
+       }
+      ],
+      "takeaway": "Investment happens when expected returns beat the real cost of capital; interest rates, risk spreads, and expectations together decide which projects live."
+     },
+     {
+      "title": "Financial Crises and the Lender of Last Resort",
+      "intro": "Financial crises begin when doubts about asset values trigger runs, fire sales, and a collapse of credit that drags the real economy down. Because banks borrow short and lend long, they are inherently vulnerable to panics even when fundamentally sound. The lender of last resort \u2014 classically the central bank \u2014 exists to stop panics from becoming depressions, but its support creates moral hazard that regulation must contain. This lesson explains how panics start and spread, what Bagehot's classic prescription requires, and how deposit insurance, capital rules, and resolution try to prevent crises without encouraging reckless risk-taking.",
+      "concepts": [
+       "Maturity transformation makes banking both useful and fragile. Banks fund long-term, illiquid loans with deposits withdrawable on demand, providing liquidity to savers and credit to borrowers. If many depositors withdraw at once, even a solvent bank cannot liquidate loans fast enough without heavy losses. Because depositors know others may run, running early is individually rational, creating a self-fulfilling panic.",
+       "Crises typically follow a credit boom: rising asset prices validate more borrowing, leverage climbs, and underwriting standards slip. When prices turn, losses erode capital, lenders raise haircuts and spreads, and forced selling pushes prices lower still \u2014 a debt-deflation spiral. Interconnectedness spreads trouble through counterparty exposures, common asset holdings, and collapsing confidence across institutions.",
+       "Walter Bagehot's classic rule says a lender of last resort should lend freely in a panic, at a penalty rate, against good collateral, to solvent institutions. Modern central banks lend through the discount window and emergency facilities, broadening collateral and counterparties in severe crises, as in 2008 and 2020, to keep payment systems and credit markets functioning.",
+       "Deposit insurance and bank regulation reduce run risk before crises start. Insured depositors have little reason to queue, while capital requirements, liquidity rules, supervision, and stress tests make banks more resilient. Resolution regimes aim to wind down failing firms without taxpayer bailouts. Yet shadow banking \u2014 money funds, repo markets, and nonbank lenders \u2014 can still run outside the insured perimeter.",
+       "Support creates moral hazard: if firms expect rescue, they may take more risk and hold less liquidity. Policymakers balance this against the enormous cost of letting a panic spread. Tools include penalty pricing, collateral haircuts, capital surcharges for systemic firms, and credible resolution so shareholders and creditors bear losses. The goal is to insure the system, not individual risk-takers."
+      ],
+      "example": {
+       "q": "A bank holds $100 million in loans and $10 million in reserves, funded by $100 million in deposits and $10 million in equity. Loan losses of $6 million occur and rumors trigger $30 million in withdrawals. Analyze solvency, liquidity, and the lender-of-last-resort response.",
+       "steps": [
+        "After $6 million in losses, assets fall to $104 million and equity falls from $10 million to $4 million; the bank is still solvent because assets exceed the $100 million in deposits.",
+        "Withdrawals of $30 million exceed the $10 million in reserves, so the bank is illiquid and would have to sell loans quickly at fire-sale prices.",
+        "The central bank can lend, say, $25 million against the bank's good loans as collateral, letting it meet withdrawals without destructive asset sales.",
+        "If losses instead exceeded $10 million, equity would be wiped out and the bank would be insolvent; lending alone would not fix it, and recapitalization or resolution would be required."
+       ]
+      },
+      "practice": [
+       {
+        "q": "How does deposit insurance prevent bank runs, and what problem does it create?",
+        "a": "If deposits are insured up to a limit by a credible government scheme, insured depositors know they will be repaid even if the bank fails, so they gain nothing by withdrawing early and panics lose their fuel. The problem is moral hazard: insured depositors no longer monitor bank risk, and banks may take greater risks, which is why insurance is paired with supervision, capital rules, and risk-based premiums."
+       },
+       {
+        "q": "Why did the 2008 crisis spread beyond banks that made bad mortgage loans?",
+        "a": "Mortgage risk had been securitized and held throughout the system, often with high leverage and short-term funding. When housing prices fell, nobody knew who bore the losses, so trust collapsed, repo and commercial paper markets froze, and institutions hoarded liquidity. Fire sales depressed asset prices further, turning a housing downturn into a system-wide credit crunch and deep recession."
+       },
+       {
+        "q": "State Bagehot's rule and explain how modern practice both follows and departs from it.",
+        "a": "Bagehot's rule: in a panic, lend freely, at a penalty rate, against good collateral, to solvent firms. Modern central banks still lend against collateral to stem panics, but they often lend at non-penalty rates, accept broader collateral, support markets and nonbank firms directly, and act amid uncertainty about solvency. The departures reflect how modern runs occur in markets, not just at bank counters."
+       }
+      ],
+      "takeaway": "Crises are panics amplified by leverage and interconnectedness; a lender of last resort stops the spiral, while insurance, capital, and resolution limit the moral hazard."
+     }
     ]
    },
    {
     "module_title": "Fiscal Policy and the Global Economy",
     "lessons": [
-     "Government Spending, Taxes and the Budget Deficit",
-     "Fiscal Policy: Stimulus and Austerity",
-     "Public Debt: Costs and Limits",
-     "International Trade and Exchange Rates",
-     "Final Project: A Macro Diagnosis of the Current U.S. Economy"
+     {
+      "title": "Government Spending, Taxes and the Budget Deficit",
+      "intro": "Governments influence macroeconomic activity through purchases, transfers, and taxes, summarized in the federal budget. Spending includes buying goods and services and paying benefits, while revenue comes mainly from income and payroll taxes. When spending exceeds revenue, the government runs a deficit and borrows; when revenue exceeds spending, it runs a surplus. The budget also responds automatically to the business cycle, because tax receipts fall and benefit payments rise in recessions. Understanding these flows helps distinguish deliberate policy choices from cyclical changes and from long-run commitments such as interest on past borrowing.",
+      "concepts": [
+       "The budget balance equals tax revenue minus government purchases, transfer payments, and net interest. A negative balance is a deficit, financed by issuing Treasury securities; a positive balance is a surplus, which can retire debt. This identity is accounting, not behavior: it records outcomes after households, firms, and policymakers react to economic conditions and legislation.",
+       "Government purchases directly demand goods and services, such as roads, defense equipment, and public employees' work, so they enter GDP as G. Transfer payments, including Social Security, unemployment insurance, and many health benefits, redistribute income without a current service in return. Transfers affect GDP indirectly when recipients spend, save, or change labor supply.",
+       "Taxes affect both revenue and incentives. Marginal tax rates influence decisions to work, save, invest, and report income, while average rates determine much of the revenue collected from a given base. Payroll taxes finance social insurance, individual income taxes are progressive in statutory rates, and corporate taxes fall ultimately on people through returns, wages, or prices.",
+       "Automatic stabilizers cushion fluctuations without new legislation. In a downturn, incomes and profits fall, reducing tax receipts, while unemployment and nutrition benefits rise, supporting household spending. In an expansion, receipts recover and some benefit spending declines. These responses widen deficits in recessions and narrow them in booms, partly offsetting changes in private demand.",
+       "Analysts separate the cyclical component of the budget from the structural, or cyclically adjusted, component. The cyclical part reflects output above or below potential; the structural part estimates what the balance would be at potential output under current law. This distinction prevents mistaking a recession-driven deficit for a permanent policy loosening, or a boom-driven surplus for lasting discipline."
+      ],
+      "example": {
+       "q": "A government collects $4.8 trillion in revenue. It spends $2.0 trillion on purchases, $3.4 trillion on transfers, and $0.7 trillion on net interest. GDP is $26.0 trillion. Find total spending, the budget balance, and the deficit as a share of GDP.",
+       "steps": [
+        "Total spending = purchases + transfers + net interest = 2.0 + 3.4 + 0.7 = $6.1 trillion.",
+        "Budget balance = revenue - total spending = 4.8 - 6.1 = -$1.3 trillion, so the deficit is $1.3 trillion.",
+        "Deficit share of GDP = 1.3 / 26.0 = 0.05.",
+        "Expressed as a percentage, the deficit equals 5.0% of GDP, and the government must borrow $1.3 trillion net, apart from refinancing maturing debt."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Revenue is $900 billion and total spending is $820 billion. What is the budget balance, and is it a surplus or deficit?",
+        "a": "Balance = 900 - 820 = $80 billion. Because revenue exceeds spending, this is an $80 billion surplus, which can be used to reduce outstanding debt."
+       },
+       {
+        "q": "Why does the deficit usually rise in a recession even if Congress passes no new spending or tax law?",
+        "a": "Automatic stabilizers operate: lower incomes and profits reduce tax receipts, while higher unemployment raises benefit payments. Spending rises and revenue falls, widening the deficit without discretionary legislation."
+       },
+       {
+        "q": "A new bridge built by a state government and a federal unemployment check are both government outlays. How do they differ in GDP accounting?",
+        "a": "The bridge is a government purchase and counts directly in G when built. The unemployment check is a transfer; it is not itself production, but it can raise GDP indirectly if the recipient spends it on domestically produced goods and services."
+       }
+      ],
+      "takeaway": "The deficit is the gap between revenue and all spending, including transfers and interest; part of it reflects the cycle, and part reflects underlying policy at potential output."
+     },
+     {
+      "title": "Fiscal Policy: Stimulus and Austerity",
+      "intro": "Fiscal policy uses changes in government purchases, transfers, and taxes to influence aggregate demand, employment, and inflation. Expansionary policy, or stimulus, aims to close a recessionary gap by raising spending or cutting taxes. Contractionary policy, often called austerity when it emphasizes deficit reduction, restrains demand or improves the budget balance. Its effects depend on multipliers, monetary policy, expectations, debt, and how close the economy is to capacity. The same measure can stabilize output in a slump yet add inflationary pressure in a boom.",
+      "concepts": [
+       "The spending multiplier measures how much equilibrium output changes after an initial change in autonomous spending. With a marginal propensity to consume of 0.8 and no other leakages, the simple multiplier is 1/(1-0.8)=5. Taxes, imports, saving, interest-rate responses, and supply constraints usually make real-world multipliers smaller and dependent on economic conditions.",
+       "Stimulus works best when resources are idle, monetary policy cannot or will not offset it, and measures reach households or projects quickly. Transfers to liquidity-constrained households tend to be spent sooner than tax cuts for people who can save them. Public investment can raise demand now and productive capacity later, but planning delays weaken short-run stabilization.",
+       "Austerity means reducing deficits through spending cuts, tax increases, or both. It can lower borrowing needs and, over time, interest costs, but in a weak economy it also withdraws demand and may reduce tax revenue. If output falls enough, the debt-to-GDP ratio can worsen despite a smaller deficit, a possibility policymakers must weigh carefully.",
+       "Timing is a central problem. Recognition, legislative, and implementation lags mean discretionary stimulus may arrive after recovery begins, while austerity may bite during a downturn. Automatic stabilizers avoid these lags. Well-designed discretionary measures therefore include triggers, temporary provisions, or ready projects so support expands in slumps and withdraws as conditions normalize.",
+       "Fiscal and monetary policy interact. If stimulus raises demand and inflation, a central bank may raise interest rates, crowding out some private borrowing. Near the effective lower bound on interest rates, monetary offset is weaker and fiscal multipliers may be larger. Coordination matters most when inflation, financial stability, and debt sustainability pull in different directions."
+      ],
+      "example": {
+       "q": "The marginal propensity to consume is 0.75. Ignoring taxes, imports, and interest-rate responses, find the simple spending multiplier and the eventual output change from a $40 billion increase in government purchases. Also find the tax multiplier for a $40 billion tax cut.",
+       "steps": [
+        "Simple spending multiplier = 1 / (1 - MPC) = 1 / (1 - 0.75) = 1 / 0.25 = 4.",
+        "Output change from purchases = 4 x $40 billion = $160 billion, assuming idle resources and fixed prices.",
+        "Tax multiplier = -MPC / (1 - MPC) = -0.75 / 0.25 = -3; the negative sign means higher taxes reduce output.",
+        "A $40 billion tax cut is a change of -40, so output rises by (-3) x (-40) = $120 billion, less than the purchase increase because part of the tax cut is initially saved."
+       ]
+      },
+      "practice": [
+       {
+        "q": "If the MPC is 0.6, what is the simple spending multiplier, and what output change follows a $25 billion spending increase?",
+        "a": "Multiplier = 1/(1-0.6) = 1/0.4 = 2.5. Output change = 2.5 x $25 billion = $62.5 billion under the simple model's assumptions."
+       },
+       {
+        "q": "Why might a stimulus package have a smaller effect when the economy is already at full employment?",
+        "a": "With little idle labor or capacity, extra demand mainly bids up wages and prices rather than real output. The central bank may also raise interest rates, offsetting part of the demand increase through lower private spending."
+       },
+       {
+        "q": "A government cuts spending by $30 billion during a recession to reduce its deficit, but tax revenue then falls by $12 billion. By how much does the deficit fall, ignoring interest?",
+        "a": "The direct saving is $30 billion, but revenue falls $12 billion, so the deficit improves by only 30 - 12 = $18 billion. Weaker output partly offsets the austerity measure."
+       }
+      ],
+      "takeaway": "Stimulus and austerity are demand tools with state-dependent multipliers; their success hinges on slack, timing, composition, monetary response, and effects on future capacity and debt."
+     },
+     {
+      "title": "Public Debt: Costs and Limits",
+      "intro": "Public debt is the accumulated stock of past government borrowing, while the deficit is the annual flow that adds to it. Economists usually judge debt relative to GDP, because a growing economy can support a larger nominal stock. Debt finances wars, recessions, investment, and tax smoothing, but it also creates interest obligations and can crowd out private capital. There is no single safe ratio for every country; currency, maturity, ownership, growth, interest rates, and institutions all shape the practical limit over time.",
+      "concepts": [
+       "The debt-to-GDP ratio evolves with the primary balance, which excludes interest, and with the gap between the real interest rate and real GDP growth. If r exceeds g, debt tends to snowball unless the government runs primary surpluses. If g exceeds r, growth helps stabilize or reduce the ratio even with modest primary deficits.",
+       "Debt service is a real budget cost: interest payments must be covered by taxes, other spending cuts, or more borrowing. Rising rates increase this burden as maturing bonds are refinanced. However, interest paid to domestic holders is also income to those holders, so its welfare effect differs from payments leaking abroad to foreign creditors.",
+       "Crowding out occurs when government borrowing raises interest rates or absorbs savings that would otherwise finance private investment, reducing future capital and output. The effect is weaker when savings are abundant, the economy is depressed, or borrowing funds productive public capital. It is stronger near full employment with tight financial conditions.",
+       "A government borrowing in its own currency, with a credible central bank and deep Treasury markets, faces different constraints from one borrowing in foreign currency. Nominal default can usually be avoided by issuing currency, but excessive reliance risks inflation and currency depreciation. Real limits are resources, price stability, and investors' willingness to hold the debt.",
+       "Debt sustainability analysis projects revenue, spending, growth, interest rates, demographics, and contingent liabilities such as bank rescues or disasters. Stress tests ask what happens if growth disappoints or rates rise. A sustainable path need not repay debt fully; it must keep the ratio on a manageable trajectory without implausible future tax or spending adjustments."
+      ],
+      "example": {
+       "q": "Public debt is $30 trillion and GDP is $27 trillion. Next year the government runs a $0.9 trillion deficit and nominal GDP grows by 5%. Find the initial and next-year debt-to-GDP ratios.",
+       "steps": [
+        "Initial ratio = 30 / 27 = 1.111, or about 111.1% of GDP.",
+        "Next-year debt = 30 + 0.9 = $30.9 trillion, assuming the deficit is fully debt-financed.",
+        "Next-year GDP = 27 x 1.05 = $28.35 trillion.",
+        "Next-year ratio = 30.9 / 28.35 = 1.090, or about 109.0% of GDP; growth outweighs the deficit, so the ratio falls despite more nominal debt."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Debt is $12 trillion, GDP is $20 trillion, and the primary deficit is $200 billion. What is the debt ratio, and does the primary deficit include interest?",
+        "a": "Debt ratio = 12/20 = 0.60, or 60% of GDP. No: the primary deficit excludes interest payments; adding net interest gives the overall deficit."
+       },
+       {
+        "q": "If the real interest rate is 3%, real growth is 1%, and debt is 100% of GDP, roughly what primary surplus stabilizes the ratio?",
+        "a": "The snowball term is approximately (r-g) x debt ratio = (0.03-0.01) x 1.00 = 0.02, so a primary surplus near 2% of GDP is needed to stabilize the ratio, ignoring stock-flow adjustments."
+       },
+       {
+        "q": "Why can a country with debt above 100% of GDP still borrow cheaply while another with lower debt faces a crisis?",
+        "a": "Investors also judge currency denomination, central-bank credibility, debt maturity, holder base, growth prospects, political institutions, and external balances. A reserve-currency issuer with long maturities may retain demand, while foreign-currency or short-term debt can trigger rollover risk at lower ratios."
+       }
+      ],
+      "takeaway": "Debt limits are economic, not a fixed number: sustainability depends on r minus g, primary balances, maturity and currency structure, and whether borrowing builds future capacity."
+     },
+     {
+      "title": "International Trade and Exchange Rates",
+      "intro": "International trade links domestic output to foreign demand, imported inputs, and global finance. Exports add to aggregate demand, imports subtract in GDP accounting because they are foreign production, and the trade balance reflects saving and investment as well as competitiveness. Exchange rates translate prices across currencies and adjust, sometimes abruptly, to interest rates, expectations, and risk. A depreciation can support exporters while raising import prices and inflation. Macroeconomic policy therefore cannot be judged in a closed-economy vacuum at all in practice.",
+      "concepts": [
+       "Net exports equal exports minus imports. In national accounting, GDP = C + I + G + NX, so imports are subtracted only to remove foreign content already counted in consumption, investment, and government spending. Buying imports is not itself a loss; households and firms gain goods, variety, and often lower prices from trade.",
+       "The current account records trade in goods and services plus net primary income and transfers. A current-account deficit means the country absorbs more than it produces and borrows from, or sells assets to, foreigners. Equivalently, national saving is below domestic investment. Persistent imbalances reflect demographics, fiscal policy, productivity, and financial conditions, not trade rules alone.",
+       "The nominal exchange rate is the price of one currency in terms of another, while the real exchange rate adjusts for relative price levels and measures competitiveness. A real depreciation makes domestic goods cheaper relative to foreign goods, tending to raise export volumes and reduce import volumes, though contracts and supply chains slow the response.",
+       "Under floating rates, currency values move with trade flows, interest-rate differentials, expected returns, and risk sentiment. Higher domestic interest rates can attract capital and appreciate the currency, tightening financial conditions. Under fixed rates, the central bank must buy or sell reserves and subordinate monetary policy to defending the peg, creating vulnerability to speculative pressure.",
+       "Exchange-rate changes pass through to import and consumer prices, but pass-through is often partial because firms price to market, hedge, and use local distribution. Depreciation helps net exports most when exporters can expand supply and imports have substitutes. If firms depend on imported energy or components, costs rise quickly and the trade balance may initially worsen, the J-curve pattern."
+      ],
+      "example": {
+       "q": "Exports are $3.2 trillion, imports are $3.9 trillion, and GDP is $27 trillion. Find net exports and net exports as a share of GDP. Then suppose the dollar depreciates 10% and, after adjustment, export volume rises 6% while import volume falls 4%, with prices unchanged in dollars for this exercise. Estimate new net exports.",
+       "steps": [
+        "Initial net exports = 3.2 - 3.9 = -$0.7 trillion, a trade deficit of $0.7 trillion.",
+        "As a GDP share, -0.7 / 27 = -0.0259, about -2.6% of GDP.",
+        "New exports = 3.2 x 1.06 = $3.392 trillion; new imports = 3.9 x 0.96 = $3.744 trillion.",
+        "New net exports = 3.392 - 3.744 = -$0.352 trillion, so the deficit narrows by about $0.348 trillion under these simplified volume assumptions."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Exports are $500 billion and imports are $430 billion. What is the trade balance?",
+        "a": "Net exports = 500 - 430 = $70 billion, a trade surplus of $70 billion."
+       },
+       {
+        "q": "The euro appreciates from $1.05 to $1.15 per euro. What happens to the dollar price of a good priced at 100 euros, before any seller price change?",
+        "a": "Initially 100 x 1.05 = $105. After appreciation, 100 x 1.15 = $115. The euro good becomes $10 more expensive in dollars."
+       },
+       {
+        "q": "Why does a current-account deficit not prove that trade policy is unfair or that the country is necessarily worse off?",
+        "a": "A deficit also reflects saving below investment, strong domestic demand, demographics, or attractive investment opportunities financed from abroad. Imports bring consumption and capital goods; welfare depends on what borrowing finances and whether external liabilities remain sustainable."
+       }
+      ],
+      "takeaway": "Trade balances mirror saving-investment gaps, and exchange rates are asset prices: depreciation aids competitiveness over time but raises import costs and inflation first."
+     },
+     {
+      "title": "Final Project: A Macro Diagnosis of the Current U.S. Economy",
+      "intro": "This project asks you to diagnose the current U.S. economy as a professional macroeconomist would: from evidence, not headlines. You will assemble the latest available data on output, employment, inflation, interest rates, fiscal policy, and external balances, then judge where the economy sits relative to potential. Every claim must be dated, sourced, and checked against revisions and definitions. The goal is a balanced briefing that separates facts, interpretation, forecasts, and risks, and states clearly what new evidence would change your conclusion.",
+      "concepts": [
+       "Start with national accounts from the Bureau of Economic Analysis. Use real GDP growth, contributions from consumption, investment, government, and net exports, plus gross domestic income and personal income where relevant. Note the release vintage, because advance estimates are revised. Distinguish quarterly annualized growth from year-over-year change and check whether inventories or trade are distorting the headline.",
+       "Use Bureau of Labor Statistics data for the labor market and prices: payroll employment, unemployment rate, labor-force participation, job openings where available, average hourly earnings, the Consumer Price Index, and the Producer Price Index. Compare levels with changes, examine three- and six-month trends, and remember household and establishment surveys can temporarily diverge.",
+       "Use FRED, maintained by the Federal Reserve Bank of St. Louis, to retrieve consistent time series and document series IDs, units, seasonal adjustment, and download dates. FRED is a portal, not the original source, so cite the underlying agency as well. Plot at least one long window and one recent window to avoid mistaking noise for a turning point.",
+       "Use Congressional Budget Office outlooks for potential GDP, fiscal projections, debt, and demographic assumptions, and compare them with actual outcomes. CBO baselines assume current law and are not predictions of legislation. When citing deficits or debt, state whether figures are federal or general government, fiscal-year or calendar-year, and gross debt or debt held by the public.",
+       "Build the diagnosis around gaps and consistency: output relative to potential, unemployment relative to estimates of its natural rate, inflation relative to the Federal Reserve target, and financial conditions relative to policy rates. Cross-check stories across data: strong spending with weak income, or falling unemployment with weak participation, requires explanation rather than selective quotation."
+      ],
+      "example": {
+       "q": "A student finds that real GDP grew 2.4% at an annual rate in the latest quarter, payrolls rose, unemployment was unchanged, and core inflation eased over three months. Show how to turn these findings into a defensible diagnosis paragraph without overstating certainty.",
+       "steps": [
+        "Date and source each figure: name the BEA GDP release and vintage, the BLS employment and price releases, and the exact reference months, noting that GDP is annualized while inflation may be shown year over year.",
+        "Check composition and revisions: ask whether consumption, investment, government, inventories, or net exports drove GDP, and whether prior quarters were revised enough to change the trend.",
+        "Compare with benchmarks: judge growth against CBO potential growth, unemployment against a range of natural-rate estimates, and inflation against the Federal Reserve's 2% PCE target rather than CPI alone.",
+        "Write a conditional conclusion, for example: evidence is consistent with continued expansion and gradual disinflation, but risks include revisions, energy prices, and tighter financial conditions; specify which next releases could overturn that view."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Your GDP figure comes from FRED. How should you cite it so another student can reproduce it?",
+        "a": "Give the series ID, title, units, seasonal adjustment, frequency, observation period, retrieval date, and original source agency, the Bureau of Economic Analysis. FRED is the retrieval portal; BEA produces the estimate."
+       },
+       {
+        "q": "Headline CPI inflation falls, but core PCE inflation is flat. Why should your diagnosis mention both?",
+        "a": "CPI and PCE differ in scope, weights, and formula, and the Federal Reserve targets PCE inflation. Headline measures include volatile food and energy; core measures help reveal underlying trend. Reporting both prevents cherry-picking the series that fits a preferred story."
+       },
+       {
+        "q": "CBO projects rising federal debt under current law. Why is that not a forecast that debt must rise exactly as shown?",
+        "a": "A CBO baseline is a conditional projection assuming current law, specified economic and demographic paths, and no future legislation. Congress can change taxes or spending, and growth, interest rates, or emergencies can differ, so outcomes will deviate."
+       }
+      ],
+      "takeaway": "A credible macro diagnosis is dated, sourced, revision-aware, and benchmarked against potential; it separates measurement from interpretation and names the evidence that would change the call."
+     }
     ]
    }
   ],
@@ -14918,7 +15604,7 @@
    "project": true
   },
   "mastery_rubric": "Read GDP, unemployment and inflation data, explain how fiscal and monetary policy move the aggregate economy, and diagnose a real economy using official statistics. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-15)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-12-14)"
  },
  "PHYS201": {
   "modules": [
