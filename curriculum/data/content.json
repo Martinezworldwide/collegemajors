@@ -19017,41 +19017,741 @@
    {
     "module_title": "Data and Business Decisions",
     "lessons": [
-     "Why Statistics Drives Business",
-     "Types of Business Data",
-     "Describing Data with Tables and Graphs",
-     "The Normal Distribution in Business",
-     "Sampling and Business Surveys"
+     {
+      "title": "Why Statistics Drives Business",
+      "intro": "Every business decision is made under uncertainty: how much inventory to order, which advertisement to run, what price to charge, and whether a new product will sell. Statistics is the discipline of turning data into better decisions despite that uncertainty. It helps managers describe what has happened, estimate what is likely to happen, and test whether an observed difference is real or just random noise. Used well, statistics replaces gut feeling and cherry-picked anecdotes with evidence, while also showing how much confidence that evidence deserves before money is committed on the strength of the evidence alone.",
+      "concepts": [
+       "Descriptive statistics summarize data already collected, using averages, percentages, charts, and measures of spread. A retailer reporting average daily sales, the share of orders returned, and the range of delivery times is describing the past. Good description is the foundation of analysis, because a decision based on a misunderstood summary will be wrong no matter how sophisticated the later modeling becomes.",
+       "Inferential statistics use a sample to draw conclusions about a larger population, such as estimating all customers' satisfaction from 400 survey responses. Because samples vary by chance, inference always carries uncertainty, usually expressed through a margin of error or confidence interval. Managers who ignore that uncertainty treat estimates as exact facts and are repeatedly surprised when results differ from forecasts.",
+       "Business experiments, such as A/B tests of two web pages, use statistics to separate genuine effects from random fluctuation. Randomly assigning visitors to versions makes the groups comparable, so a large enough difference in conversion rates can be credited to the change itself. Without randomization, differences may simply reflect that different kinds of customers saw each version.",
+       "Forecasting applies statistical models to past patterns to predict demand, revenue, churn, or costs. A forecast is not a promise; it is a range of plausible outcomes with probabilities attached. Planning with ranges lets a firm hold safety stock, set cash reserves, and prepare contingency plans sized to the risk rather than to a single optimistic number.",
+       "Statistics also guards against common traps: small samples that swing wildly, averages distorted by outliers, correlations mistaken for causation, and percentages quoted without their base. A sales increase of 50 percent sounds dramatic, but if it means going from two units to three, it should not drive a hiring plan. Asking for sample sizes, bases, and spread is basic statistical literacy for managers."
+      ],
+      "example": {
+       "q": "An online store randomly shows checkout page A to 4,000 visitors and page B to 4,000 visitors. Page A produces 240 orders and page B produces 312 orders. The store gets 200,000 visitors per month and earns $45 profit per order. Compare the conversion rates and estimate the monthly profit gain from switching to page B.",
+       "steps": [
+        "Conversion rate for A = 240 / 4,000 = 0.06, or 6.0 percent.",
+        "Conversion rate for B = 312 / 4,000 = 0.078, or 7.8 percent.",
+        "The difference is 7.8 - 6.0 = 1.8 percentage points, which is a relative increase of 1.8 / 6.0 = 0.30, or 30 percent.",
+        "Applied to 200,000 monthly visitors, the extra orders would be 200,000 x 0.018 = 3,600 orders per month.",
+        "Extra monthly profit = 3,600 x $45 = $162,000, assuming the test result holds for all visitors."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A factory inspects 600 units and finds 18 defective. What is the defect rate, and how many defectives would be expected in a run of 10,000 units at that rate?",
+        "a": "The defect rate is 18 / 600 = 0.03, or 3 percent. In 10,000 units, the expected number defective is 10,000 x 0.03 = 300 units. This is an expectation, so the actual count will vary somewhat around 300."
+       },
+       {
+        "q": "A manager says sales jumped 50 percent last week, from 2 units to 3 units, and wants to double production. What statistical caution applies?",
+        "a": "The percentage is correct, since (3 - 2) / 2 = 0.50, but the base is tiny. With such small counts, random fluctuation easily produces large percentage swings. The manager should look at a longer period and larger counts before committing to a production increase."
+       },
+       {
+        "q": "Ice cream sales and drowning incidents both rise in summer. Does the correlation show ice cream causes drowning?",
+        "a": "No. Correlation does not establish causation. A third variable, hot weather, increases both ice cream purchases and swimming, which raises drowning risk. Business analysts must look for plausible mechanisms and, where possible, controlled comparisons before treating a correlation as a cause."
+       }
+      ],
+      "takeaway": "Statistics helps businesses describe the past, estimate the future, and test ideas while quantifying uncertainty, so decisions rest on evidence rather than anecdotes or misleading percentages."
+     },
+     {
+      "title": "Types of Business Data",
+      "intro": "Before analyzing business data, you must know what kind of data you have, because the type determines which summaries and methods make sense. Customer names, product categories, satisfaction ratings, prices, and counts of orders are all data, but averaging them all the same way would produce nonsense. Statisticians classify data as qualitative or quantitative, and more finely by measurement scale: nominal, ordinal, interval, and ratio. Recognizing these types prevents elementary errors, such as reporting an average zip code, and guides the choice of charts, averages, and statistical tests that will later be applied to it.",
+      "concepts": [
+       "Qualitative, or categorical, data describe qualities or group membership, such as product category, payment method, region, or customer segment. The natural summaries are counts and percentages in each category, shown in bar charts or tables. Qualitative data can be coded with numbers for storage, but those codes are labels, not quantities, so arithmetic on them is meaningless.",
+       "Quantitative data are numerical measurements or counts, such as revenue, delivery time, number of items per order, or temperature. They can be discrete, taking countable values like 0, 1, 2 orders, or continuous, taking any value in a range like weight or time. Quantitative data support averages, spread measures, and histograms that show the shape of a distribution.",
+       "Nominal data are categories with no natural order, such as payment by cash, card, or mobile wallet; only counting is meaningful. Ordinal data have a meaningful order but unknown gaps, such as satisfaction ratings from very dissatisfied to very satisfied. With ordinal data the median and percentiles are safer than the mean, because the distance between ratings is not guaranteed equal.",
+       "Interval data have equal gaps but no true zero, so ratios are meaningless; calendar year and temperature in Celsius are examples, since 40 degrees is not twice as hot as 20 degrees. Ratio data have equal gaps and a true zero meaning absence, such as revenue, units sold, and time, so statements like twice as much are valid.",
+       "Data also differ by source and structure. Primary data are collected directly for the question at hand, such as a firm's own survey, while secondary data were gathered by others, such as government statistics. Cross-sectional data capture many units at one time, while time-series data follow one unit over time, and confusing the two leads to flawed comparisons."
+      ],
+      "example": {
+       "q": "A cafe surveys 500 customers about their preferred drink: 210 choose coffee, 150 choose tea, 90 choose smoothies, and 50 choose other drinks. Classify the variable, compute each percentage, and state the most common preference.",
+       "steps": [
+        "Preferred drink is qualitative, nominal data: the categories have no natural order, so only counts and percentages are meaningful.",
+        "Coffee: 210 / 500 = 0.42, or 42 percent. Tea: 150 / 500 = 0.30, or 30 percent.",
+        "Smoothies: 90 / 500 = 0.18, or 18 percent. Other: 50 / 500 = 0.10, or 10 percent.",
+        "Check the total: 42 + 30 + 18 + 10 = 100 percent, and 210 + 150 + 90 + 50 = 500 customers.",
+        "The mode, or most common preference, is coffee at 42 percent; an average drink would be meaningless."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Classify each variable: (a) employee department, (b) customer satisfaction rated 1 to 5, (c) monthly revenue in dollars, (d) number of complaints per day.",
+        "a": "(a) Qualitative nominal, since departments are unordered categories. (b) Ordinal, since ratings are ordered but gaps may not be equal. (c) Quantitative ratio, with a true zero and meaningful ratios. (d) Quantitative discrete ratio data, since complaints are countable and zero means none."
+       },
+       {
+        "q": "A database codes regions as North = 1, South = 2, East = 3, West = 4, and a report gives the average region as 2.6. Why is this wrong?",
+        "a": "The codes are arbitrary labels for nominal data, not quantities. A different coding scheme would give a different average for the same customers. The correct summary is the count or percentage of customers in each region, plus the modal region if one is most common."
+       },
+       {
+        "q": "In a survey of 250 shoppers, 65 paid by cash. What percentage paid by cash, and what type of data is payment method?",
+        "a": "The percentage is 65 / 250 = 0.26, or 26 percent. Payment method is qualitative nominal data, because cash, card, and other methods are unordered categories; percentages and the most common method are the appropriate summaries."
+       }
+      ],
+      "takeaway": "Classifying data as nominal, ordinal, interval, or ratio, and as qualitative or quantitative, determines which summaries are meaningful and prevents nonsense statistics like averaging category codes."
+     },
+     {
+      "title": "Describing Data with Tables and Graphs",
+      "intro": "Raw lists of numbers rarely persuade anyone or reveal patterns. Tables and graphs organize data so that shape, center, spread, and unusual values become visible at a glance. A frequency distribution groups values into classes, a histogram shows the shape of quantitative data, and a bar chart compares categories. Choosing the right display, labeling it honestly, and reading it critically are core business skills, because executives often see the chart long before they see the underlying numbers, and a misleading chart can drive a costly decision for the whole organization.",
+      "concepts": [
+       "A frequency distribution lists classes or categories with the count of observations in each, often alongside relative frequencies, which are proportions or percentages. Relative frequencies make groups of different sizes comparable: 30 returns out of 300 orders and 30 returns out of 3,000 orders are very different performance levels, even though the raw counts are identical.",
+       "Cumulative frequency adds counts up to each class, answering questions like how many deliveries took three days or less. Cumulative relative frequency does the same in percentages and underlies percentile statements. A manager promising that 90 percent of orders ship within two days is making a cumulative-frequency claim that the table should be able to verify directly.",
+       "Histograms display quantitative data with adjacent bars over class intervals; bar height shows frequency, and the overall shape reveals symmetry, skewness, gaps, and outliers. A right-skewed histogram, with a long tail of large values, is common for incomes and order sizes, and warns that the mean will exceed the median and may misrepresent a typical case.",
+       "Bar charts compare categories with separated bars, while pie charts show parts of a whole but become hard to read beyond a few slices. Line charts suit time-series data, showing trend and seasonality. Matching the chart to the data type matters: connecting unrelated categories with a line implies a continuity that does not exist and can mislead readers.",
+       "Honest graphing requires labeled axes, a stated source and sample size, consistent scales, and usually a vertical axis starting at zero for bar charts. Truncating the axis exaggerates small differences, and stretching or compressing scales can make a trend look dramatic or flat. Critical readers check the axes and base sizes before accepting the visual impression a chart creates."
+      ],
+      "example": {
+       "q": "A warehouse records delivery times for 200 orders: 1 day for 40 orders, 2 days for 80 orders, 3 days for 50 orders, and 4 or more days for 30 orders. Build the relative and cumulative relative frequencies, and find the percentage delivered within 2 days.",
+       "steps": [
+        "Relative frequencies: 40/200 = 20 percent for 1 day, 80/200 = 40 percent for 2 days, 50/200 = 25 percent for 3 days, and 30/200 = 15 percent for 4 or more days.",
+        "Check the total: 20 + 40 + 25 + 15 = 100 percent.",
+        "Cumulative counts: 40 by day 1, 40 + 80 = 120 by day 2, 120 + 50 = 170 by day 3, and 170 + 30 = 200 overall.",
+        "Cumulative percentages: 20 percent, 120/200 = 60 percent, 170/200 = 85 percent, and 100 percent.",
+        "So 60 percent of orders were delivered within 2 days, while 40 percent took 3 days or longer."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Of 400 support tickets, 100 are billing, 160 are technical, 80 are account, and 60 are other. Give each relative frequency and identify the largest category.",
+        "a": "Billing: 100/400 = 25 percent. Technical: 160/400 = 40 percent. Account: 80/400 = 20 percent. Other: 60/400 = 15 percent. The percentages sum to 100, and technical issues are the largest category at 40 percent."
+       },
+       {
+        "q": "A bar chart of quarterly profit starts its vertical axis at $90,000, with bars reaching $95,000 and $100,000, making the second bar look twice as tall. What is wrong?",
+        "a": "The truncated axis exaggerates the difference. Profit rose by $5,000 on a base of $95,000, about 5.3 percent, since 5,000 / 95,000 is approximately 0.053. Starting the axis at zero would show two bars of nearly equal height, which is the honest visual impression."
+       },
+       {
+        "q": "Order values for a store form a histogram with most orders between $10 and $60 and a long tail stretching to $900. Describe the shape and say whether the mean or median better represents a typical order.",
+        "a": "The distribution is right-skewed: a cluster of small orders with a long tail of large ones. The few very large orders pull the mean upward, so the median, the middle order value, better represents a typical order. Reporting both, with the range, gives the fullest picture."
+       }
+      ],
+      "takeaway": "Frequency tables, cumulative percentages, histograms, and bar charts reveal shape and patterns in business data, but only honest scales, labels, and chart choices make those patterns trustworthy."
+     },
+     {
+      "title": "The Normal Distribution in Business",
+      "intro": "Many business quantities, from package weights and call lengths to measurement errors and daily demand around its average, cluster near a central value with fewer observations farther away. The normal distribution, the familiar bell-shaped curve, models this pattern with just two numbers: the mean, which locates the center, and the standard deviation, which measures spread. Because its probabilities are well tabulated, the normal model lets managers estimate how often values will exceed a limit, set quality tolerances, and judge whether an outcome is routine or genuinely unusual and worth investigating further.",
+      "concepts": [
+       "A normal distribution is symmetric and bell-shaped, fully described by its mean and standard deviation. The mean, median, and mode coincide at the center. A larger standard deviation makes the curve wider and flatter, meaning more variability; a smaller one makes it narrow and tall, meaning values are tightly concentrated. Total area under the curve equals one, representing 100 percent of outcomes.",
+       "The empirical rule gives quick probabilities for normal data: about 68 percent of values lie within one standard deviation of the mean, about 95 percent within two, and about 99.7 percent within three. A filling machine averaging 500 grams with a standard deviation of 5 grams should produce roughly 95 percent of packages between 490 and 510 grams if weights are approximately normal.",
+       "A z-score standardizes any value by expressing its distance from the mean in standard deviations: z equals the value minus the mean, divided by the standard deviation. Z-scores let managers compare performance across different scales, such as which salesperson is more exceptional relative to their own region's average and variability, and they connect any normal problem to one standard table.",
+       "Areas under the normal curve give probabilities of ranges. Values beyond two standard deviations from the mean occur only about 5 percent of the time in total, roughly 2.5 percent in each tail. Quality control exploits this: a process producing many points beyond two or three standard deviations is signaling that something has changed, not merely bad luck.",
+       "The normal model is an approximation, not a law of nature. It suits quantities built from many small influences, but fits poorly for heavily skewed data like incomes or for values bounded at zero with many zeros. Checking a histogram for rough bell shape before applying normal probabilities prevents confident but wrong conclusions, especially in the far tails where decisions about rare events live."
+      ],
+      "example": {
+       "q": "A bottling line fills bottles with a mean of 500 milliliters and a standard deviation of 5 milliliters, approximately normally distributed. What percentage of bottles contain between 490 and 510 milliliters? What percentage contain more than 515 milliliters? A bottle with 512 milliliters has what z-score?",
+       "steps": [
+        "The range 490 to 510 is the mean plus or minus 10 milliliters, and 10 / 5 = 2 standard deviations.",
+        "By the empirical rule, about 95 percent of bottles fall within two standard deviations, so about 95 percent contain between 490 and 510 milliliters.",
+        "515 milliliters is 15 above the mean, and 15 / 5 = 3 standard deviations above it.",
+        "About 99.7 percent lie within three standard deviations, leaving about 0.3 percent outside, half in each tail, so roughly 0.15 percent exceed 515 milliliters.",
+        "The z-score for 512 milliliters is (512 - 500) / 5 = 12 / 5 = 2.4, meaning it is 2.4 standard deviations above the mean."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Customer wait times average 10 minutes with a standard deviation of 2 minutes, approximately normal. What percentage of customers wait between 8 and 12 minutes, and what percentage wait more than 14 minutes?",
+        "a": "8 to 12 minutes is the mean plus or minus one standard deviation, so about 68 percent wait in that range. 14 minutes is two standard deviations above the mean; about 95 percent lie within two standard deviations, leaving about 5 percent outside, half above, so roughly 2.5 percent wait more than 14 minutes."
+       },
+       {
+        "q": "Two branches report sales: Branch A averages $80,000 with a standard deviation of $10,000 and sold $100,000 this month; Branch B averages $50,000 with a standard deviation of $5,000 and sold $62,500. Which performance is more unusual?",
+        "a": "Branch A's z-score is (100,000 - 80,000) / 10,000 = 2.0. Branch B's z-score is (62,500 - 50,000) / 5,000 = 2.5. Relative to its own typical variability, Branch B's month is more unusual, even though Branch A sold more dollars."
+       },
+       {
+        "q": "A package weight has mean 50 kilograms and standard deviation 4 kilograms. A package weighs 42 kilograms. Find its z-score and interpret it.",
+        "a": "The z-score is (42 - 50) / 4 = -8 / 4 = -2.0. The package is two standard deviations below the mean. Under a normal model only about 2.5 percent of packages would be this light or lighter, so it is unusual and may be worth checking."
+       }
+      ],
+      "takeaway": "The normal distribution, summarized by its mean and standard deviation, turns business variability into probabilities through the empirical rule and z-scores, provided the data are roughly bell-shaped."
+     },
+     {
+      "title": "Sampling and Business Surveys",
+      "intro": "Businesses rarely can measure every customer, product, or transaction, so they sample: measure a subset and infer the whole. A well-drawn sample of a few hundred people can estimate the views of millions within a few percentage points, while a huge but biased sample can be confidently wrong. Sampling design, question wording, and response rates determine whether survey results deserve trust. This lesson covers the main sampling methods, the margin of error, and the biases that most often distort business surveys in practice, sometimes badly enough to reverse a decision.",
+      "concepts": [
+       "The population is the full group of interest, such as all subscribers, while the sample is the subset actually measured. A parameter describes the population, like the true average revenue per customer; a statistic describes the sample and estimates the parameter. Keeping the target population clearly defined is the first step, because results only generalize to the group the sample was drawn from.",
+       "In a simple random sample, every member of the population has an equal chance of selection, which protects against systematic bias and allows margins of error to be computed. Stratified sampling divides the population into groups, such as regions or customer tiers, and samples within each, guaranteeing representation. Cluster sampling selects whole groups, like stores, to reduce cost when a full list is unavailable.",
+       "Convenience samples, such as surveying whoever visits a website or answers a social media poll, are cheap but biased toward people with strong opinions and easy access. Nonresponse bias arises when those who refuse differ from those who answer, and even random invitations cannot fix a low response rate. Large biased samples merely estimate the wrong quantity very precisely.",
+       "The margin of error shrinks with the square root of sample size: quadrupling the sample only halves the error. For a percentage near 50, a rough 95 percent margin of error is 1 divided by the square root of n. Thus 400 respondents give about plus or minus 5 percentage points, while 1,600 give about plus or minus 2.5 points, illustrating diminishing returns.",
+       "Question design can bias results as surely as sampling can. Leading wording, double-barreled questions asking two things at once, unbalanced answer scales, and question order effects all push respondents toward particular answers. Piloting a survey on a small group, keeping wording neutral, and offering balanced options are inexpensive safeguards that protect the value of the entire data-collection effort."
+      ],
+      "example": {
+       "q": "A streaming service surveys a simple random sample of 400 subscribers and finds 58 percent are satisfied. Estimate the margin of error, give an approximate 95 percent confidence interval for the true satisfaction rate, and say how many respondents would halve the margin of error.",
+       "steps": [
+        "A rough 95 percent margin of error for a percentage is 1 / sqrt(n), expressed as a proportion.",
+        "With n = 400, sqrt(400) = 20, so the margin of error is 1 / 20 = 0.05, or 5 percentage points.",
+        "The approximate confidence interval is 58 - 5 = 53 percent to 58 + 5 = 63 percent.",
+        "Interpretation: the true satisfaction rate among all subscribers is plausibly between about 53 and 63 percent, so a majority satisfied is supported but the exact level is uncertain.",
+        "Halving the margin of error requires quadrupling the sample: 400 x 4 = 1,600 respondents, giving about 1 / 40 = 2.5 percentage points."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A retailer wants a stratified sample of 500 customers from a base that is 60 percent online shoppers and 40 percent in-store shoppers. How many should be sampled from each group for proportional allocation?",
+        "a": "Online: 500 x 0.60 = 300 customers. In-store: 500 x 0.40 = 200 customers. Proportional allocation mirrors the population mix, ensuring both channels are represented in the same shares as in the customer base."
+       },
+       {
+        "q": "A poll of 100 customers finds 52 percent support a price change. Using the rough margin of error, can the firm conclude a majority of all customers support it?",
+        "a": "The margin of error is about 1 / sqrt(100) = 1 / 10 = 10 percentage points. The interval runs from about 42 to 62 percent, which includes values below 50 percent. The firm cannot confidently conclude a majority supports the change; a larger sample is needed."
+       },
+       {
+        "q": "A company emails a satisfaction survey and only unhappy customers bother to reply, yielding 20 percent satisfaction. Name the bias and suggest a remedy.",
+        "a": "This is nonresponse or voluntary response bias: respondents differ systematically from the customer base. Remedies include randomly selecting customers to invite, following up with nonrespondents, offering a small incentive to all invitees, and comparing respondent characteristics with the known customer base to gauge the distortion."
+       }
+      ],
+      "takeaway": "Representative sampling, adequate size, and neutral questions make surveys trustworthy; margins of error shrink only with the square root of sample size, and no size fixes a biased sample."
+     }
     ]
    },
    {
     "module_title": "Estimation and Testing",
     "lessons": [
-     "Confidence Intervals for Means and Proportions",
-     "Hypothesis Tests for Business Claims",
-     "Comparing Two Groups: A/B Testing",
-     "Chi-Square and Categorical Data",
-     "Avoiding Common Statistical Traps"
+     {
+      "title": "Confidence Intervals for Means and Proportions",
+      "intro": "A sample gives one number, but a manager rarely needs that number alone. A survey might estimate average customer spending or the share of buyers who will renew, yet another sample would produce a somewhat different result. A confidence interval turns a point estimate into a plausible range for the true population value, while making the uncertainty explicit. Wider intervals are more likely to capture the truth but are less precise, and narrower intervals require more data. Learning to build and interpret these intervals prevents overconfident decisions based on small samples.",
+      "concepts": [
+       "A confidence interval has the form estimate plus or minus margin of error. The margin combines a critical value, chosen from the confidence level, with the standard error, which measures how much sample estimates typically vary. For a 95 percent interval the normal critical value is about 1.96, often rounded to 2 in quick business calculations.",
+       "For a population mean, the standard error is the sample standard deviation divided by the square root of the sample size, written s over square root of n. Quadrupling the sample size only halves the standard error, which explains why precision becomes increasingly expensive. When s is estimated from a small sample, a t critical value replaces the normal value.",
+       "For a population proportion, the estimate is p-hat, the sample share, and its standard error is the square root of p-hat times one minus p-hat, divided by n. This normal approximation works well when both successes and failures are reasonably numerous, commonly at least ten of each, so the sampling distribution is not badly skewed.",
+       "The correct interpretation is about the method, not this one interval. If the same procedure were repeated on many samples, about 95 percent of the resulting 95 percent intervals would contain the true population value. The true value is fixed; it is either inside a particular interval or outside it, with no 95 percent probability attached.",
+       "Sample size can be planned before collecting data by choosing a target margin of error. For proportions, the most conservative planning value is p equals 0.5, because that maximizes p times one minus p. Managers should weigh the cost of extra responses against the value of a narrower interval for the decision at hand."
+      ],
+      "example": {
+       "q": "A retailer samples 100 receipts. Mean spending is $82 with a sample standard deviation of $15. Build a 95 percent confidence interval for mean spending per receipt.",
+       "steps": [
+        "Standard error = s / square root of n = 15 / square root of 100 = 15 / 10 = $1.50.",
+        "For 95 percent confidence, the critical value is about 1.96.",
+        "Margin of error = 1.96 x $1.50 = $2.94.",
+        "Interval = $82 plus or minus $2.94, giving $79.06 to $84.94.",
+        "Interpretation: the data are consistent with true mean spending roughly between $79 and $85 per receipt."
+       ]
+      },
+      "practice": [
+       {
+        "q": "In a survey of 400 customers, 180 say they will renew. Build a 95 percent confidence interval for the renewal proportion.",
+        "a": "p-hat = 180/400 = 0.45. Standard error = square root of (0.45 x 0.55 / 400) = square root of 0.00061875 = about 0.0249. Margin = 1.96 x 0.0249 = about 0.0488, or 4.9 percentage points. The interval is 0.45 plus or minus 0.049, roughly 40.1 percent to 49.9 percent."
+       },
+       {
+        "q": "How large a sample is needed to estimate a proportion within 3 percentage points at 95 percent confidence, using the conservative p = 0.5?",
+        "a": "n = (1.96 squared x 0.5 x 0.5) / 0.03 squared = (3.8416 x 0.25) / 0.0009 = 0.9604 / 0.0009 = about 1,067.1. Round up to 1,068 respondents, because rounding down would leave the margin slightly above target."
+       },
+       {
+        "q": "A standard error is 2 units. Compare the margins of error for 95 percent and 99 percent intervals.",
+        "a": "At 95 percent the margin is 1.96 x 2 = 3.92 units. At 99 percent the critical value is about 2.576, so the margin is 2.576 x 2 = 5.152 units. Greater confidence demands a wider interval unless the sample size increases."
+       }
+      ],
+      "takeaway": "A confidence interval is an estimate plus or minus a margin of error driven by the standard error; it quantifies sampling uncertainty instead of pretending a sample value is exact."
+     },
+     {
+      "title": "Hypothesis Tests for Business Claims",
+      "intro": "Businesses constantly make claims: a new process cuts defects, average delivery takes thirty minutes, or a campaign lifts conversion. Hypothesis testing provides a disciplined way to ask whether sample evidence is strong enough to doubt a stated claim, or whether the observed difference could plausibly be ordinary sampling variation. The method does not prove a claim true or false with certainty. Instead, it controls the risk of false alarms while measuring how surprising the data would be if the original claim were correct. That discipline protects firms from both chasing noise and ignoring genuine change.",
+      "concepts": [
+       "Every test starts with a null hypothesis, the claim or status quo being challenged, and an alternative hypothesis describing the effect of interest. The alternative may be two-sided, meaning any difference matters, or one-sided, meaning only an increase or only a decrease matters. The direction must be chosen before examining the data, not afterward.",
+       "A test statistic measures how many standard errors the sample result lies from the null value. For a mean it is roughly the sample mean minus the null mean, divided by the standard error. Larger absolute values are harder to explain by chance alone and therefore provide stronger evidence against the null hypothesis.",
+       "The p-value is the probability, assuming the null hypothesis is true, of obtaining a result at least as extreme as the one observed. A small p-value means the data would be surprising under the null. It is not the probability that the null hypothesis is true, a common and consequential misreading.",
+       "The significance level, alpha, is the false-alarm rate chosen in advance, often 5 percent. If the p-value is below alpha, reject the null hypothesis; otherwise, fail to reject it. Failing to reject is not proof the null is true, because a small or noisy sample may simply lack power to detect a real effect.",
+       "Two errors are possible. A Type I error rejects a true null hypothesis, like stopping a good production line. A Type II error misses a real effect, like shipping a defective process. Lowering alpha reduces Type I errors but raises Type II errors unless sample size increases, so managers should weigh which mistake costs more."
+      ],
+      "example": {
+       "q": "A courier claims mean delivery time is 30 minutes. A sample of 64 deliveries averages 32 minutes with a standard deviation of 8 minutes. Test at the 5 percent level whether the mean differs from 30.",
+       "steps": [
+        "Null hypothesis: mean = 30 minutes. Alternative: mean is not equal to 30 minutes.",
+        "Standard error = 8 / square root of 64 = 8 / 8 = 1 minute.",
+        "Test statistic z = (32 - 30) / 1 = 2.00.",
+        "A two-sided z of 2.00 gives a p-value of about 0.0455, since about 2.28 percent lies in each tail beyond 2.00.",
+        "Because 0.0455 is below 0.05, reject the null hypothesis: the sample provides evidence that mean delivery time differs from 30 minutes, and it appears longer."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A test returns a p-value of 0.03. What is the decision at alpha = 0.05, and at alpha = 0.01?",
+        "a": "At alpha = 0.05, 0.03 is below 0.05, so reject the null hypothesis. At alpha = 0.01, 0.03 is above 0.01, so fail to reject. The same evidence can justify action under one risk tolerance but not under a stricter one."
+       },
+       {
+        "q": "A supplier claims a 10 percent defect rate. In a sample of 400 parts, 52 are defective. Test whether the defect rate exceeds 10 percent at the 5 percent level.",
+        "a": "p-hat = 52/400 = 0.13. Using the null proportion, standard error = square root of (0.10 x 0.90 / 400) = square root of 0.000225 = 0.015. z = (0.13 - 0.10) / 0.015 = 2.00. The one-sided p-value is about 0.0228, below 0.05, so reject the claim; evidence suggests the defect rate is above 10 percent."
+       },
+       {
+        "q": "A quality manager worries most about shipping defective products to customers. Which error should she prioritize avoiding, and how?",
+        "a": "Shipping defects after concluding the process is fine is a Type II error: failing to reject a false null hypothesis that quality is acceptable. She can reduce it with a larger sample, better measurement, or a higher alpha, accepting more false alarms in exchange for catching real problems."
+       }
+      ],
+      "takeaway": "Hypothesis testing compares data with a null claim through a test statistic and p-value, balancing false alarms against missed effects rather than delivering certainty."
+     },
+     {
+      "title": "Comparing Two Groups: A/B Testing",
+      "intro": "A/B testing is how digital businesses learn whether a new headline, price display, or checkout flow actually improves results. Visitors are randomly assigned to version A or version B, and outcomes such as conversion or revenue per visitor are compared. Random assignment is the key ingredient: it makes the groups similar on average, so a difference in outcomes can be credited to the change rather than to who happened to see it. Done carelessly, however, A/B tests produce confident-sounding conclusions from noise, novelty effects, or biased samples. The goal is a decision the firm can trust when the change is rolled out to everyone.",
+      "concepts": [
+       "Random assignment balances both measured and unmeasured differences between groups in expectation. Without it, a comparison is observational: customers who choose a new feature may already be more engaged, so their higher spending does not prove the feature caused anything. Randomization is what turns a comparison into evidence about cause and effect.",
+       "For conversion rates, compare two proportions using the difference in sample proportions divided by its standard error. Under the null hypothesis of no difference, a pooled proportion combines both groups to estimate that standard error. The resulting z statistic and p-value follow the same logic as any other hypothesis test.",
+       "For revenue or time spent, compare two means using the difference in sample means divided by the square root of the sum of each group's variance over its sample size. Revenue data are often skewed by a few large orders, so large samples or transformations may be needed before normal approximations behave well.",
+       "Statistical significance is not the same as business significance. A tiny lift can be significant with enormous traffic yet worth less than the cost of maintaining the change, while a large estimated lift from a small test may be too uncertain to act on. Always report the effect size with a confidence interval, not just a p-value.",
+       "Tests need a sample size and stopping rule fixed in advance. Checking results repeatedly and stopping the moment p dips below 0.05 inflates false positives well above 5 percent. Preplanning the duration, primary metric, and minimum effect worth detecting protects the test from peeking, cherry-picking, and post hoc storytelling."
+      ],
+      "example": {
+       "q": "Version A converts 120 of 1,000 visitors and version B converts 150 of 1,000 visitors. Test whether the conversion rates differ at the 5 percent level.",
+       "steps": [
+        "Sample proportions: A = 120/1,000 = 0.12 and B = 150/1,000 = 0.15, a difference of 0.03, or 3 percentage points.",
+        "Pooled proportion = (120 + 150) / (1,000 + 1,000) = 270 / 2,000 = 0.135.",
+        "Standard error of the difference = square root of [0.135 x 0.865 x (1/1,000 + 1/1,000)] = square root of 0.00023355 = about 0.01528.",
+        "z = 0.03 / 0.01528 = about 1.96, giving a two-sided p-value of about 0.050.",
+        "The result sits right at the 5 percent boundary: suggestive evidence that B converts better, but fragile enough that more data would be wise before a costly rollout."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Group A spends a mean of $50 (standard deviation $20, n = 100) and group B a mean of $56 (standard deviation $20, n = 100). Test the difference at the 5 percent level.",
+        "a": "Standard error = square root of (20 squared/100 + 20 squared/100) = square root of (4 + 4) = square root of 8 = about 2.83. z = (56 - 50) / 2.83 = 6 / 2.83 = about 2.12. The two-sided p-value is about 0.034, below 0.05, so reject the null of no difference; B appears to spend more."
+       },
+       {
+        "q": "Conversion rises from 2.0 percent to 2.2 percent. Express the change in percentage points and as a relative lift.",
+        "a": "The absolute change is 2.2 - 2.0 = 0.2 percentage points. The relative lift is 0.2 / 2.0 = 0.10, or 10 percent. Reporting only the 10 percent figure can mislead, because the underlying gain is two extra conversions per 1,000 visitors."
+       },
+       {
+        "q": "Why is stopping a test as soon as p first falls below 0.05 a problem?",
+        "a": "Each peek is another chance for random noise to cross the threshold, so the true false-positive rate climbs well above the nominal 5 percent. Fixing the sample size or duration in advance, or using sequential methods designed for peeking, keeps the error rate honest."
+       }
+      ],
+      "takeaway": "A/B testing works because random assignment isolates cause and effect, but valid conclusions require preplanned sample sizes, effect sizes with intervals, and resistance to peeking."
+     },
+     {
+      "title": "Chi-Square and Categorical Data",
+      "intro": "Much business data is categorical rather than numeric: which product a customer chose, which channel produced a lead, whether an order was returned. Chi-square tests handle such counts by comparing what was observed with what a hypothesis predicts. If observed counts depart far enough from expected counts, relative to sampling noise, the hypothesis becomes doubtful. These tests power questions about market share matching a forecast, preferences differing by segment, or satisfaction depending on the service channel a customer used. Because counts are everywhere in operations and marketing, this one family of tests answers a surprisingly wide range of practical questions.",
+      "concepts": [
+       "The chi-square statistic sums, over all cells, the squared difference between observed and expected counts divided by the expected count. Squaring makes positive and negative gaps count equally, and dividing by the expected count scales gaps relative to cell size. Large values mean observed counts are far from what the hypothesis predicts.",
+       "A goodness-of-fit test asks whether one categorical variable follows a claimed distribution, such as equal market shares or a forecast mix. Expected counts come from multiplying the total sample size by each claimed proportion. Degrees of freedom equal the number of categories minus one, reduced further if parameters were estimated from the data.",
+       "A test of independence uses a contingency table cross-classifying two variables, such as region and preferred product. Under independence, the expected count in a cell is its row total times its column total, divided by the grand total. Degrees of freedom equal rows minus one, times columns minus one.",
+       "The test relies on expected counts being large enough, commonly at least five in each cell, for the chi-square approximation to hold. Sparse cells can be combined into broader categories when that makes business sense. The data must also be counts from independent observations, not percentages, averages, or repeated responses from the same people.",
+       "A significant chi-square result says an association or misfit exists, but not which cells drive it or how strong it is. Analysts should inspect each cell's contribution and compare observed with expected counts, and report proportions alongside the test so managers can judge practical importance, not merely statistical detectability."
+      ],
+      "example": {
+       "q": "A snack maker claims three flavors are equally popular. In a sample of 300 buyers, 110 chose flavor one, 90 chose flavor two, and 100 chose flavor three. Test the claim at the 5 percent level.",
+       "steps": [
+        "Under equal popularity, the expected count for each flavor is 300 / 3 = 100.",
+        "Chi-square = (110 - 100) squared/100 + (90 - 100) squared/100 + (100 - 100) squared/100.",
+        "This equals 100/100 + 100/100 + 0/100 = 1 + 1 + 0 = 2.00.",
+        "Degrees of freedom = 3 - 1 = 2, and the 5 percent critical value for 2 degrees of freedom is 5.991.",
+        "Because 2.00 is below 5.991 (p-value about 0.37), fail to reject the claim: the sample is consistent with equal popularity."
+       ]
+      },
+      "practice": [
+       {
+        "q": "In a contingency table, a row total is 200, a column total is 150, and the grand total is 600. What is the expected count for that cell under independence?",
+        "a": "Expected count = row total x column total / grand total = 200 x 150 / 600 = 30,000 / 600 = 50. If the observed count were 60, that cell would contribute (60 - 50) squared / 50 = 100 / 50 = 2.00 to the chi-square statistic."
+       },
+       {
+        "q": "A table cross-classifies 3 age groups by 4 product preferences. How many degrees of freedom does the independence test have?",
+        "a": "Degrees of freedom = (rows - 1) x (columns - 1) = (3 - 1) x (4 - 1) = 2 x 3 = 6. The chi-square statistic is compared with the chi-square distribution on 6 degrees of freedom."
+       },
+       {
+        "q": "Why should chi-square tests use counts rather than percentages?",
+        "a": "The statistic measures evidence, and evidence depends on sample size. A 60-40 split among 10 people is weak evidence, while the same split among 10,000 people is overwhelming. Percentages discard the sample size, so the same percentages would wrongly produce the same statistic regardless of how much data stands behind them."
+       }
+      ],
+      "takeaway": "Chi-square tests compare observed counts with expected counts under a claim or under independence, flagging categorical patterns too large to attribute comfortably to chance."
+     },
+     {
+      "title": "Avoiding Common Statistical Traps",
+      "intro": "Statistics misleads most often not through broken arithmetic but through broken reasoning about how data were collected and compared. Averages hide distributions, correlations invite causal stories, and selective reporting turns noise into apparent discoveries. Managers who know the standard traps can interrogate a dashboard or a vendor's claim before money follows it. The defenses are mostly habits: ask who is missing from the data, what the comparison group is, how many things were tested, and whether the effect is large enough to matter. Those few questions catch most misleading claims before they become expensive decisions.",
+      "concepts": [
+       "Correlation is not causation. Ice cream sales and drowning deaths rise together because summer drives both, a lurking variable. In business, engaged customers both use a feature and spend more, so feature use correlates with spending without causing it. Randomized experiments, or careful controls, are needed before claiming a lever actually works.",
+       "Selection and survivorship bias distort samples when who or what gets counted depends on the outcome. Studying only successful startups overstates how well their habits work, because failed firms with the same habits are missing. Surveying only customers who stayed similarly hides why others left, flattering satisfaction scores.",
+       "Testing many things guarantees false discoveries. At a 5 percent significance level, each test of a true null hypothesis has a 5 percent false-alarm chance, so scanning dozens of segments, metrics, or weeks will surface apparent winners by luck. Predefining the primary metric and adjusting for multiple comparisons keeps exploration honest.",
+       "Regression to the mean makes extreme results naturally move toward average on remeasurement. A salesperson's worst month is often followed by improvement with no intervention, and a star performer's best month by a dip. Crediting a coaching program or blaming complacency for these predictable swings wastes resources and morale.",
+       "Averages and percentages can both conceal. A mean salary is pulled up by a few executives while the median better describes a typical employee. A claim of 50 percent growth may mean sales rose from 2 units to 3. Always ask for the base, the distribution, and the absolute numbers behind any summary figure."
+      ],
+      "example": {
+       "q": "An analyst tests 20 unrelated marketing segments, each at the 5 percent significance level, and none has any real effect. What is the probability at least one segment appears significant by chance?",
+       "steps": [
+        "For each segment, the probability of no false alarm is 1 - 0.05 = 0.95.",
+        "Assuming the tests are independent, the probability that none of the 20 is a false alarm is 0.95 to the power 20.",
+        "0.95 to the power 20 is about 0.3585.",
+        "Probability of at least one false alarm = 1 - 0.3585 = 0.6415.",
+        "So there is roughly a 64 percent chance of at least one spurious winner, which is why unadjusted segment scanning manufactures discoveries."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A store's three pilot locations all beat their sales targets, so headquarters rolls the format out nationally. Name two traps to check first.",
+        "a": "Selection bias: pilot sites may have been chosen in strong markets or run by the best managers, so they do not represent typical locations. Small-sample noise and regression to the mean: three sites can beat targets by luck, and their results will likely drift toward average at scale. A randomized or matched rollout would give cleaner evidence."
+       },
+       {
+        "q": "Employees who take a voluntary training course get promoted faster. Why does this not prove the course causes promotions?",
+        "a": "Self-selection is a lurking variable: motivated, ambitious employees both volunteer for training and earn promotions, so motivation could explain the association. Without random assignment or strong controls for prior performance and ambition, the causal claim is unsupported even if the correlation is real."
+       },
+       {
+        "q": "A report says defects fell 50 percent after a process change, from 2 per month to 1 per month. What is the concern?",
+        "a": "The percentage hides a tiny base. A change from 2 to 1 is well within ordinary month-to-month variation for rare events, so it may be pure noise. Decisions need absolute counts, a longer observation window, and a significance check before celebrating a halving that amounts to one defect."
+       }
+      ],
+      "takeaway": "Most statistical traps involve biased samples, lurking variables, multiple testing, regression to the mean, and summaries that hide bases and distributions; asking how data were gathered defeats them."
+     }
     ]
    },
    {
     "module_title": "Relationships and Forecasting",
     "lessons": [
-     "Correlation in Business Contexts",
-     "Simple Linear Regression",
-     "Multiple Regression Basics",
-     "Time Series and Forecasting",
-     "Index Numbers and Seasonal Adjustment"
+     {
+      "title": "Correlation in Business Contexts",
+      "intro": "Managers constantly ask whether two business variables move together: does advertising lift sales, do higher prices reduce units sold, and are satisfied employees more productive? Correlation summarizes the direction and strength of a linear relationship between two quantitative variables in a single number between -1 and +1. It is a powerful screening tool for finding promising relationships in sales, marketing, operations, and human-resources data. Used carelessly, however, it can mislead, because a strong correlation does not prove that one variable causes the other, and a weak correlation can hide a curved relationship.",
+      "concepts": [
+       "The Pearson correlation coefficient, denoted r, measures linear association. Values near +1 indicate a strong positive relationship, values near -1 a strong negative relationship, and values near 0 little linear relationship. The sign gives direction, while the distance from zero gives strength. As a rough guide, absolute values above 0.7 are strong, 0.4 to 0.7 moderate, and below 0.4 weak.",
+       "Correlation is unit-free, which makes it easy to compare relationships measured on different scales. Whether advertising is recorded in dollars or thousands of dollars, and sales in units or revenue, r is unchanged by such rescaling. This convenience is why r is reported so often, but it also means r alone says nothing about how many extra sales one extra advertising dollar buys.",
+       "Squaring r gives the coefficient of determination, r-squared, the share of variation in one variable linearly associated with variation in the other. If r equals 0.80, then r-squared equals 0.64, meaning about 64 percent of the variation is shared in a linear sense. The remaining 36 percent reflects other factors and random noise.",
+       "Correlation does not imply causation. Ice-cream sales and drowning incidents rise together because hot weather drives both, not because ice cream causes drowning. In business, a third factor such as seasonality, income, store location, or a competitor's exit can create a correlation. Causal claims need a plausible mechanism, controls for confounders, or ideally a controlled experiment.",
+       "Always inspect a scatterplot before trusting r. Outliers can inflate or destroy a correlation, a curved U-shaped pattern can produce r near zero despite a clear relationship, and restricting the range of data, for example studying only high-performing stores, can weaken an association that is strong across the full range. The plot reveals what the single number hides."
+      ],
+      "example": {
+       "q": "Five stores report weekly advertising spend x and sales y, both in thousands of dollars: (2, 20), (4, 30), (6, 35), (8, 45), (10, 50). Compute the correlation between advertising and sales and interpret it.",
+       "steps": [
+        "Find the means: x-bar = (2+4+6+8+10)/5 = 30/5 = 6, and y-bar = (20+30+35+45+50)/5 = 180/5 = 36.",
+        "Sum the cross-products of deviations: (-4)(-16) + (-2)(-6) + (0)(-1) + (2)(9) + (4)(14) = 64 + 12 + 0 + 18 + 56 = 150.",
+        "Sum squared deviations: for x, 16+4+0+4+16 = 40; for y, 256+36+1+81+196 = 570.",
+        "Compute r = 150 / sqrt(40 x 570) = 150 / sqrt(22,800) = 150 / 151.0, which is approximately 0.99.",
+        "Interpretation: there is a very strong positive linear relationship; stores that spend more on advertising tend to sell much more, with r-squared about 0.99, or roughly 99 percent shared variation. This still does not by itself prove advertising caused the sales."
+       ]
+      },
+      "practice": [
+       {
+        "q": "The correlation between a product's price and weekly units sold is r = -0.82. Interpret the sign, strength, and r-squared.",
+        "a": "The negative sign means higher prices are associated with fewer units sold. An absolute value of 0.82 is a strong linear relationship. r-squared = (-0.82)^2 = 0.6724, so about 67 percent of the variation in units sold is linearly associated with variation in price; about 33 percent reflects other factors."
+       },
+       {
+        "q": "For a dataset, the sum of cross-products of deviations is 60, the sum of squared x deviations is 100, and the sum of squared y deviations is 64. Find r.",
+        "a": "r = 60 / sqrt(100 x 64) = 60 / sqrt(6,400) = 60 / 80 = 0.75. This is a strong positive linear relationship, and r-squared = 0.5625, so about 56 percent of the variation is shared."
+       },
+       {
+        "q": "A firm finds r = 0.05 between employee training hours and productivity, yet a scatterplot shows productivity rising up to 20 training hours and then falling. How can both be true?",
+        "a": "Pearson's r measures only straight-line association. An inverted-U pattern, where productivity first rises and then falls, has positive and negative stretches that cancel, producing r near zero even though a clear curved relationship exists. This is why a scatterplot should always accompany a correlation."
+       }
+      ],
+      "takeaway": "Correlation r summarizes the direction and strength of a linear relationship on a -1 to +1 scale, and r-squared gives the shared variation, but it never by itself proves causation and must be checked against a scatterplot."
+     },
+     {
+      "title": "Simple Linear Regression",
+      "intro": "Correlation tells a manager that two variables move together, but decisions usually need a number: how much will sales rise if advertising rises by $1,000, or what demand should be expected at a price of $49? Simple linear regression answers such questions by fitting the best straight line through the data, with one predictor variable and one outcome. The fitted line supports prediction, what-if analysis, and quantifying marginal effects, provided the relationship is roughly linear and predictions stay within the range of observed data. It also gives managers a disciplined way to test hunches against evidence before committing budgets.",
+      "concepts": [
+       "The regression line has the form y-hat = a + b x, where y-hat is the predicted value of the outcome, a is the intercept (predicted y when x equals zero), and b is the slope. The slope is the key business quantity: it estimates how much y changes, on average, for a one-unit increase in x.",
+       "The least-squares method chooses a and b to minimize the sum of squared residuals, where a residual is the actual value minus the predicted value. Squaring penalizes large misses heavily and makes the mathematics tractable. The slope equals the sum of cross-products of deviations divided by the sum of squared x deviations; the line always passes through the point of means.",
+       "Interpreting units correctly is essential. If x is advertising in thousands of dollars and y is sales in thousands of dollars, a slope of 3.75 means each extra $1,000 of advertising is associated with about $3,750 of extra sales. An intercept is often not meaningful in business when x equals zero lies far outside the data, such as zero advertising or zero price.",
+       "Model fit is judged with r-squared, the share of variation in y explained by x, and the standard error of the estimate, the typical size of a prediction error in y's units. A high r-squared with a small standard error means predictions are relatively precise; a low r-squared warns that other drivers matter and forecasts will be rough.",
+       "Regression predictions are reliable only within the observed range of x; extrapolating far beyond it assumes the linear pattern continues, which often fails as markets saturate. Residual plots should show no pattern, and influential outliers should be investigated. Like correlation, regression on observational data shows association, not automatic proof of causation."
+      ],
+      "example": {
+       "q": "Using the five stores from the correlation example, advertising x and sales y in thousands of dollars have x-bar = 6, y-bar = 36, sum of cross-products = 150, and sum of squared x deviations = 40. Fit the regression line, predict sales when advertising is $7,000, and find the residual if actual sales are $42,000.",
+       "steps": [
+        "Slope b = 150 / 40 = 3.75, so each extra $1,000 of advertising is associated with about $3,750 of extra sales.",
+        "Intercept a = y-bar - b x-bar = 36 - 3.75(6) = 36 - 22.5 = 13.5, giving the line y-hat = 13.5 + 3.75x, in thousands of dollars.",
+        "Predict at x = 7: y-hat = 13.5 + 3.75(7) = 13.5 + 26.25 = 39.75, or about $39,750 in sales.",
+        "Residual = actual - predicted = 42.00 - 39.75 = 2.25, so this store sold $2,250 more than the line predicted.",
+        "Caution: predictions between $2,000 and $10,000 of advertising are interpolations; predicting at $30,000 would extrapolate far beyond the data and is risky."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A demand model is Units = 500 - 20 x Price. Predict units at a price of $10, and state the effect of a $2 price increase.",
+        "a": "Predicted units = 500 - 20(10) = 500 - 200 = 300 units. The slope of -20 means each $1 price increase is associated with 20 fewer units, so a $2 increase implies about 40 fewer units, bringing predicted demand to roughly 260 units."
+       },
+       {
+        "q": "A dataset has x-bar = 10, y-bar = 50, and regression slope b = 2. Find the intercept and predict y when x = 12.",
+        "a": "Intercept a = y-bar - b x-bar = 50 - 2(10) = 30, so the line is y-hat = 30 + 2x. At x = 12, y-hat = 30 + 24 = 54."
+       },
+       {
+        "q": "A regression has r-squared = 0.64. For one store, actual sales are $90,000 and predicted sales are $84,000. Interpret both numbers.",
+        "a": "r-squared of 0.64 means the predictor explains 64 percent of the variation in sales, leaving 36 percent to other factors and noise. The residual is $90,000 - $84,000 = $6,000, so the model underpredicted this store's sales by $6,000."
+       }
+      ],
+      "takeaway": "Simple linear regression fits y-hat = a + b x by least squares; the slope quantifies the average change in y per unit of x and supports prediction within the observed data range, with r-squared and residuals judging fit."
+     },
+     {
+      "title": "Multiple Regression Basics",
+      "intro": "Real business outcomes rarely have a single driver. Sales depend on price, advertising, store size, location, seasonality, and competitor actions all at once. Multiple regression extends the simple regression line to several predictor variables simultaneously, letting analysts estimate each factor's effect while holding the others constant. This 'holding constant' ability is what makes multiple regression the workhorse of marketing-mix modeling, pricing studies, wage analysis, and demand forecasting. It also introduces new cautions, including multicollinearity, overfitting, and the temptation to add variables that do not truly help. Mastering its interpretation, rather than merely running software, is what separates useful analysis from misleading precision.",
+      "concepts": [
+       "The multiple regression equation is y-hat = a + b1 x1 + b2 x2 + ... + bk xk. Each coefficient bi estimates the average change in y for a one-unit increase in xi while all other predictors are held fixed. This partial-effect interpretation is the central advantage over simple regression, which can attribute one factor's effect to a correlated second factor.",
+       "Predictors can include dummy variables coded 0 or 1 to represent categories such as region, channel, or whether a promotion ran. A dummy coefficient is the average difference in y between the category coded 1 and the reference category coded 0, holding other variables constant. With several categories, one is omitted as the reference to avoid redundancy.",
+       "Overall fit is summarized by r-squared and adjusted r-squared. Ordinary r-squared never decreases when variables are added, even useless ones, so it rewards overfitting. Adjusted r-squared penalizes extra predictors and can fall when a weak variable is added, making it the better guide for comparing models with different numbers of predictors on the same data.",
+       "Multicollinearity occurs when predictors are strongly correlated with each other, for example advertising spend and number of promotions. It does not ruin overall prediction, but it makes individual coefficients unstable, inflates their standard errors, and can even flip signs. Remedies include dropping a redundant variable, combining variables into an index, or collecting more varied data.",
+       "Good practice includes choosing predictors from business theory rather than data dredging, checking residual plots, watching for influential outliers, and validating predictions on data not used to fit the model. Coefficients from observational data still do not automatically prove causation, because an omitted confounder can bias every estimate in the equation."
+      ],
+      "example": {
+       "q": "A retailer estimates weekly sales (in thousands of dollars) as Sales = 20 + 3 x Advertising + 2 x Staff, where Advertising is in thousands of dollars and Staff is the number of sales staff on duty. Predict sales with $10,000 of advertising and 15 staff, then find the effect of raising advertising by $2,000 with staffing unchanged.",
+       "steps": [
+        "Substitute the values: Sales = 20 + 3(10) + 2(15), with sales and advertising in thousands of dollars.",
+        "Compute each term: 3(10) = 30 and 2(15) = 30, so predicted sales = 20 + 30 + 30 = 80, or $80,000 per week.",
+        "The advertising coefficient of 3 means each extra $1,000 of advertising adds about $3,000 of sales, holding staff constant.",
+        "Raising advertising by $2,000 therefore adds 2 x $3,000 = $6,000, giving predicted sales of $86,000; directly, 20 + 3(12) + 2(15) = 20 + 36 + 30 = 86.",
+        "Likewise, one extra staff member adds about $2,000 of weekly sales holding advertising constant, which can be compared with that employee's weekly cost."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Demand is modeled as Units = 100 - 5 x Price + 2 x Income, where Income is in thousands of dollars. Predict demand at Price = $8 and Income = $60,000, and interpret the price coefficient.",
+        "a": "Predicted units = 100 - 5(8) + 2(60) = 100 - 40 + 120 = 180 units. The price coefficient of -5 means a $1 price increase reduces demand by about 5 units, holding income constant."
+       },
+       {
+        "q": "A model predicting store profit includes both store square footage and number of aisles, which are correlated at r = 0.95. Coefficients change sign when one variable is dropped. What problem is this, and what can be done?",
+        "a": "This is multicollinearity: the two predictors carry nearly the same information, so their individual coefficients are unstable even though overall prediction may be fine. Remedies include dropping one of the redundant variables, combining them, or gathering data where size and aisles vary independently."
+       },
+       {
+        "q": "Model A has r-squared = 0.80 and adjusted r-squared = 0.76. Adding a weak variable gives Model B with r-squared = 0.805 but adjusted r-squared = 0.75. Which model is preferred and why?",
+        "a": "Model A is preferred. R-squared always rises when a variable is added, so its small increase to 0.805 proves nothing. Adjusted r-squared fell from 0.76 to 0.75, indicating the new variable does not explain enough additional variation to justify its inclusion."
+       }
+      ],
+      "takeaway": "Multiple regression estimates each predictor's effect holding the others constant, uses dummies for categories and adjusted r-squared for fair model comparison, and requires vigilance against multicollinearity, overfitting, and omitted confounders."
+     },
+     {
+      "title": "Time Series and Forecasting",
+      "intro": "Business data often arrive in time order: monthly sales, weekly website visits, quarterly earnings, daily inventory levels. A time series is such a sequence, and forecasting uses its patterns to estimate future values for budgeting, staffing, purchasing, and capacity planning. Unlike regression on unrelated observations, time-series methods exploit the fact that nearby periods resemble each other. Simple tools such as moving averages, exponential smoothing, and trend lines often forecast surprisingly well and provide benchmarks that fancier models must beat to justify their complexity. They also force planners to state assumptions explicitly, which improves accountability when actual results arrive.",
+      "concepts": [
+       "A time series can be decomposed into components: trend, the long-run upward or downward movement; seasonal variation, a regular pattern repeating within a year, such as holiday retail peaks; cyclical movement tied to the business cycle; and irregular noise. Identifying which components dominate guides the choice of forecasting method and prevents mistaking a seasonal spike for permanent growth.",
+       "A moving average forecasts the next period as the average of the most recent k observations, smoothing out noise. A short window, such as three months, reacts quickly to changes but remains jumpy; a long window is smoother but lags behind genuine shifts. Moving averages work best when the series has no strong trend or seasonality.",
+       "Exponential smoothing updates the forecast as a weighted blend: new forecast equals old forecast plus alpha times the latest forecast error, where alpha between 0 and 1 controls responsiveness. A larger alpha, such as 0.4, weights recent data heavily and adapts fast; a smaller alpha, such as 0.1, produces a steadier forecast suited to stable series.",
+       "When a series shows a consistent trend, regression on time fits a line such as Sales = a + b t, where t counts periods. The slope b is the average change per period. Trend extrapolation is simple and transparent, but it assumes the past growth rate continues, which fails when markets saturate or conditions change abruptly.",
+       "Forecast accuracy should be measured, not assumed. Common measures include mean absolute error and mean absolute percentage error computed on past forecasts, ideally on holdout periods not used to fit the model. Forecasts should also be presented with uncertainty ranges, revisited as new data arrive, and combined with managerial knowledge about promotions, price changes, and disruptions."
+      ],
+      "example": {
+       "q": "A shop's monthly sales in thousands of dollars for the last six months were 100, 110, 105, 120, 130, 125. Forecast next month using a three-month moving average, and also update an exponential-smoothing forecast that stood at 118 for the latest month using alpha = 0.4.",
+       "steps": [
+        "For the three-month moving average, use the three most recent months: 120, 130, and 125.",
+        "Average them: (120 + 130 + 125) / 3 = 375 / 3 = 125, so the moving-average forecast is $125,000.",
+        "For exponential smoothing, the latest forecast error is actual minus forecast: 125 - 118 = 7, in thousands of dollars.",
+        "Update: new forecast = 118 + 0.4(7) = 118 + 2.8 = 120.8, or about $120,800.",
+        "The two forecasts differ because the moving average weights the last three months equally, while exponential smoothing with alpha = 0.4 adjusts the prior forecast by only 40 percent of the latest error; both should be tracked against actuals to see which performs better."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Weekly orders for the last four weeks were 80, 90, 100, and 110. Forecast next week with a four-week moving average.",
+        "a": "The forecast is the average of the four weeks: (80 + 90 + 100 + 110) / 4 = 380 / 4 = 95 orders. Note the series is trending upward, so a moving average will tend to lag below the latest values."
+       },
+       {
+        "q": "An exponential-smoothing forecast was 200 units, actual demand was 230 units, and alpha = 0.3. Compute the updated forecast.",
+        "a": "The error is 230 - 200 = 30 units. The updated forecast is 200 + 0.3(30) = 200 + 9 = 209 units."
+       },
+       {
+        "q": "A trend line for quarterly sales in thousands of dollars is Sales = 50 + 4t, where t = 1, 2, 3, ... . Forecast quarter 11 and interpret the slope.",
+        "a": "Forecast sales = 50 + 4(11) = 50 + 44 = 94, or $94,000. The slope of 4 means sales have grown by an average of about $4,000 per quarter, and the forecast assumes that growth continues."
+       }
+      ],
+      "takeaway": "Time-series forecasting exploits trend, seasonality, and recent levels through tools like moving averages, exponential smoothing, and trend lines, with accuracy checked against actuals and uncertainty communicated alongside every forecast."
+     },
+     {
+      "title": "Index Numbers and Seasonal Adjustment",
+      "intro": "Managers need compact ways to track how prices, costs, and sales change over time and to compare performance across periods fairly. Index numbers express a value relative to a base period set to 100, so a price index of 115 immediately reads as prices 15 percent above the base. Seasonal adjustment removes predictable calendar patterns, such as December retail surges, so underlying growth can be seen clearly. Together these tools underpin inflation measurement, contract escalation clauses, real-versus-nominal comparisons, and honest month-to-month business reporting. Analysts who skip these adjustments routinely confuse price effects and calendar effects with genuine changes in performance.",
+      "concepts": [
+       "A simple price index equals the current price divided by the base-period price, multiplied by 100. An index of 125 means the price is 25 percent above its base level; an index of 90 means 10 percent below. The choice of base period is arbitrary but must be stated, and indexes can be rebased by dividing through by the new base value.",
+       "Composite indexes such as the Consumer Price Index track a basket of many goods rather than one item. A Laspeyres index weights items by base-period quantities, asking what the original basket costs now versus then. Fixed baskets simplify calculation but can overstate inflation when consumers substitute toward items whose prices rose less.",
+       "Indexes convert nominal values, measured in current dollars, into real values, measured in base-period dollars, by dividing by the index expressed as a proportion. If nominal sales grow only because prices rose, real sales are flat. Deflating by an appropriate price index is essential before claiming that revenue, wages, or output truly grew.",
+       "Seasonal indexes measure how a typical period compares with the average period. A December seasonal factor of 1.25 means December sales normally run 25 percent above the monthly average, while a February factor of 0.80 means 20 percent below. Factors are estimated from several years of data so one unusual year does not dominate.",
+       "Seasonal adjustment divides the actual value by its seasonal factor to reveal the underlying level, called the deseasonalized or seasonally adjusted value. Comparing adjusted values month to month shows whether business is genuinely improving, whereas comparing raw December with raw January would mostly reflect the calendar rather than management performance."
+      ],
+      "example": {
+       "q": "A firm's input basket cost $200 in the base year and $230 now. Nominal sales this year are $460,000, and December sales were $500,000 with a December seasonal factor of 1.25. Compute the price index, inflation since the base year, real sales in base-year dollars, and seasonally adjusted December sales.",
+       "steps": [
+        "Price index = (230 / 200) x 100 = 1.15 x 100 = 115.",
+        "Inflation since the base year is 115 - 100 = 15 percent; the same basket costs 15 percent more than in the base year.",
+        "Real sales = nominal sales divided by the index as a proportion: $460,000 / 1.15 = $400,000 in base-year dollars.",
+        "Seasonally adjusted December sales = $500,000 / 1.25 = $400,000, the underlying monthly level once December's typical 25 percent seasonal boost is removed.",
+        "Interpretation: headline figures overstate progress twice over, once through higher prices and once through December seasonality; the adjusted, real figures give the fair comparison."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A material cost $4 per unit in the base year and costs $5 now. Compute its price index and the percentage increase.",
+        "a": "Price index = (5 / 4) x 100 = 125. The price is 125 - 100 = 25 percent above its base-year level."
+       },
+       {
+        "q": "February sales are $240,000 and February's seasonal factor is 0.80. Find seasonally adjusted sales and interpret the factor.",
+        "a": "Adjusted sales = $240,000 / 0.80 = $300,000. A factor of 0.80 means February normally runs 20 percent below the average month, so the underlying sales level is about $300,000 once the seasonal dip is removed."
+       },
+       {
+        "q": "A basket contains 10 units of A and 5 units of B. Base prices are $2 for A and $4 for B; current prices are $3 for A and $5 for B. Compute the Laspeyres price index using base quantities.",
+        "a": "Base-period basket cost = 10($2) + 5($4) = $20 + $20 = $40. The same basket at current prices costs 10($3) + 5($5) = $30 + $25 = $55. The index is (55 / 40) x 100 = 137.5, meaning basket prices are 37.5 percent above the base period."
+       }
+      ],
+      "takeaway": "Index numbers express values relative to a base of 100 for clear percentage comparisons, deflating separates real growth from inflation, and dividing by seasonal factors removes predictable calendar effects so underlying performance can be judged."
+     }
     ]
    },
    {
     "module_title": "Decision Tools",
     "lessons": [
-     "Decision Trees and Expected Value",
-     "Quality Control and Control Charts",
-     "An Introduction to Big Data and Dashboards",
-     "Ethics of Data Use",
-     "Final Project: A Data-Driven Recommendation for a Real Company"
+     {
+      "title": "Decision Trees and Expected Value",
+      "intro": "Many business decisions must be made before the outcome is known: launch a product or license it, bid on a contract or walk away, insure a risk or absorb it. A decision tree turns such choices into a picture, with branches for the options you control and branches for the uncertain events you do not. Expected value then attaches a single number to each option by weighting every possible payoff by its probability. Used well, the tree does not predict the future; it makes your assumptions explicit, shows which uncertainties actually matter, and ranks alternatives on a consistent basis.",
+      "concepts": [
+       "A decision tree uses square nodes for choices the decision maker controls and circular nodes for chance events with stated probabilities. Branches from a chance node must be mutually exclusive and exhaustive, so their probabilities sum to one. Payoffs, usually net profit or cost, sit at the ends of the branches, and the tree is read left to right in the order events occur.",
+       "The expected value of a chance node is the probability-weighted average of its payoffs: multiply each payoff by its probability and add the results. It is the long-run average outcome if the same gamble were repeated many times, not a prediction of what will happen on any single occasion, where the actual result is one of the branch payoffs.",
+       "Trees are solved by rolling back from right to left. At each chance node, replace the branches with their expected value; at each decision node, keep only the branch with the best expected value and prune the rest. This backward induction handles sequences such as test first, then decide whether to launch based on the test result.",
+       "Expected value is a risk-neutral criterion, so it must be checked against the downside. A positive expected value project can still threaten cash reserves if the bad branch is large, and a firm that cannot survive the worst case should not take the gamble merely because the average is attractive. Report the worst case and its probability alongside every expected value.",
+       "Sensitivity analysis asks how wrong your probabilities or payoffs could be before the preferred decision changes. Finding that break-even probability tells managers where to spend effort gathering better information. The expected value of perfect information, the gain from knowing the outcome before choosing, sets an upper bound on what any forecast or market test is worth paying for."
+      ],
+      "example": {
+       "q": "A firm can launch a new product itself or license it to a partner for a guaranteed $150,000. If it launches, there is a 40 percent chance of strong sales worth $500,000 profit, a 35 percent chance of modest sales worth $100,000, and a 25 percent chance of failure losing $200,000. Which option has the higher expected value?",
+       "steps": [
+        "List the launch payoffs with probabilities: 0.40 for $500,000, 0.35 for $100,000, and 0.25 for -$200,000. The probabilities sum to 1.00, as required.",
+        "Weight each payoff: 0.40 x $500,000 = $200,000; 0.35 x $100,000 = $35,000; 0.25 x (-$200,000) = -$50,000.",
+        "Add the weighted payoffs: expected value of launching = $200,000 + $35,000 - $50,000 = $185,000.",
+        "The licensing option is certain, so its expected value is simply $150,000.",
+        "Launching wins on expected value by $185,000 - $150,000 = $35,000, but it carries a 25 percent chance of losing $200,000, so the firm should confirm it can absorb that downside before choosing it."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A promotion has a 60 percent chance of adding $80,000 in profit and a 40 percent chance of losing $30,000. What is its expected value?",
+        "a": "Expected value = 0.60 x $80,000 + 0.40 x (-$30,000) = $48,000 - $12,000 = $36,000. The promotion is worth running on a risk-neutral basis, while remembering the actual outcome will be either $80,000 or -$30,000, never $36,000 itself."
+       },
+       {
+        "q": "Option A pays $200,000 with probability 0.5 and $0 otherwise. Option B pays a guaranteed $90,000. Which does expected value prefer, and why might a small firm still pick B?",
+        "a": "Option A's expected value is 0.5 x $200,000 + 0.5 x $0 = $100,000, which beats B's certain $90,000. A small firm might still pick B because A has a 50 percent chance of paying nothing, and if the firm needs the cash to meet payroll or debt payments, certainty can be worth more than the extra $10,000 on average."
+       },
+       {
+        "q": "A project costs $40,000 up front. It then returns $300,000 with probability 0.3 and $20,000 with probability 0.7. What is the expected net value?",
+        "a": "Expected gross return = 0.3 x $300,000 + 0.7 x $20,000 = $90,000 + $14,000 = $104,000. Subtracting the certain $40,000 cost gives an expected net value of $104,000 - $40,000 = $64,000, so the project is attractive on expected value despite a 70 percent chance of a gross return below its cost."
+       }
+      ],
+      "takeaway": "Decision trees structure choices under uncertainty, and expected value ranks them by probability-weighted payoff; always pair that average with the worst case, its probability, and a sensitivity check before deciding."
+     },
+     {
+      "title": "Quality Control and Control Charts",
+      "intro": "Every production process varies: bottles are filled to slightly different levels, call times fluctuate, defect rates wobble from shift to shift. The managerial question is whether that variation is the ordinary noise of a stable process or a signal that something has changed and needs fixing. Control charts answer that question by plotting a process statistic over time against limits derived from the process's own variability. They are the working core of statistical process control, used in factories, hospitals, call centers, and software operations alike, wherever managers must decide quickly whether a surprising number demands action or patience.",
+      "concepts": [
+       "Common-cause variation is the inherent, random noise of a stable process, while special-cause variation comes from an identifiable change such as a worn tool, a new supplier, or an untrained operator. Reacting to common-cause noise as if it were a special cause, called tampering, usually makes variation worse; ignoring a real special cause lets a fixable problem persist.",
+       "An x-bar chart tracks sample means. Its center line is the process mean, and its control limits sit three standard errors above and below that mean, where the standard error is the process standard deviation divided by the square root of the sample size. Larger samples therefore produce tighter limits and detect smaller shifts in the mean.",
+       "A p-chart tracks the proportion defective in each sample. Its standard error is the square root of p-bar times one minus p-bar, divided by the sample size, and limits are again set three standard errors from the center line. If a computed lower limit is negative, it is truncated at zero because a proportion cannot fall below zero.",
+       "A point outside the three-sigma limits is the classic out-of-control signal, but patterns matter too: eight or more consecutive points on the same side of the center line, a steady run of six increasing points, or points hugging the limits all suggest a shift even when no single point crosses a limit. These run rules trade a few false alarms for earlier detection.",
+       "Control limits are not specification limits. Control limits describe what the process actually does, computed from its own data; specification limits describe what the customer requires, set by engineering or contract. A process can be perfectly in control yet incapable of meeting specifications, or meeting specifications today while drifting out of control toward future failures."
+      ],
+      "example": {
+       "q": "A filling machine has a stable process mean of 500 grams and a process standard deviation of 6 grams. Samples of 36 bottles are weighed each hour. Construct the x-bar control limits, and judge an hourly sample mean of 504.2 grams.",
+       "steps": [
+        "Compute the standard error of the sample mean: sigma divided by the square root of n = 6 / sqrt(36) = 6 / 6 = 1 gram.",
+        "Three standard errors equal 3 x 1 = 3 grams, the half-width of the control band.",
+        "Upper control limit = 500 + 3 = 503 grams; lower control limit = 500 - 3 = 497 grams.",
+        "The observed sample mean, 504.2 grams, lies above the upper control limit of 503 grams.",
+        "Conclusion: the process is out of control; a special cause has likely shifted the fill level upward, and operators should investigate rather than treat the reading as ordinary noise."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A process mean is 100 units with standard deviation 12, and samples of size 16 are taken. Find the x-bar control limits.",
+        "a": "Standard error = 12 / sqrt(16) = 12 / 4 = 3 units. Limits are 100 plus or minus 3 x 3 = 100 plus or minus 9, so the lower limit is 91 and the upper limit is 109. Sample means inside that band are consistent with a stable process."
+       },
+       {
+        "q": "A p-chart has center line p-bar = 0.04 with samples of 400 items. Find the control limits and judge a sample containing 32 defectives.",
+        "a": "Standard error = sqrt(0.04 x 0.96 / 400) = sqrt(0.0384 / 400) = sqrt(0.000096) = about 0.0098. Limits are 0.04 plus or minus 3 x 0.0098 = 0.04 plus or minus 0.0294, giving a lower limit of about 0.0106 and an upper limit of about 0.0694. The sample proportion is 32 / 400 = 0.08, above the upper limit, so the process is out of control."
+       },
+       {
+        "q": "Why do eight consecutive points on the same side of the center line signal a problem, even if all eight are inside the control limits?",
+        "a": "For a stable process each point is roughly equally likely to fall above or below the center line, so eight in a row on one specified side has probability (1/2)^8 = 1/256, about 0.39 percent. Such an unlikely run suggests the process mean has shifted slightly, even though no individual point was extreme enough to cross a three-sigma limit."
+       }
+      ],
+      "takeaway": "Control charts separate ordinary process noise from real change using limits set three standard errors from the center line, so managers fix special causes promptly and leave stable processes alone."
+     },
+     {
+      "title": "An Introduction to Big Data and Dashboards",
+      "intro": "Modern firms record far more data than any spreadsheet was built to hold: every click, scan, sensor reading, and transaction, often arriving in real time and in messy formats. Big data is the label for datasets whose volume, velocity, or variety overwhelms traditional tools, and dashboards are how managers actually see the results, as a small set of charts and indicators refreshed automatically. This lesson explains what makes data 'big', how raw events become trustworthy metrics, and how to read a dashboard without being misled by it, even when its numbers look impressively precise and current.",
+      "concepts": [
+       "Big data is usually described by three Vs: volume, the sheer amount stored; velocity, the speed at which it arrives and must be processed; and variety, the mix of structured tables with text, images, and sensor streams. A dataset needs new tools when any one of these outgrows ordinary databases, not merely when the row count sounds impressive.",
+       "Raw events are not metrics. A clickstream records individual page views; analysts must define sessions, remove bots and duplicate events, join records across systems, and decide exactly what counts as a conversion before any number is meaningful. Most dashboard disputes are really definition disputes, so every displayed metric needs a written, versioned definition that owners maintain.",
+       "A good dashboard shows a handful of key performance indicators tied to decisions, each with a comparison: against target, against the prior period, or against a segment. Leading indicators such as trial signups warn early, while lagging indicators such as revenue confirm results. Too many charts, or charts without comparisons, turn a dashboard into decoration.",
+       "Rates and counts tell different stories and both belong on the dashboard. Conversion rate can fall while total orders rise if traffic grows faster, and revenue can rise while margin falls. Reading one number in isolation invites the wrong conclusion, so pair every rate with its numerator and denominator and check whether a mix shift explains the movement.",
+       "Dashboards describe; they do not by themselves explain or prove cause. A spike after a campaign may reflect seasonality, a price change, or a tracking bug rather than the campaign. Before acting, verify the data pipeline, look for definition or instrumentation changes, segment the result, and where the stakes justify it, confirm with a controlled experiment."
+      ],
+      "example": {
+       "q": "An online store's dashboard shows this month: 48,000 visitors, 1,920 orders, average order value $75. Last month: 40,000 visitors, 1,800 orders, average order value $70. Compute conversion rates and revenue for both months and interpret the change.",
+       "steps": [
+        "Conversion rate this month = 1,920 / 48,000 = 0.04, or 4.0 percent. Last month = 1,800 / 40,000 = 0.045, or 4.5 percent.",
+        "Revenue this month = 1,920 orders x $75 = $144,000. Last month = 1,800 x $70 = $126,000.",
+        "Revenue grew by $144,000 - $126,000 = $18,000, which is $18,000 / $126,000 = about 14.3 percent.",
+        "Yet conversion fell by half a percentage point, from 4.5 to 4.0 percent, while visitor traffic rose 20 percent (48,000 versus 40,000).",
+        "Interpretation: growth came from more traffic and larger orders, not better conversion. The dashboard should prompt investigation into why the extra visitors convert at a lower rate before celebrating the revenue gain."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A subscription service starts the month with 20,000 customers and loses 600 during the month. What is the monthly churn rate, and how many customers are retained?",
+        "a": "Churn rate = 600 / 20,000 = 0.03, or 3 percent per month. Retained customers = 20,000 - 600 = 19,400, a retention rate of 97 percent. Because churn compounds, a steady 3 percent monthly rate would leave only about 0.97^12, roughly 69 percent, of the starting base after a year before new signups."
+       },
+       {
+        "q": "A retailer's sensors and tills generate 2,000,000 events per day averaging 500 bytes each. Roughly how much data is that per day and per year?",
+        "a": "Daily volume = 2,000,000 x 500 bytes = 1,000,000,000 bytes, about 1 gigabyte per day. Over a year that is roughly 365 gigabytes before indexes, backups, and replication, which is why storage, retention, and summarization policies matter even for a mid-sized operation."
+       },
+       {
+        "q": "An ad campaign records 250,000 impressions and 12,500 clicks, costing $6,250. Compute the click-through rate and cost per click.",
+        "a": "Click-through rate = 12,500 / 250,000 = 0.05, or 5 percent. Cost per click = $6,250 / 12,500 = $0.50. Judging the campaign still requires what happened after the click: a cheap click that never converts is worth less than a pricier click that reliably becomes a customer."
+       }
+      ],
+      "takeaway": "Big data earns its keep only when raw events are turned into carefully defined metrics, and dashboards help only when rates are read with their counts, comparisons, and possible non-causal explanations."
+     },
+     {
+      "title": "Ethics of Data Use",
+      "intro": "Data about customers, employees, and patients is collected under an implicit promise: it will be used for the purpose stated, kept secure, and not turned against the people who provided it. Breaking that promise can bring regulatory fines, but the deeper cost is trust, which is slow to rebuild. Ethical data use is therefore both a moral obligation and a business discipline. This lesson covers consent and privacy, bias in data and models, transparency about how decisions are made, and the governance habits that keep analysis honest when commercial pressure pushes the other way.",
+      "concepts": [
+       "Consent must be informed and specific. Collecting data for shipping an order does not license selling it to advertisers, and a pre-ticked box buried in fine print is not meaningful agreement. Ethical practice states what is collected, why, how long it is kept, and who sees it, in language a reasonable customer can actually understand before agreeing.",
+       "Privacy is more than removing names. Small groups can expose individuals: if a four-person team's average salary is published and three salaries are known, the fourth is revealed by arithmetic. Analysts should suppress small cells, aggregate where possible, limit access to row-level data, and consider whether combined datasets could re-identify people who were promised anonymity.",
+       "Bias enters through historical data, unrepresentative samples, and proxy variables. A lending model trained on past approvals can learn past discrimination, and a variable such as postal code can act as a stand-in for a protected characteristic. Responsible teams test outcomes by group, document known limitations, and treat a disparity as a finding to investigate, not a nuisance.",
+       "People affected by automated decisions deserve an explanation and a route to appeal. A customer denied credit or an employee flagged by monitoring software should be able to learn the main factors involved and correct wrong data. Fully opaque systems may be efficient, but they shift the cost of every error onto the person least able to challenge it.",
+       "Governance turns good intentions into routine: a named owner for each dataset, retention limits with actual deletion, access logs, security reviews, and an ethics check before new uses of existing data. Legal compliance, such as privacy regulation, is the floor rather than the ceiling; an action can be legal and still be a betrayal of customer trust."
+      ],
+      "example": {
+       "q": "A bank audits its loan-approval model. Among 800 applicants from Group A, 640 were approved. Among 400 applicants from Group B, 240 were approved. Compute each approval rate, the overall rate, and the ratio of the lower rate to the higher rate, and interpret the result against the four-fifths (80 percent) rule of thumb used in fairness screening.",
+       "steps": [
+        "Group A approval rate = 640 / 800 = 0.80, or 80 percent.",
+        "Group B approval rate = 240 / 400 = 0.60, or 60 percent.",
+        "Overall approvals = 640 + 240 = 880 out of 800 + 400 = 1,200 applicants, an overall rate of 880 / 1,200 = about 73.3 percent.",
+        "Ratio of the lower rate to the higher rate = 60 percent / 80 percent = 0.75, or 75 percent.",
+        "Because 75 percent is below the 80 percent four-fifths threshold, the disparity is flagged for investigation. The flag does not by itself prove discrimination, since legitimate risk factors may differ, but the bank must examine whether the model or its data produces an unjustified disadvantage."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A report lists the average salary of a four-person team as $90,000. Three members' salaries are known to sum to $255,000. What does the report reveal about the fourth member, and what is the lesson?",
+        "a": "Total team salary = 4 x $90,000 = $360,000. The fourth salary = $360,000 - $255,000 = $105,000, so the 'anonymous' average discloses an individual's pay exactly. The lesson is to suppress or aggregate statistics for very small groups, because averages over a handful of people are effectively personal data."
+       },
+       {
+        "q": "A firm emails a satisfaction survey to 10,000 customers; 500 respond and 92 percent of respondents say they are satisfied. How many satisfied customers does that represent, and can the firm claim 92 percent of all customers are satisfied?",
+        "a": "Satisfied respondents = 0.92 x 500 = 460 people, and the response rate is only 500 / 10,000 = 5 percent. The firm cannot claim 92 percent of all customers are satisfied, because respondents are self-selected and typically differ from non-respondents. Reporting the 92 percent without the 5 percent response rate would mislead decision makers."
+       },
+       {
+        "q": "With a pre-ticked opt-in box, 8,500 of 10,000 users end up sharing data; with an unticked box requiring an active choice, 2,200 do. How many extra users share data under the pre-ticked design, and why is that ethically suspect?",
+        "a": "The pre-ticked design yields 8,500 - 2,200 = 6,300 additional data-sharing users out of 10,000. Most of that difference reflects inertia rather than genuine agreement, since the same population chooses very differently when asked actively. Designing defaults to manufacture consent treats users as a resource to be harvested and undermines the trust consent is meant to protect."
+       }
+      ],
+      "takeaway": "Ethical data use means specific consent, real privacy protection including small-group disclosure, routine bias testing, explainable decisions with appeal, and governance that treats legality as a floor, not a finish line."
+     },
+     {
+      "title": "Final Project: A Data-Driven Recommendation for a Real Company",
+      "intro": "The final project asks you to do what business statistics is for: take a real company, frame a decision it faces, analyze evidence, and recommend a course of action with numbers attached. A strong project is not a pile of charts; it is an argument. It states the decision, shows what the data say, quantifies the expected benefit and cost, tests how sensitive the conclusion is to assumptions, and names the risks honestly. This lesson lays out that structure and the standards your recommendation will be judged against by a skeptical reader.",
+      "concepts": [
+       "Start with a decision, not a dataset. Write one sentence naming who must choose between which alternatives by when, such as whether a regional grocer should extend opening hours. Every analysis that follows should bear on that choice; interesting facts that do not change the decision belong in an appendix or nowhere.",
+       "Use a comparison to separate your intervention's effect from background change. A pilot store compared with a similar control store, or a before-and-after comparison adjusted for market growth, is far more persuasive than a single rising line. State plainly what the comparison assumes, because a recommendation is only as credible as its counterfactual.",
+       "Translate findings into money. Estimate incremental revenue, the costs of acting, and the net benefit per period, then scale carefully to the rollout you propose. Show break-even points, such as the sales lift at which the project pays for itself, so decision makers can judge how much room for error the recommendation contains.",
+       "Test sensitivity and report uncertainty. Recompute the net benefit under pessimistic and optimistic assumptions, give confidence intervals where sampling is involved, and identify the one or two assumptions the conclusion truly hinges on. A recommendation that survives a downside case is worth far more than a single precise-looking forecast.",
+       "Close with implementation and monitoring: who does what, what it costs, what could go wrong ethically or operationally, and which metrics on which dashboard will show within a stated period whether the recommendation is working. Pre-committing to success criteria and a review date protects the company from both premature abandonment and stubborn escalation."
+      ],
+      "example": {
+       "q": "A coffee chain pilots a new ordering system in one store. Monthly sales rise from $42,000 to $46,200, while a comparable control store grows 2 percent over the same period. The system costs $1,500 per store per month. Estimate the adjusted monthly net benefit per store and the annual net benefit of rolling out to 20 stores.",
+       "steps": [
+        "Raw increase at the pilot store = $46,200 - $42,000 = $4,200, which is $4,200 / $42,000 = 10 percent.",
+        "Adjust for background growth using the control store: expected pilot sales without the system = $42,000 x 1.02 = $42,840.",
+        "Adjusted incremental sales attributable to the system = $46,200 - $42,840 = $3,360 per month.",
+        "Subtract the system cost: net benefit = $3,360 - $1,500 = $1,860 per store per month.",
+        "Rolling out to 20 stores gives $1,860 x 20 = $37,200 per month, or $37,200 x 12 = $446,400 per year, before one-time training and installation costs, which the recommendation must also itemize."
+       ]
+      },
+      "practice": [
+       {
+        "q": "A proposed product line has fixed costs of $60,000 and earns a contribution of $15 per unit sold. How many units must be sold to break even, and what profit results if 5,200 units are sold?",
+        "a": "Break-even units = $60,000 / $15 = 4,000 units. At 5,200 units, contribution = 5,200 x $15 = $78,000, so profit = $78,000 - $60,000 = $18,000. Equivalently, the 1,200 units above break-even each contribute $15, giving 1,200 x $15 = $18,000."
+       },
+       {
+        "q": "A project forecasts revenue of $1,000,000 with a 30 percent gross margin and $180,000 of fixed costs. Compute forecast profit, then profit if revenue comes in 20 percent lower. Does the recommendation survive the downside?",
+        "a": "Forecast gross profit = 0.30 x $1,000,000 = $300,000, so profit = $300,000 - $180,000 = $120,000. With revenue 20 percent lower at $800,000, gross profit = 0.30 x $800,000 = $240,000 and profit = $240,000 - $180,000 = $60,000. The project remains profitable in the downside case, which strengthens the recommendation, though the margin of safety should still be reported."
+       },
+       {
+        "q": "In a customer survey of 400 people, 58 percent support a proposed change. Compute an approximate 95 percent confidence interval for the true support rate and state whether majority support is established.",
+        "a": "Standard error = sqrt(0.58 x 0.42 / 400) = sqrt(0.2436 / 400) = sqrt(0.000609) = about 0.0247, or 2.47 percentage points. The 95 percent margin is about 1.96 x 2.47 = 4.8 percentage points, giving an interval from about 53.2 percent to 62.8 percent. Because the whole interval lies above 50 percent, majority support is reasonably established, assuming the sample was representative."
+       }
+      ],
+      "takeaway": "A convincing final project frames one real decision, measures effects against an honest comparison, converts them to net benefit with break-even and sensitivity analysis, and ends with implementation steps and pre-committed success metrics."
+     }
     ]
    }
   ],
@@ -19062,7 +19762,7 @@
    "project": true
   },
   "mastery_rubric": "Summarize business data, test a business claim with confidence intervals and hypothesis tests, and build a regression-based forecast with a written recommendation. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-15)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-12-15)"
  },
  "CS102": {
   "modules": [
