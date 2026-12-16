@@ -12636,41 +12636,661 @@
    {
     "module_title": "Industrial America, 1877-1920",
     "lessons": [
-     "The Second Industrial Revolution",
-     "Labor, Immigration and Urban Life",
-     "Populism and Progressivism",
-     "The Spanish-American War and Empire",
-     "World War I and Its Aftermath"
+     {
+      "title": "The Second Industrial Revolution",
+      "intro": "Between the end of Reconstruction in 1877 and the turn of the century, the United States transformed from a largely farming nation into the world's leading industrial power. Steel, oil, railroads, electricity, and the telephone remade work, cities, and daily life at a speed no earlier generation had seen. This lesson explains the technologies and business methods behind that transformation, who built the great corporations, and what the new industrial order cost the people who worked in it, and why that argument still shapes debates over monopoly, labor, and regulation in the United States today.",
+      "concepts": [
+       "Railroads were the backbone of the new economy: track mileage grew from about 35,000 miles in 1865 to more than 193,000 miles by 1900, linking farms to markets, creating national time zones in 1883, and making possible coast-to-coast trade. Federal land grants of more than 130 million acres helped finance the transcontinental lines, completed first at Promontory Summit, Utah, in 1869.",
+       "Steel and oil created the first giant corporations. Andrew Carnegie's mills, using the Bessemer process, cut the price of steel rails from about $160 a ton in 1875 to $17 by 1898. John D. Rockefeller's Standard Oil, founded in 1870, controlled roughly 90 percent of U.S. oil refining by the early 1880s through rebates, pipelines, and buying out rivals.",
+       "Businessmen pioneered new forms of organization: vertical integration, in which Carnegie owned mines, ships, and mills; horizontal integration, in which Rockefeller combined competitors; and the trust and holding company, which let one board control many firms. J.P. Morgan's creation of U.S. Steel in 1901, capitalized at $1.4 billion, was the first billion-dollar corporation.",
+       "Electricity and invention changed everyday life. Thomas Edison opened the Pearl Street power station in New York in 1882, Alexander Graham Bell patented the telephone in 1876, and by 1900 electric streetcars, lights, and motors were spreading through cities. Between 1860 and 1890 the Patent Office issued more than 440,000 patents.",
+       "Industrial growth brought brutal conditions: twelve-hour days, child labor, and deadly accidents were common, and wealth concentrated sharply. By 1890 the richest 1 percent of families held about a quarter of the nation's wealth, a gap that fueled labor organizing, reform politics, and debate over whether government should regulate business at all."
+      ],
+      "example": {
+       "q": "Was Andrew Carnegie a 'robber baron' who exploited workers and rivals, or a 'captain of industry' who built modern America? Use evidence to argue a position that accounts for both labels.",
+       "steps": [
+        "Start with the building: Carnegie's Bessemer steel made rails, bridges, and skyscrapers cheap enough to build a continent, and his vertical integration cut costs at every stage from iron mine to finished rail.",
+        "Add the methods: he crushed rivals by selling below cost during downturns, demanded secret rebates from railroads, and kept wages low while demanding long hours, notably in the Homestead strike of 1892, when his manager Henry Clay Frick locked out steelworkers and hired Pinkerton guards, leading to a battle that killed at least ten men.",
+        "Note the philanthropy: Carnegie gave away most of his fortune, funding more than 2,500 public libraries and arguing in his 1889 essay 'The Gospel of Wealth' that the rich should administer surplus wealth for the public good.",
+        "Weigh the two records: the libraries were real, but they were funded by profits made possible in part by low wages and union-breaking, and workers who made the steel rarely shared in the gains.",
+        "Conclude with a nuanced judgment: the labels are not alternatives but two sides of one career \u2014 Carnegie genuinely built industrial capacity America needed, and he did so through practices that harmed workers and competitors and that later antitrust and labor laws were written to restrain."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Explain the difference between vertical and horizontal integration, giving one example of each.",
+        "a": "Vertical integration controls every stage of production, as when Carnegie owned iron mines, coke ovens, railroads, and steel mills. Horizontal integration combines firms at the same stage, as when Rockefeller's Standard Oil bought or absorbed competing oil refineries until it controlled about 90 percent of refining."
+       },
+       {
+        "q": "Why did railroads matter beyond transportation itself?",
+        "a": "They created a national market, standardized time in 1883, stimulated steel, coal, and finance, opened western land to settlement and farming, and pioneered the modern corporation with professional managers, stocks, and bonds \u2014 a model other industries copied."
+       }
+      ],
+      "takeaway": "The Second Industrial Revolution made the United States the world's leading manufacturer through railroads, steel, oil, and electricity, but it concentrated wealth and power in giant corporations whose methods provoked a century of argument over regulation."
+     },
+     {
+      "title": "Labor, Immigration and Urban Life",
+      "intro": "Industrial America needed workers, and they came by the millions \u2014 from farms, from southern and eastern Europe, and from Asia and Mexico. They crowded into tenement cities, worked in factories and mines, and built unions to demand better lives. This lesson explains who came, what city and factory life was like, how workers organized, and why employers, courts, and government so often defeated them in the decades after 1877, even as immigrant neighborhoods and union halls became lasting centers of American political and cultural life.",
+      "concepts": [
+       "Immigration surged: about 25 million people arrived between 1880 and 1914, increasingly from Italy, Poland, Russia, Greece, and other parts of southern and eastern Europe, alongside Chinese, Japanese, and Mexican workers in the West. Ellis Island, opened in 1892, processed some 12 million arrivals, most of them poor and seeking industrial jobs.",
+       "Cities grew explosively and dangerously. New York's population passed 3.4 million by 1900, many families living in dark tenements with shared toilets and no running water. Jacob Riis documented these conditions in How the Other Half Lives in 1890, and reformers pushed for building codes, parks, and public health measures against cholera, tuberculosis, and fire.",
+       "Workers organized nationally for the first time. The Knights of Labor, led by Terence Powderly, claimed 700,000 members in 1886 and welcomed women and Black workers; the American Federation of Labor, founded in 1886 under Samuel Gompers, focused on skilled craft unions, higher wages, and the eight-hour day rather than broad social reform.",
+       "Strikes repeatedly ended in violence and defeat. The Great Railroad Strike of 1877 spread across the country and left more than 100 dead; the Haymarket affair in Chicago in 1886, where a bomb killed seven police officers, discredited radicals; and the Homestead strike of 1892 and Pullman strike of 1894 were broken by private guards, courts, and federal troops.",
+       "Employers held powerful legal tools: courts issued injunctions against strikes, upheld 'yellow-dog' contracts banning union membership, and treated boycotts as illegal conspiracies. Meanwhile nativist backlash produced the Chinese Exclusion Act of 1882, the first federal law barring immigration by nationality, renewed and extended for decades."
+      ],
+      "example": {
+       "q": "Why did the Pullman strike of 1894 fail even though it shut down rail traffic across much of the country?",
+       "steps": [
+        "Start with the cause: during the depression after the Panic of 1893, the Pullman Company cut wages by about 25 percent but refused to lower rents in its company town near Chicago, so workers walked out in May 1894.",
+        "Add the escalation: Eugene V. Debs's American Railway Union boycotted trains carrying Pullman cars, and within weeks about 125,000 railroad workers were out, paralyzing traffic from Chicago westward.",
+        "Note the federal response: Attorney General Richard Olney obtained a court injunction ordering the strikers to stop, on the grounds that they obstructed the mail, and President Grover Cleveland sent federal troops to Chicago over the objection of Illinois governor John Peter Altgeld.",
+        "Explain the turning point: with troops protecting strikebreakers and Debs jailed for contempt of court, the boycott collapsed; the Supreme Court upheld his conviction in In re Debs in 1895, endorsing injunctions against unions.",
+        "Conclude: the strike showed that a union could stop the nation's railroads but not overcome a federal government willing to use courts and soldiers for employers \u2014 a lesson that pushed many labor leaders toward political action as well as strikes."
+       ]
+      },
+      "practice": [
+       {
+        "q": "How did the Knights of Labor and the American Federation of Labor differ in membership and goals?",
+        "a": "The Knights of Labor tried to organize all workers, including women, Black workers, and the unskilled, and pursued broad reforms. The AFL under Samuel Gompers organized mainly skilled craft workers and focused on practical goals: higher wages, shorter hours, and union recognition."
+       },
+       {
+        "q": "What was the Chinese Exclusion Act of 1882, and what does it reveal about immigration politics?",
+        "a": "It barred Chinese laborers from immigrating for ten years and was repeatedly extended; it was the first federal law excluding immigrants by nationality or race. It reveals that welcome for immigrant labor coexisted with nativist fear, especially when workers competed for jobs during hard times."
+       }
+      ],
+      "takeaway": "Millions of immigrants built industrial America and crowded its cities, and workers built national unions to fight for an eight-hour day \u2014 but strikes from 1877 to 1894 showed how effectively employers, courts, and federal troops could defeat them."
+     },
+     {
+      "title": "Populism and Progressivism",
+      "intro": "Farmers squeezed by falling prices and city dwellers alarmed by corruption and unsafe food demanded that government do more. Their movements \u2014 Populism in the 1890s and Progressivism after 1900 \u2014 reshaped American politics, producing the income tax, direct election of senators, food and drug laws, and women's suffrage. This lesson explains what each movement wanted, how they differed, and which of their reforms still structure American life today, from the federal income tax and food-safety inspection to the direct election of senators and votes for women.",
+      "concepts": [
+       "Populism grew from farm distress: crop prices fell for decades after the Civil War while railroad rates, mortgage interest, and tariffs stayed high. The Farmers' Alliances organized cooperatives, and in 1892 the People's Party nominated James B. Weaver on the Omaha Platform, demanding free silver, a graduated income tax, government ownership of railroads, and direct election of senators.",
+       "The election of 1896 was Populism's climax and collapse. Democrat William Jennings Bryan, backed by Populists, campaigned on free silver with his 'Cross of Gold' speech, but Republican William McKinley, funded by business and promising sound money and tariffs, won 271 electoral votes to 176. The People's Party faded, though many of its ideas lived on.",
+       "Progressivism was broader and more urban: middle-class reformers, journalists called muckrakers, and politicians in both parties attacked corruption and monopoly. Upton Sinclair's The Jungle in 1906 exposed meatpacking filth and helped pass the Pure Food and Drug Act and Meat Inspection Act that same year.",
+       "Presidents Theodore Roosevelt and Woodrow Wilson turned reform into federal policy. Roosevelt broke up the Northern Securities railroad trust in 1904, set aside about 230 million acres for conservation, and mediated the 1902 anthracite coal strike. Wilson's New Freedom produced the Federal Reserve Act of 1913, the Clayton Antitrust Act, and the Federal Trade Commission in 1914.",
+       "Democratic reforms changed who governed: the Seventeenth Amendment in 1913 provided direct election of senators, states adopted the initiative, referendum, and recall, cities experimented with commission government, and the Nineteenth Amendment in 1920 granted women the vote after a campaign stretching back to Seneca Falls in 1848. The Sixteenth Amendment in 1913 authorized the federal income tax."
+      ],
+      "example": {
+       "q": "A historian says Progressivism succeeded where Populism failed, yet adopted much of the Populist program. Explain how both halves of that claim can be true.",
+       "steps": [
+        "List the overlap: graduated income tax, direct election of senators, regulation of railroads and trusts, and easier credit for farmers all appeared in the Omaha Platform of 1892 and became law under Progressive-era presidents and Congresses.",
+        "Note the difference in coalition: Populists were mainly farmers in the South and West and were easily painted as radical, especially over free silver and government ownership of railroads; Progressives drew urban middle-class voters, professionals, and reformers in both major parties.",
+        "Add the difference in method: Progressives worked through investigations, expert commissions, courts, and executive power \u2014 Roosevelt's trust-busting and Wilson's Federal Reserve \u2014 rather than building a third party that split the opposition vote as in 1896.",
+        "Acknowledge the limits: Progressives dropped the most radical Populist demands, such as government ownership of railroads and the subtreasury plan, and often ignored racial justice; Wilson segregated federal offices, and lynching went unaddressed by federal law.",
+        "Conclude: Populism lost as a party but won as an agenda, once a broader, urban coalition repackaged its reforms in more moderate form \u2014 a common pattern in American reform politics."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Name three reforms demanded by Populists in 1892 that later became law, and give the approximate date of each.",
+        "a": "A graduated income tax (Sixteenth Amendment, 1913), direct election of U.S. senators (Seventeenth Amendment, 1913), and stronger federal regulation of railroads and trusts (Hepburn Act, 1906; Clayton Act and Federal Trade Commission, 1914)."
+       },
+       {
+        "q": "How did muckraking journalism contribute to Progressive reform? Give one example.",
+        "a": "Muckrakers investigated and publicized abuses so voters demanded action. Upton Sinclair's The Jungle in 1906 described filthy Chicago meatpacking; public outrage helped Congress pass the Pure Food and Drug Act and Meat Inspection Act that year."
+       }
+      ],
+      "takeaway": "Populists of the 1890s demanded farm relief, free silver, and democratic reform and lost as a party; Progressives after 1900, with a broader urban coalition, enacted much of that agenda \u2014 income tax, direct election of senators, food safety, and women's suffrage."
+     },
+     {
+      "title": "The Spanish-American War and Empire",
+      "intro": "In 1898 the United States fought a short war with Spain and emerged holding an overseas empire: Puerto Rico, Guam, and the Philippines, with Cuba under American supervision. The war marked a turning point from a continental republic to a world power, and it forced Americans to argue over whether empire fit their own democratic principles. This lesson explains why the war happened, how it was fought, and why governing the Philippines proved far harder than winning it, a pattern that would recur whenever American ideals of self-government collided with the demands of ruling other peoples.",
+      "concepts": [
+       "Cuba's revolt against Spain, begun in 1895, drew American sympathy and investment concerns, while 'yellow journalism' by Joseph Pulitzer and William Randolph Hearst inflamed public opinion. When the battleship Maine exploded in Havana harbor on February 15, 1898, killing 266 sailors, many Americans blamed Spain, though later investigations suggested an internal explosion.",
+       "Congress declared war in April 1898 after Spain rejected an ultimatum to leave Cuba; the Teller Amendment promised the United States would not annex Cuba. The war lasted about ten weeks: Commodore George Dewey destroyed Spain's Pacific fleet at Manila Bay on May 1, and Theodore Roosevelt's Rough Riders gained fame at San Juan Hill in Cuba on July 1.",
+       "The Treaty of Paris, signed December 10, 1898, gave the United States Puerto Rico and Guam outright and the Philippines for a payment of $20 million, while Cuba became nominally independent. The Platt Amendment of 1901 then gave Washington the right to intervene in Cuba and lease Guantanamo Bay, limiting Cuban sovereignty for decades.",
+       "Annexing the Philippines sparked a fierce debate. Imperialists such as Senator Albert Beveridge argued for markets, naval bases, and a civilizing mission; the Anti-Imperialist League, including Mark Twain and Andrew Carnegie, argued that ruling Filipinos without consent betrayed the Declaration of Independence. The Senate ratified the treaty by only one vote more than the required two-thirds.",
+       "Filipinos under Emilio Aguinaldo, who had fought Spain expecting independence, turned to war against the United States in 1899. The Philippine-American War lasted until 1902 and beyond, cost more than 4,000 American and at least 200,000 Filipino lives, mostly civilians from disease and famine, and included atrocities and concentration camps that damaged America's claim to benevolent rule."
+      ],
+      "example": {
+       "q": "Why did the United States promise not to annex Cuba in the Teller Amendment but annex the Philippines in the Treaty of Paris?",
+       "steps": [
+        "Start with Cuba's position: the war began publicly as a fight to free Cuba from Spain, American sugar interests wanted stability rather than annexation, and many in Congress feared adding a large Spanish-speaking, Catholic, and racially mixed population as citizens.",
+        "Add the strategic and economic arguments for the Philippines: Dewey's victory left American forces in possession, and imperialists argued the islands were a gateway to trade with China, a naval base in the Pacific, and too valuable to return to Spain or leave to Germany or Japan.",
+        "Note the racial and ideological framing: supporters described Filipinos as unready for self-government and needing American tutelage, an argument President William McKinley echoed in claiming the United States must 'uplift and civilize' them.",
+        "Contrast the legal result: Cuba received formal independence constrained by the Platt Amendment's intervention right and Guantanamo lease, while the Philippines became a colony whose people were U.S. nationals but not citizens, governed by appointed officials.",
+        "Conclude: the difference reflected a mix of the war's stated purpose, business and naval interests, and racial assumptions about who could be trusted with independence \u2014 producing a republic that freed one people on paper while ruling another by force."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What role did the sinking of the Maine play in bringing on war, and what is now believed about its cause?",
+        "a": "The explosion on February 15, 1898, killing 266 sailors, inflamed American opinion and the cry 'Remember the Maine' pushed Congress toward war. Later investigations, including a 1976 naval study, concluded an internal fire in a coal bunker likely ignited the magazine, not a Spanish mine."
+       },
+       {
+        "q": "Give one argument imperialists made for annexing the Philippines and one argument anti-imperialists made against it.",
+        "a": "Imperialists argued the islands provided markets, a Pacific naval base, and a duty to civilize and Christianize Filipinos. Anti-imperialists argued governing a people without their consent violated the Declaration of Independence and would corrupt American democracy and entangle the country in foreign wars."
+       }
+      ],
+      "takeaway": "The Spanish-American War of 1898 made the United States an overseas empire with Puerto Rico, Guam, and the Philippines, but the brutal war to hold the Philippines exposed the contradiction between American democratic ideals and colonial rule."
+     },
+     {
+      "title": "World War I and Its Aftermath",
+      "intro": "When war broke out in Europe in 1914, most Americans wanted no part of it. By 1917 German submarine warfare and a secret German proposal to Mexico pushed President Woodrow Wilson to ask Congress for war, promising to make the world safe for democracy. This lesson explains why the United States entered, how it mobilized and fought, and why Wilson's peace plan largely failed at home even as American power reshaped the world and the country began its long, uneasy role as a leading power in international affairs.",
+      "concepts": [
+       "The war began after the assassination of Archduke Franz Ferdinand in Sarajevo on June 28, 1914, and the alliance system drew in Austria-Hungary, Germany, Russia, France, and Britain. Trench warfare on the Western Front produced slaughter on an industrial scale, including more than a million casualties at the Somme in 1916, with little movement for years.",
+       "Wilson kept the United States neutral from 1914 to 1917 while American trade and loans favored the Allies. Germany's resumption of unrestricted submarine warfare in early 1917, following the sinking of the Lusitania in 1915 with 128 Americans aboard, and the Zimmermann telegram proposing a German-Mexican alliance, convinced Wilson to seek a declaration of war on April 6, 1917.",
+       "Mobilization transformed the home front: the Selective Service Act of 1917 registered 24 million men and drafted about 2.8 million; federal agencies directed food, fuel, and industry; and women and Black workers entered war jobs in large numbers, accelerating the Great Migration of African Americans from the rural South to northern cities. The Espionage Act of 1917 and Sedition Act of 1918 punished dissent, and Eugene Debs was imprisoned for an antiwar speech.",
+       "American troops, about 2 million of whom reached France under General John J. Pershing, helped stop Germany's spring offensive in 1918 and joined the Meuse-Argonne offensive that fall. About 53,000 Americans died in combat and a similar number from disease, notably the influenza pandemic of 1918, which killed an estimated 675,000 people in the United States.",
+       "Wilson's Fourteen Points of January 1918 called for open diplomacy, freedom of the seas, self-determination, and a League of Nations. The Treaty of Versailles imposed reparations and the war-guilt clause on Germany and created the League, but the U.S. Senate, led by Henry Cabot Lodge, rejected the treaty in 1919 and 1920 over fears it would commit American troops without Congress's consent, so the United States never joined the League."
+      ],
+      "example": {
+       "q": "Wilson said America fought to 'make the world safe for democracy.' Judging by the peace settlement and events at home, how far did the war achieve that aim?",
+       "steps": [
+        "Start with what was achieved: Germany's empire fell, new democracies appeared in Poland, Czechoslovakia, and elsewhere, and the League of Nations embodied Wilson's idea of collective security, even without the United States.",
+        "Add the treaty's harshness: reparations eventually set at 132 billion gold marks, loss of territory and colonies, and the war-guilt clause humiliated Germany and fed resentment that extremists later exploited, contradicting Wilson's call for a peace without victory.",
+        "Note the limits of self-determination: colonial peoples in Asia and Africa, and the Vietnamese petitioner Ho Chi Minh in Paris, were ignored, while Britain and France kept and expanded their empires through League mandates.",
+        "Turn to the home front: the Espionage and Sedition Acts jailed dissenters, the Palmer Raids of 1919 deported radicals, and returning Black soldiers faced race riots in the Red Summer of 1919, even as women won the Nineteenth Amendment in 1920.",
+        "Conclude: the war destroyed old empires and spread democratic language worldwide, but the punitive peace, colonial continuity, and repression at home meant Wilson's aim was at best partly realized \u2014 and Senate rejection of the League left the new order without its chief sponsor."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Name two events in early 1917 that pushed the United States toward war with Germany.",
+        "a": "Germany resumed unrestricted submarine warfare on February 1, 1917, sinking American merchant ships, and Britain revealed the Zimmermann telegram, in which Germany proposed that Mexico ally with it and recover Texas, New Mexico, and Arizona if the United States entered the war."
+       },
+       {
+        "q": "Why did the Senate reject the Treaty of Versailles even though Wilson had negotiated it?",
+        "a": "Many senators, led by Henry Cabot Lodge, feared Article 10 of the League covenant would oblige the United States to defend other members and send troops without Congress declaring war. Wilson refused compromise reservations, and the treaty failed to reach the required two-thirds in 1919 and 1920."
+       }
+      ],
+      "takeaway": "The United States entered World War I in 1917 over submarine warfare and the Zimmermann telegram, mobilized millions, and helped defeat Germany \u2014 but the Senate rejected Wilson's League of Nations, leaving his vision of a democratic peace unfinished."
+     }
     ]
    },
    {
     "module_title": "The Roaring Twenties and the Great Depression",
     "lessons": [
-     "Prosperity and Its Limits in the 1920s",
-     "Cultural Change: Jazz, Radio, Women",
-     "The Crash and the Depression",
-     "The New Deal: Programs and Critics",
-     "World War II: Home Front and Front Lines"
+     {
+      "title": "Prosperity and Its Limits in the 1920s",
+      "intro": "The 1920s are remembered as a decade of prosperity: new cars, new radios, new suburbs, and a stock market that seemed to climb forever. Behind that image stood a real economic transformation, as mass production made consumer goods cheap and credit made them reachable. Yet the prosperity was uneven and fragile \u2014 farmers were struggling, wages lagged behind profits, and speculation inflated stock prices far beyond real value. This lesson explains what drove the boom, who it left out, and why its foundations were weaker than they looked.",
+      "concepts": [
+       "Mass production powered the boom: Henry Ford's moving assembly line cut the price of a Model T from $850 in 1908 to under $300 by the mid-1920s, and by 1929 the United States produced about 5 million automobiles a year, more than the rest of the world combined. Auto making pulled steel, glass, rubber, and road building along with it.",
+       "A consumer economy grew around new goods and new credit: by 1929 about 40 percent of American homes had a radio, refrigerators and washing machines spread through middle-class kitchens, and installment buying let families purchase cars and appliances with a small down payment. Advertising, department stores, and chain stores taught Americans to want, and to buy on time.",
+       "Business dominated politics: Presidents Warren G. Harding, Calvin Coolidge, and Herbert Hoover favored low taxes, weak regulation, and high tariffs such as the Fordney-McCumber Tariff of 1922. Treasury Secretary Andrew Mellon cut the top income tax rate from 73 percent to 24 percent, arguing that prosperity at the top would spread through the whole economy.",
+       "Farmers were largely left out: wartime demand had encouraged farmers to borrow and plant more, but after 1920 crop prices collapsed \u2014 wheat fell from about $2.50 a bushel in 1920 to under $1 by the late decade \u2014 while debts and taxes stayed high. Farm income fell steadily, rural banks failed by the hundreds, and bills to aid farmers, such as the McNary-Haugen plan, were vetoed twice by Coolidge.",
+       "The prosperity rested on shaky ground: the top 1 percent of Americans received about a quarter of all income by 1929, wages for industrial workers rose far more slowly than corporate profits, and consumers sustained spending by piling up debt. On Wall Street, buyers could purchase stock with only 10 percent down 'on margin,' pushing prices to levels no company's earnings could justify."
+      ],
+      "example": {
+       "q": "A 1928 magazine cover calls the United States 'the most prosperous nation in history.' Using farmers, wage earners, and stock buyers, explain why that claim was only partly true.",
+       "steps": [
+        "Start with what was real: production, car ownership, electrification, and middle-class consumption all reached records, and unemployment stayed low. For urban consumers and business owners, the prosperity was genuine.",
+        "Check the farm belt: crop prices had collapsed after 1920, farm debts remained at wartime levels, and hundreds of rural banks failed during the decade. A large part of the country was already in a depression while the cities celebrated.",
+        "Check wages against profits: productivity rose sharply as factories mechanized, but workers' pay rose only modestly, so ordinary families could not buy back everything the economy produced without borrowing. Installment debt papered over the gap between production and purchasing power.",
+        "Check the stock market: margin buying at 10 percent down let speculation, not earnings, set prices. That kind of market looks rich on paper while resting on borrowed money that vanishes the moment prices fall.",
+        "Conclude: the claim described the visible top of the economy. Underneath were farm distress, unequal income, heavy consumer debt, and a speculative market \u2014 prosperity that was real for some Americans and fragile for the nation."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why were farmers struggling during a decade famous for prosperity?",
+        "a": "During World War I farmers borrowed to expand production for high wartime prices. After 1920, European farms recovered, demand fell, and crop prices collapsed \u2014 wheat dropped from about $2.50 to under $1 a bushel \u2014 while farmers' debts, taxes, and equipment costs stayed high. Overproduction kept prices low all decade, and federal aid bills were vetoed."
+       },
+       {
+        "q": "What was buying stock 'on margin,' and why was it dangerous?",
+        "a": "It meant buying shares with only about 10 percent cash down and borrowing the other 90 percent from a broker. It was dangerous because a small fall in price wiped out the buyer's stake and triggered a 'margin call' demanding repayment, forcing sales that pushed prices down further and turned declines into crashes."
+       }
+      ],
+      "takeaway": "The 1920s boom was built on mass production, consumer credit, and pro-business politics \u2014 but farmers, low wages, concentrated income, and margin speculation meant the prosperity was uneven and fragile."
+     },
+     {
+      "title": "Cultural Change: Jazz, Radio, Women",
+      "intro": "The 1920s changed not only what Americans bought but how they lived, dressed, danced, and thought about themselves. Radio carried the same voices into millions of homes, jazz moved Black music to the center of popular culture, and young women claimed new freedoms in work, dress, and voting. At the same time, many Americans pushed back \u2014 defending Prohibition, restricting immigration, and reviving the Ku Klux Klan. This lesson explains the decade's cultural transformation and the conflicts it provoked.",
+      "concepts": [
+       "Radio created a shared national culture: commercial broadcasting began in 1920 with Pittsburgh's KDKA, and by 1929 some 40 percent of households owned a set. Networks such as NBC (1926) and CBS (1927) carried news, sports, comedy, and advertising into living rooms, so a farmer in Kansas and a clerk in Chicago heard the same programs on the same night.",
+       "Jazz, born in Black New Orleans, became the decade's signature music as the Great Migration carried musicians like Louis Armstrong and Duke Ellington to Chicago and New York. White audiences packed clubs like Harlem's Cotton Club, records and radio spread the sound nationwide, and the Harlem Renaissance \u2014 writers such as Langston Hughes and Zora Neale Hurston \u2014 made Black art a national force.",
+       "Women's lives changed visibly: the Nineteenth Amendment granted women's suffrage in 1920, more women worked in offices and professions, and the 'flapper' style \u2014 short hair, shorter skirts, makeup, cigarettes \u2014 symbolized a younger generation rejecting Victorian rules. Margaret Sanger's birth-control movement also gained ground, though most women's work and pay remained unequal.",
+       "Prohibition tried to legislate morality and instead fed organized crime: the Eighteenth Amendment banned alcohol from 1920 to 1933, but speakeasies flourished, bootleggers like Chicago's Al Capone grew rich, and enforcement corrupted police and politicians. Repeal came with the Twenty-First Amendment in 1933, the only amendment ever to cancel another.",
+       "Fear of change produced a backlash: the Immigration Act of 1924 cut immigration sharply and all but barred Asian newcomers, the revived Ku Klux Klan claimed some 4 million members at its mid-decade peak, and the 1925 Scopes Trial in Tennessee pitted evolution against fundamentalist religion. The decade's modernity and its reaction grew up together."
+      ],
+      "example": {
+       "q": "Historians call the 1920s both 'modern' and 'reactionary.' Use jazz, women's suffrage, and the Immigration Act of 1924 to show how both labels fit.",
+       "steps": [
+        "Start with jazz: a Black art form became the nation's popular music, spread by records and radio to white audiences who danced to it nightly. That was a genuine cultural breakthrough \u2014 and a sign that mass media was dissolving older regional and racial boundaries, at least on the dance floor.",
+        "Add women's suffrage: the Nineteenth Amendment in 1920 capped a seventy-year campaign, and the flapper generation pressed further into work, dress, and social freedom. Politically and personally, women's place in American life was being renegotiated.",
+        "Now the other side: the Immigration Act of 1924 deliberately favored northern and western Europeans and nearly shut the door on southern and eastern Europeans and Asians, declaring that the nation's character needed protection from newcomers.",
+        "Notice the pattern: the same decade that welcomed new music and new voters also revived the Klan, enforced Prohibition, and put a teacher on trial for teaching evolution. Change and the fear of change were two halves of one story.",
+        "Conclude: 'modern' describes the decade's technology, music, and expanding freedoms; 'reactionary' describes the organized resistance those changes provoked. Both are true at once, which is what makes the 1920s a turning point rather than a simple party."
+       ]
+      },
+      "practice": [
+       {
+        "q": "How did radio change American culture in the 1920s?",
+        "a": "It gave millions of households the same news, sports, music, and advertising at the same time, creating a shared national culture for the first time. Networks like NBC and CBS standardized entertainment and speech, weakened regional isolation, and made national advertising \u2014 and national celebrities \u2014 possible."
+       },
+       {
+        "q": "What did Prohibition accomplish, and what did it fail to accomplish?",
+        "a": "It reduced legal alcohol sales and, for a time, drinking in some places, but it failed to stop drinking overall. Instead it created speakeasies, enriched bootleggers like Al Capone, corrupted law enforcement, and made lawbreaking fashionable, until repeal by the Twenty-First Amendment in 1933."
+       }
+      ],
+      "takeaway": "Radio, jazz, and women's new freedoms made the 1920s a cultural turning point \u2014 while Prohibition, immigration restriction, and the revived Klan showed how fiercely many Americans resisted the change."
+     },
+     {
+      "title": "The Crash and the Depression",
+      "intro": "In October 1929 the stock market collapsed, and within a few years the United States sank into the worst economic disaster in its history. Banks failed by the thousands, a quarter of the workforce lost its jobs, and families lined up for bread in the richest country on earth. This lesson explains how a stock market crash became a full depression, why government policy made it worse before it got better, and what the Great Depression did to ordinary American lives.",
+      "concepts": [
+       "The crash came in waves: after peaking in September 1929, the market fell sharply on 'Black Thursday,' October 24, and then collapsed on 'Black Tuesday,' October 29, when some 16 million shares changed hands. By mid-1932 the Dow Jones average had lost nearly 90 percent of its 1929 value, and margin buyers were wiped out first.",
+       "The crash became a depression through the banks: as loans soured and depositors panicked, about 9,000 banks failed between 1930 and 1933, destroying the savings of millions who had never owned a stock. Each failure cut credit further, so businesses could not borrow, cut production, and laid off workers, whose lost wages cut demand again \u2014 a downward spiral.",
+       "By 1933 unemployment reached about 25 percent, industrial production had fallen by more than half from 1929, and roughly 13 million people were out of work. Farmers faced the Dust Bowl as drought and dust storms stripped the Great Plains, driving some 2.5 million people, the 'Okies,' west toward California.",
+       "President Herbert Hoover believed recovery required balanced budgets and voluntary cooperation, so he resisted direct federal relief, raised taxes in 1932, and signed the Smoot-Hawley Tariff of 1930, which raised duties on imports and provoked retaliation that strangled world trade. His Reconstruction Finance Corporation lent to banks and railroads, but help rarely reached the unemployed.",
+       "The human cost reshaped American expectations: shantytowns nicknamed 'Hoovervilles' spread through city parks, breadlines and soup kitchens became fixtures, and in 1932 some 20,000 unemployed veterans, the Bonus Army, marched on Washington and were driven out by federal troops. By the election of 1932, voters were ready to try something entirely different."
+      ],
+      "example": {
+       "q": "The stock market crash of 1929 wiped out investors, but most Americans owned no stock. Explain how the crash still produced 25 percent unemployment by 1933.",
+       "steps": [
+        "Start with the banks: banks had lent heavily to stock buyers and to businesses and farmers. When share prices collapsed and loans went bad, depositors rushed to withdraw cash, and about 9,000 banks failed by 1933, taking depositors' savings with them.",
+        "Follow the credit freeze: surviving banks stopped lending, so businesses could not finance inventories or payrolls. Factories cut production \u2014 industrial output fell by more than half \u2014 and laid off workers by the millions.",
+        "Add the demand spiral: laid-off workers stopped buying, which forced more businesses to cut back and lay off more workers. Falling prices made debts heavier in real terms, so farmers and homeowners defaulted even when they still had some income.",
+        "Note the policy errors: the Smoot-Hawley Tariff choked foreign trade, the Federal Reserve raised interest rates in 1931 to defend the gold standard, and Hoover's balanced-budget policy withdrew government spending exactly when private spending had collapsed.",
+        "Conclude: the crash was the trigger, not the whole cause. Bank failures, collapsing credit, falling demand, and contractionary policy turned a market collapse into a depression that reached people who had never seen a stock certificate."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Why did bank failures hurt people who had never invested in the stock market?",
+        "a": "Because ordinary families kept their savings in banks, and there was no federal deposit insurance. When about 9,000 banks failed between 1930 and 1933, depositors lost their savings entirely, and the surviving banks' refusal to lend starved businesses of credit, causing layoffs far beyond Wall Street."
+       },
+       {
+        "q": "Name two government policies that made the Depression worse, and explain how.",
+        "a": "The Smoot-Hawley Tariff of 1930 raised import duties, prompting foreign retaliation that collapsed world trade. The Federal Reserve's decision to raise interest rates in 1931, and Hoover's tax increases to balance the budget, withdrew money and spending from an economy that was already contracting."
+       }
+      ],
+      "takeaway": "The 1929 crash became the Great Depression through bank failures, collapsing credit and demand, and policies that tightened when they should have loosened \u2014 leaving a quarter of Americans jobless by 1933."
+     },
+     {
+      "title": "The New Deal: Programs and Critics",
+      "intro": "Franklin D. Roosevelt took office in March 1933 with banks closing and a quarter of the nation unemployed, promising 'a new deal for the American people.' Over the next eight years his administration created dozens of programs \u2014 relief for the jobless, jobs building dams and roads, insurance for bank deposits and old age \u2014 that permanently expanded the federal government's role. This lesson explains what the New Deal built, how it changed American politics, and why critics attacked it from both right and left.",
+      "concepts": [
+       "The First Hundred Days attacked the emergency: Roosevelt declared a bank holiday, Congress passed the Emergency Banking Act, and the Glass-Steagall Act created the Federal Deposit Insurance Corporation (FDIC), which ended bank runs by guaranteeing deposits. The Civilian Conservation Corps put some 3 million young men to work planting trees and building parks, and the Agricultural Adjustment Act paid farmers to cut production to raise prices.",
+       "Relief and jobs programs followed at scale: the Works Progress Administration (WPA), created in 1935, employed about 8.5 million people over its life building roads, schools, bridges, and airports, while the Tennessee Valley Authority built dams that brought flood control and cheap electricity to one of the nation's poorest regions. Federal spending replaced charity as the nation's safety net.",
+       "The Second New Deal of 1935 added lasting reforms: the Social Security Act created old-age pensions, unemployment insurance, and aid to dependent children; the Wagner Act guaranteed workers the right to unionize and bargain collectively, and union membership surged; and the Fair Labor Standards Act of 1938 set a minimum wage and banned most child labor.",
+       "The New Deal realigned politics: Roosevelt's coalition joined urban workers, farmers, Southerners, immigrants, and \u2014 for the first time in large numbers \u2014 Black voters, who began shifting from the party of Lincoln to the Democrats. He won four elections, and Americans came to expect the federal government to act in a crisis, an expectation that has never disappeared.",
+       "Critics attacked from both directions: conservatives and business leaders called the New Deal socialist, the Supreme Court struck down the National Industrial Recovery Act and the first Agricultural Adjustment Act in 1935\u201336, and Roosevelt's 1937 plan to 'pack' the Court with new justices failed. From the left, Senator Huey Long's 'Share Our Wealth' plan and Dr. Francis Townsend's pension movement said Roosevelt had not gone nearly far enough."
+      ],
+      "example": {
+       "q": "The New Deal never fully ended the Depression \u2014 unemployment was still about 15 percent in 1939. Why is it still considered a turning point in American history?",
+       "steps": [
+        "Start with what it did accomplish: it stopped the collapse, restored confidence in banks through the FDIC, put millions to work through the CCC and WPA, and raised farm prices. The economy grew after 1933, even if it did not fully recover.",
+        "Look at the permanent institutions: Social Security, deposit insurance, securities regulation through the SEC, labor rights under the Wagner Act, and the minimum wage all outlived the emergency and still structure American life.",
+        "Consider the change in expectations: before 1933, relief was a local and private matter; after the New Deal, Americans expected the federal government to insure deposits, support the elderly, and fight unemployment. That expectation is itself a historical turning point.",
+        "Add the political realignment: Roosevelt's coalition made the Democrats the majority party for a generation and brought Black voters, union members, and urban ethnics into a lasting alliance.",
+        "Conclude: the New Deal's importance lies less in ending the Depression \u2014 World War II spending did that \u2014 than in rebuilding the relationship between citizens and the federal government, a settlement every later president has worked within."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What did the Social Security Act of 1935 create, and why was it revolutionary?",
+        "a": "It created old-age pensions funded by payroll taxes, unemployment insurance run with the states, and aid to dependent children and the disabled. It was revolutionary because the federal government accepted permanent responsibility for economic security in old age and joblessness, rather than leaving it to family, charity, or local poor relief."
+       },
+       {
+        "q": "How did critics on the right and the left each attack the New Deal?",
+        "a": "Conservatives and business groups argued it was unconstitutional, wasteful, and a step toward socialism, and the Supreme Court struck down several early programs. Critics on the left, like Huey Long with 'Share Our Wealth' and Francis Townsend with his pension plan, argued Roosevelt had done too little for the poor and left wealth too concentrated."
+       }
+      ],
+      "takeaway": "The New Deal relieved the Depression's worst suffering and permanently expanded the federal government \u2014 deposit insurance, Social Security, labor rights \u2014 while drawing fire from conservatives who called it socialism and populists who wanted far more."
+     },
+     {
+      "title": "World War II: Home Front and Front Lines",
+      "intro": "World War II transformed the United States more completely than any event since the Civil War. Attacked at Pearl Harbor in December 1941, the nation mobilized 16 million men and women in uniform, converted its factories into an 'arsenal of democracy,' and fought across Europe and the Pacific. At home, women entered the workforce in record numbers, while Japanese Americans were imprisoned in internment camps. This lesson explains how America fought the war abroad and how the war remade life at home.",
+      "concepts": [
+       "The war began for the United States with Japan's surprise attack on Pearl Harbor, Hawaii, on December 7, 1941, which killed more than 2,400 Americans and sank or damaged much of the Pacific Fleet. Congress declared war the next day, Germany declared war on the United States on December 11, and a nation that had debated isolationism united almost overnight.",
+       "American industry decided much of the war: factories converted from cars to tanks and planes, shipyards launched vessels faster than U-boats could sink them, and the United States produced some 300,000 aircraft and supplied allies through Lend-Lease \u2014 about $50 billion in aid, above all to Britain and the Soviet Union. Unemployment, still high in 1940, virtually disappeared by 1943.",
+       "The home front opened doors and closed others: some 6 million women entered the workforce, symbolized by 'Rosie the Riveter,' and more than a million Black workers migrated to defense jobs, pressing for the Fair Employment Practices Committee Roosevelt created in 1941. At the same time, Executive Order 9066 forced about 120,000 Japanese Americans, most of them citizens, into internment camps for the duration.",
+       "On the front lines, the turning points came in sequence: the Navy's victory at Midway in June 1942 halted Japanese expansion in the Pacific, American and British forces landed in North Africa that November, and on D-Day, June 6, 1944, some 156,000 Allied troops landed in Normandy to begin the liberation of Western Europe. Island-hopping campaigns carried the Pacific war toward Japan through Iwo Jima and Okinawa in 1945.",
+       "The war ended in 1945 with Germany's surrender in May, after Hitler's suicide, and Japan's surrender in September, following the atomic bombings of Hiroshima on August 6 and Nagasaki on August 9. About 405,000 Americans died in service, and the United States emerged as one of two superpowers, with an economy, a military, and global responsibilities it had never held before."
+      ],
+      "example": {
+       "q": "Why do historians say the United States won World War II as much in its factories as on its battlefields?",
+       "steps": [
+        "Start with scale: American plants produced roughly 300,000 aircraft, 86,000 tanks, and millions of trucks and rifles during the war \u2014 output no Axis country could match, built by an economy that had been idle a decade earlier.",
+        "Add Lend-Lease: about $50 billion in American weapons, food, and trucks went to Britain and the Soviet Union, keeping both in the fight during the years when Germany seemed unstoppable. Soviet armies rode to Berlin partly in American trucks.",
+        "Consider logistics: victory in places like Normandy depended on landing craft, fuel pipelines, and supply ships, all manufactured in American yards. The Liberty ship program built cargo vessels in weeks, replacing tonnage faster than U-boats could sink it.",
+        "Note the workforce behind it: 16 million served in uniform while women, older workers, and Black migrants filled the factories, ending the Depression's unemployment and proving the economy could employ everyone when the government demanded it.",
+        "Conclude: American soldiers fought bravely at Midway, Normandy, and Okinawa, but they fought with overwhelming material superiority. Production turned American economic power into military power, and that is why the factories share the credit for victory."
+       ]
+      },
+      "practice": [
+       {
+        "q": "How did World War II change opportunities for American women and Black workers?",
+        "a": "About 6 million women entered paid work, many in heavy industry jobs previously closed to them, and over a million Black workers moved to defense-industry cities for better wages. Roosevelt's Fair Employment Practices Committee (1941) was a first federal step against job discrimination, though women were pushed out of many jobs after the war and segregation in the armed forces lasted until 1948."
+       },
+       {
+        "q": "What was Japanese American internment, and what justified it at the time?",
+        "a": "Under Executive Order 9066 in 1942, about 120,000 Japanese Americans \u2014 two-thirds of them U.S. citizens \u2014 were forced from West Coast homes into guarded camps for most of the war. The government claimed military necessity after Pearl Harbor, but no case of espionage or sabotage by a Japanese American was ever proven, and the policy is now recognized as driven by racial prejudice and wartime panic."
+       }
+      ],
+      "takeaway": "World War II united the nation after Pearl Harbor, turned American industry into the arsenal of democracy, opened work to women and Black migrants while imprisoning Japanese Americans, and left the United States a superpower."
+     }
     ]
    },
    {
     "module_title": "The Cold War and Civil Rights",
     "lessons": [
-     "Origins of the Cold War",
-     "Containment, Korea and Vietnam",
-     "The Civil Rights Movement",
-     "The Great Society and Its Limits",
-     "The 1960s: Culture, Protest, Backlash"
+     {
+      "title": "Origins of the Cold War",
+      "intro": "In 1945 the United States and the Soviet Union stood together as the victors of World War II; within four years they were locked in a global rivalry that would last nearly half a century. No single decision caused the Cold War. It grew from clashing ideas about security, freedom, and the future of Europe, made sharper by atomic weapons and the collapse of the old European empires. This lesson explains how wartime alliance turned into confrontation, and how containment, aid, and alliances divided the world into rival camps.",
+      "concepts": [
+       "The wartime alliance was already strained before the shooting stopped. At Yalta in February 1945, Franklin D. Roosevelt, Winston Churchill, and Joseph Stalin agreed to divide Germany into occupation zones and promised free elections in Eastern Europe, but they meant different things by those words. At Potsdam in July and August 1945, new president Harry S. Truman pressed Stalin harder, while Soviet armies already occupied much of Eastern Europe.",
+       "Stalin wanted a buffer of friendly states between the Soviet Union and Germany, which had invaded Russia twice in thirty years. By 1947 and 1948, communist governments backed by Moscow had taken power in Poland, Hungary, Romania, Bulgaria, and Czechoslovakia, where a coup in February 1948 ended the last real democracy in the region. To Washington this looked less like defense than like expansion, and Winston Churchill warned in March 1946 that an 'iron curtain' had descended across Europe.",
+       "American diplomat George F. Kennan supplied the theory that shaped the U.S. response in his Long Telegram of February 1946. Kennan argued that Soviet leaders saw the world as a struggle between capitalism and socialism, would push wherever they met weakness, and would stop where they met firm resistance. The policy that followed, containment, aimed not to liberate Eastern Europe by force but to prevent communism from spreading further.",
+       "Containment quickly became money and military aid. In the Truman Doctrine of March 12, 1947, Truman asked Congress for 400 million dollars to help Greece and Turkey resist communist pressure, declaring that the United States would support free peoples resisting subjugation. Three months later, Secretary of State George Marshall proposed the Marshall Plan, which sent about 13 billion dollars to rebuild Western Europe between 1948 and 1952 and tie its recovery to the United States.",
+       "By 1949 the division was formal and armed. The Soviet blockade of West Berlin from June 1948 to May 1949 failed when American and British planes airlifted more than 2.3 million tons of supplies, and in April 1949 the United States and eleven partners founded NATO, its first peacetime military alliance. The Soviet Union tested an atomic bomb in August 1949, and Mao Zedong proclaimed the People's Republic of China on October 1, 1949, convincing many Americans that communism was advancing on a world scale."
+      ],
+      "example": {
+       "q": "Historians still debate who started the Cold War. Using the events of 1945 to 1949, explain why both an American and a Soviet leader could honestly believe the other side was the aggressor.",
+       "steps": [
+        "Start from the Soviet view of security: Germany had invaded in 1914 and again in 1941, killing an estimated 27 million Soviet citizens, so Stalin wanted friendly governments in Eastern Europe as a shield. From Moscow, American atomic bombs, bases around the Soviet periphery, and the Marshall Plan looked like encirclement by a rich capitalist power.",
+        "Then take the American view: Washington had agreed at Yalta to free elections, yet by 1948 every Eastern European state had a communist government installed or protected by Soviet power. To Truman and his advisers, that was not a shield but the first stage of expansion, and Greece, Turkey, and Berlin seemed to be next.",
+        "Note that each side's defensive move read as offensive to the other. The Truman Doctrine and NATO were meant in Washington to deter further expansion; in Moscow they confirmed that the United States was organizing an anti-Soviet bloc, which justified tightening control in the East.",
+        "Add the atomic monopoly: the United States held the bomb alone from 1945 to 1949, which made American talk of peace sound threatening in Moscow, while Soviet secrecy and espionage to steal atomic secrets made Washington fear the worst about Soviet intentions.",
+        "Conclude that the Cold War had no single author. Two powers with incompatible ideas of security, each acting on real fears and real grievances, built a rivalry in which every precaution by one side became evidence of aggression to the other."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What did containment mean in practice, and what did it deliberately not attempt?",
+        "a": "Containment meant blocking the further spread of communism through aid, alliances, and, if necessary, military force, as in the Truman Doctrine, the Marshall Plan, and NATO. It deliberately did not attempt to roll back communism where it already ruled, such as Eastern Europe, because that would have risked a direct war with the Soviet Union."
+       },
+       {
+        "q": "Why did the Berlin Airlift matter beyond feeding West Berliners?",
+        "a": "It showed that the United States would sustain a costly, nonviolent effort rather than abandon an exposed position or start a shooting war. The airlift of over 2.3 million tons of supplies defeated the 1948-1949 blockade, strengthened Western European confidence in American protection, and helped make NATO possible."
+       }
+      ],
+      "takeaway": "The Cold War began not with a declaration but with rival ideas of security: Stalin built a buffer of communist states in Eastern Europe, and the United States answered with containment, Marshall Plan aid, and NATO, dividing Europe and the world into two armed camps."
+     },
+     {
+      "title": "Containment, Korea and Vietnam",
+      "intro": "Containment was tested first in Asia, where it produced two long, costly wars. In Korea the United States fought to a stalemate that preserved South Korea; in Vietnam it fought for a decade and lost. Both wars began as struggles over national unification and independence, and both were transformed by American fears that one communist victory would topple neighboring states like dominoes. This lesson explains how those fears drew the United States into Asia, and why the two wars ended so differently.",
+      "concepts": [
+       "Korea was divided at the 38th parallel after World War II, with a Soviet-backed communist North under Kim Il-sung and an American-backed South under Syngman Rhee. On June 25, 1950, North Korean troops invaded the South, and Truman, acting through the United Nations, sent American forces to repel them. The war also reflected NSC-68, a secret 1950 policy paper that called for a vast military buildup to meet communism everywhere.",
+       "The Korean War swung wildly: North Korea nearly captured the whole peninsula, General Douglas MacArthur's landing at Inchon on September 15, 1950 reversed the war, and American troops then drove north toward the Chinese border. China intervened with hundreds of thousands of soldiers in November 1950, and Truman fired MacArthur in April 1951 for publicly demanding a wider war, affirming that civilians, not generals, set American strategy.",
+       "Fighting settled into trench warfare near the original dividing line until an armistice on July 27, 1953, ended the shooting without a peace treaty. About 36,000 Americans and millions of Koreans and Chinese died, and Korea remains divided today. Containment had worked in the narrow sense that South Korea survived, but only at enormous cost and without victory.",
+       "Vietnam followed a similar logic with a worse ending. After the French defeat at Dien Bien Phu in 1954, the Geneva Accords divided Vietnam and promised elections that South Vietnam's president Ngo Dinh Diem, backed by the United States, refused to hold. Presidents Kennedy and Johnson increased aid and advisers, and after the Gulf of Tonkin incident in August 1964, Congress gave Johnson broad authority to wage war without declaring it.",
+       "American combat troops rose to about 543,000 by 1969, yet the Tet Offensive of January 1968, a coordinated communist attack across South Vietnam, shattered official claims that victory was near. President Richard Nixon withdrew ground troops while expanding bombing, signed the Paris Peace Accords in January 1973, and left South Vietnam to fall to North Vietnamese forces on April 30, 1975. More than 58,000 Americans and well over a million Vietnamese died in a war the United States could not win at a price its public would pay."
+      ],
+      "example": {
+       "q": "Why did containment produce a durable stalemate in Korea but defeat in Vietnam? Compare the political foundations of the two wars.",
+       "steps": [
+        "Start with the enemy and the objective: in Korea the United States defended an existing state against an open invasion across a recognized line, with United Nations authorization and allies fighting alongside. The goal, restoring South Korea, was limited and achievable without invading China.",
+        "Contrast Vietnam, where the enemy was partly internal. The Viet Cong fought inside South Vietnam with support from the North, and the Saigon government, especially after Diem's overthrow and assassination in 1963, never won broad loyalty from its own people. American firepower could win battles without creating a legitimate South Vietnamese state.",
+        "Add geography and sanctuary: in Korea, China intervened but the front eventually stabilized; in Vietnam, communist supply lines ran through Laos and Cambodia, and fear of provoking China or the Soviet Union kept Washington from invading North Vietnam, so the enemy could always rebuild.",
+        "Add the home front: Korea was unpopular but short, and its limited aim held public support long enough for an armistice. Vietnam lasted a decade, was televised nightly, and the draft made its cost personal, so by 1968 a majority of Americans called the war a mistake and presidents lost the political room to continue.",
+        "Conclude that containment worked best where the line to be held was clear and the government behind it could survive. In Vietnam the United States tried to hold a line that ran through a society, and no amount of military power could substitute for the political legitimacy its ally lacked."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What was the domino theory, and how did it shape American decisions in Vietnam?",
+        "a": "The domino theory held that if one country fell to communism, its neighbors would fall in turn, as President Dwight D. Eisenhower warned in 1954. It turned Vietnam, a small and distant country, into a test of American credibility, making presidents fear that withdrawal would trigger communist victories across Southeast Asia and weaken alliances worldwide."
+       },
+       {
+        "q": "Why was Truman's firing of General MacArthur in April 1951 constitutionally significant?",
+        "a": "MacArthur had publicly challenged Truman's decision to limit the Korean War rather than attack China, threatening the principle of civilian control of the military. By dismissing a popular general, Truman affirmed that elected leaders, not commanders in the field, decide the aims and limits of American wars."
+       }
+      ],
+      "takeaway": "Korea showed containment could hold a line at terrible cost; Vietnam showed it could fail when the ally lacked legitimacy and the war had no achievable political end, leaving more than 58,000 Americans dead and a lasting public distrust of open-ended wars."
+     },
+     {
+      "title": "The Civil Rights Movement",
+      "intro": "Between 1954 and 1968, Black Americans and their allies dismantled the legal system of racial segregation that had governed the South since the 1890s. They did it not mainly through elections, from which most Southern Black citizens were barred, but through courts, boycotts, marches, and a disciplined willingness to suffer violence without returning it. This lesson explains how the movement won the Civil Rights Act and the Voting Rights Act, and why its victories, though historic, left deep inequalities unfinished.",
+      "concepts": [
+       "The legal foundation cracked on May 17, 1954, when the Supreme Court ruled unanimously in Brown v. Board of Education that segregated public schools were inherently unequal. Chief Justice Earl Warren's opinion overturned the 'separate but equal' doctrine of Plessy v. Ferguson, but the Court ordered desegregation with 'all deliberate speed,' and Southern officials used that vagueness to delay for a decade.",
+       "Mass action turned law into pressure. After Rosa Parks was arrested in Montgomery, Alabama, on December 1, 1955, Black residents boycotted the city buses for 381 days until the Supreme Court struck down bus segregation, and a young minister named Martin Luther King Jr. emerged as the movement's most famous voice. In February 1960, four Black college students sat in at a whites-only lunch counter in Greensboro, North Carolina, sparking sit-ins across the South within weeks.",
+       "The movement deliberately exposed Southern violence to national television. Freedom Riders testing desegregated interstate buses were beaten in Alabama in 1961; Birmingham police chief Bull Connor turned dogs and fire hoses on young marchers in the spring of 1963; and on August 28, 1963, about 250,000 people joined the March on Washington, where King delivered his 'I Have a Dream' speech. Three weeks later, a bomb killed four Black girls at Birmingham's 16th Street Baptist Church.",
+       "Congress finally acted after President John F. Kennedy's assassination, when Lyndon B. Johnson pushed through the Civil Rights Act of July 2, 1964. The act banned segregation in public accommodations and discrimination in employment, and created the Equal Employment Opportunity Commission. It did not, however, protect the right to vote, which Southern registrars still blocked with literacy tests, poll taxes, and intimidation.",
+       "The vote was won at Selma, Alabama, where state troopers beat peaceful marchers on 'Bloody Sunday,' March 7, 1965, before national cameras. Johnson answered with the Voting Rights Act of August 6, 1965, which suspended literacy tests and sent federal examiners into the South; Black registration in Mississippi rose from about 7 percent in 1964 to nearly 60 percent within a few years. King was assassinated in Memphis on April 4, 1968, as the movement turned toward poverty and Northern housing, battles its Southern legal victories had not settled."
+      ],
+      "example": {
+       "q": "The movement's leaders knew marchers would be beaten. Why was accepting violence without fighting back a strategy, not just a moral stance?",
+       "steps": [
+        "Start with the political problem: Black Southerners could rarely vote out the sheriffs and governors who oppressed them, and Southern courts and legislatures were closed to them. The movement needed power from outside the South, which meant persuading the national public and the federal government to intervene.",
+        "Nonviolence created a contrast television could not miss. When disciplined students in suits sat quietly at lunch counters, or marchers knelt in prayer on the Edmund Pettus Bridge at Selma, and police answered with clubs, dogs, and hoses, viewers across America saw who was defending order and who was breaking it.",
+        "That contrast moved presidents who had preferred caution. Kennedy proposed sweeping civil rights legislation after Birmingham in 1963, and Johnson introduced the Voting Rights Act days after Bloody Sunday, each time citing the violence the nation had just watched.",
+        "Nonviolence also held the coalition together and denied segregationists their best excuse. Had marchers fought back, officials could have framed repression as restoring peace; peaceful suffering made federal intervention look like protecting citizens, not taking sides in a brawl.",
+        "Conclude that nonviolence was moral conviction and political weapon at once. It converted Southern brutality into national pressure, and that pressure, not Southern goodwill, produced the laws of 1964 and 1965."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What did the Civil Rights Act of 1964 and the Voting Rights Act of 1965 each accomplish?",
+        "a": "The Civil Rights Act of 1964 banned segregation in public accommodations such as restaurants and hotels and outlawed employment discrimination. The Voting Rights Act of 1965 attacked the machinery of disenfranchisement, suspending literacy tests and authorizing federal examiners to register Black voters in the South."
+       },
+       {
+        "q": "Why did Brown v. Board of Education not by itself desegregate Southern schools?",
+        "a": "The Court declared segregated schools unconstitutional in 1954 but set no firm deadline, ordering desegregation with 'all deliberate speed.' Southern states exploited the delay with legal maneuvers and open defiance, so a decade later only a small fraction of Black Southern children attended school with white children, and enforcement required mass protest and later federal legislation."
+       }
+      ],
+      "takeaway": "Through court victories, boycotts, sit-ins, and marches that exposed segregation's violence to the nation, the civil rights movement won the Civil Rights Act of 1964 and the Voting Rights Act of 1965, ending legal segregation and restoring the Black vote in the South."
+     },
+     {
+      "title": "The Great Society and Its Limits",
+      "intro": "When Lyndon B. Johnson became president in 1963, he set out to do what he believed Franklin D. Roosevelt had only begun: use the federal government to eliminate poverty, guarantee health care for the elderly, and open opportunity to every American. His program, the Great Society, produced some of the most durable laws in American history in barely two years. It also collided with the Vietnam War, urban unrest, and a growing backlash against federal power. This lesson weighs what the Great Society built and why its ambitions outran its means.",
+      "concepts": [
+       "Johnson declared an 'unconditional war on poverty' in January 1964, arguing that a rich nation could afford to end want. The Economic Opportunity Act of 1964 created Job Corps training centers, VISTA volunteers, and Head Start preschool for poor children, and it required 'maximum feasible participation' of the poor themselves in running local programs. Official poverty fell from about 19 percent of Americans in 1964 to about 11 percent by 1973, though how much of that decline the programs caused remains debated.",
+       "The centerpiece arrived on July 30, 1965, when Johnson signed Medicare and Medicaid into law at Harry Truman's home in Missouri. Medicare gave federal health insurance to everyone over 65, ending the era when old age often meant uninsured illness, and Medicaid covered health care for many of the poor through state-run programs. Together they remain, with Social Security, the pillars of the American safety net.",
+       "Education and civil rights were Great Society pillars as well. The Elementary and Secondary Education Act of 1965 sent the first large federal aid to public schools, directed at districts with poor children, and the Higher Education Act expanded college loans and grants. The Immigration and Nationality Act of 1965 abolished the national-origins quotas that had favored northern Europe since 1924, opening immigration to Asia, Latin America, and Africa and reshaping the country's demography.",
+       "The limits appeared quickly. Johnson tried to fund both the Great Society and the Vietnam War, 'guns and butter,' without raising taxes soon enough, and the resulting deficits fed the inflation that troubled the 1970s. Meanwhile, riots in Watts in 1965, Newark and Detroit in 1967, and cities across the country after King's assassination in 1968 showed that legal equality had not ended segregated housing, police abuse, or joblessness in Northern cities.",
+       "The Kerner Commission, appointed after the 1967 riots, warned in 1968 that America was 'moving toward two societies, one black, one white, separate and unequal,' and blamed white racism for the unrest. Many white voters instead blamed the programs themselves, and Richard Nixon won the presidency in 1968 promising law and order and an end to what critics called wasteful federal spending. The Great Society's biggest programs survived, but its promise to end poverty did not."
+      ],
+      "example": {
+       "q": "Medicare is now among the most popular programs in America, while the War on Poverty is often called a failure. Why did one Great Society idea endure and the other lose public support?",
+       "steps": [
+        "Compare who benefited: Medicare served everyone over 65, rich and poor, so nearly every family expected to gain from it and defended it at the ballot box. Anti-poverty programs served a minority, were easily portrayed as benefiting 'others,' and had no comparably broad constituency to protect their budgets.",
+        "Compare how they were run: Medicare was a single federal insurance system with clear rules, while community action programs were scattered across thousands of local agencies with uneven results. When some local programs funded activists who challenged city governments, mayors and members of Congress turned against the whole effort.",
+        "Add race and place: because poverty programs were associated in the public mind with Black city neighborhoods, the urban riots of 1965 to 1968 were read by many white voters as proof the programs had failed or even rewarded disorder. Medicare, associated with their own parents, carried no such stigma.",
+        "Add the war: Vietnam consumed the money and attention Johnson had hoped to spend at home, so anti-poverty funding stayed far below what its own planners said ending poverty required. The programs were then judged against a promise they were never funded to keep.",
+        "Conclude that durability in American politics often depends less on need than on breadth. Programs everyone uses become untouchable; programs only for the poor must survive every budget fight and every backlash with few defenders."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Name two Great Society programs still central to American life and what each does.",
+        "a": "Medicare, created in 1965, provides federal health insurance to Americans aged 65 and older, and Medicaid provides health coverage to many low-income Americans through state programs. Head Start, federal aid to schools with poor children, and the 1965 immigration reform also continue to shape the country."
+       },
+       {
+        "q": "What did 'guns and butter' mean, and what problem did it create?",
+        "a": "It meant Johnson's attempt to pay for both the Vietnam War and Great Society programs at once, without promptly raising taxes to cover both. The resulting federal deficits helped fuel inflation, squeezed domestic budgets, and forced choices that weakened the anti-poverty effort."
+       }
+      ],
+      "takeaway": "The Great Society built Medicare, Medicaid, federal school aid, Head Start, and modern immigration law, and poverty fell sharply, but Vietnam's cost, urban unrest, and backlash kept it from fulfilling Johnson's promise to end poverty in America."
+     },
+     {
+      "title": "The 1960s: Culture, Protest, Backlash",
+      "intro": "The 1960s are remembered for music, protest, and a generation that questioned nearly every authority it inherited: parents, universities, the draft, and the roles assigned to women and minorities. Yet the same decade produced a powerful backlash that reshaped American politics for the next fifty years. Both stories are true, and each explains the other. This lesson traces how the counterculture and the protest movements changed American life, and how the reaction against them built a new conservative majority.",
+      "concepts": [
+       "The protest decade began on campuses and in the civil rights movement. Students for a Democratic Society issued the Port Huron Statement in 1962, calling for 'participatory democracy,' and the Free Speech Movement at the University of California, Berkeley, in 1964 won students the right to organize politically on campus. When the Vietnam War escalated, campuses became centers of antiwar protest, and the draft, which sent working-class young men to fight while many college students held deferments, made the war a generational grievance.",
+       "A counterculture grew alongside the protests, rejecting the conformity of 1950s suburban life. The Beatles' arrival in America in February 1964 launched a British Invasion of rock music, folk singers like Bob Dylan gave protest a soundtrack, and by August 1969 some 400,000 young people gathered at Woodstock in New York for three days of music that became the era's defining symbol. Long hair, new fashions, recreational drugs, and looser sexual norms signaled a deliberate break with their parents' world.",
+       "Movements for equality widened beyond race. Betty Friedan's The Feminine Mystique in 1963 named the frustration of educated suburban housewives, and the National Organization for Women, founded in 1966, demanded equal pay, child care, and an end to sex discrimination. In June 1969, patrons of the Stonewall Inn in New York resisted a police raid, an uprising widely remembered as the spark of the modern gay rights movement, while Rachel Carson's Silent Spring in 1962 had already launched modern environmentalism.",
+       "Protest reached its crisis at the end of the decade. After the Tet Offensive in 1968, antiwar marches drew hundreds of thousands, the Democratic convention in Chicago that August ended in televised clashes between police and demonstrators, and on May 4, 1970, Ohio National Guardsmen killed four students at Kent State University during protests against the invasion of Cambodia. For many Americans, the images suggested a country coming apart.",
+       "The backlash was as consequential as the protests. Alabama governor George Wallace, running on segregation and law and order, won nearly 14 percent of the presidential vote in 1968, and Richard Nixon courted what he called the 'silent majority' of Americans who disliked both the war and the protesters. Nixon's victory in 1968, and his landslide in 1972, began a realignment in which white Southerners and many working-class voters moved toward the Republican Party, a shift that still shapes American politics."
+      ],
+      "example": {
+       "q": "Richard Nixon won the presidency in 1968 even though most Americans had turned against the Vietnam War. How could an antiwar majority elect a candidate who promised not to lose the war?",
+       "steps": [
+        "Distinguish two different oppositions to the war: many Americans thought the war was a mistake because it could not be won, while others thought it was being fought too weakly and resented protesters they saw as undermining the troops. Both groups told pollsters they opposed the war, but they wanted opposite remedies.",
+        "Nixon spoke to the second group and to voters frightened by disorder. His campaign emphasized law and order, respect for authority, and a 'secret plan' to end the war with honor, while his opponent Hubert Humphrey was tied to Johnson's war and to the chaos of the Chicago convention.",
+        "Add the Wallace vote: George Wallace took nearly 14 percent, mostly from white Southerners and some Northern workers angry about civil rights, crime, and cultural change. Together, Nixon and Wallace won about 57 percent of the vote, a majority for order over protest.",
+        "Note that Nixon then governed on both tracks, withdrawing ground troops to quiet the antiwar movement while expanding bombing and appealing to the 'silent majority' against demonstrators, as in his televised address of November 3, 1969.",
+        "Conclude that the backlash was not simply support for the war. It was a reaction against the decade's cultural and racial changes, and it proved more durable politically than the protest movement that provoked it."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Name two movements of the 1960s besides the antiwar movement and one change each produced.",
+        "a": "The feminist movement, energized by Betty Friedan's The Feminine Mystique in 1963 and organized in the National Organization for Women from 1966, pressed for equal pay and an end to sex discrimination. The gay rights movement, sparked by the Stonewall uprising in June 1969, began the long campaign against laws criminalizing homosexuality; environmentalism, launched by Rachel Carson's Silent Spring in 1962, is another example."
+       },
+       {
+        "q": "What was the 'silent majority,' and why did Nixon appeal to it?",
+        "a": "It was Nixon's name for Americans who did not march or protest but disliked the counterculture, urban unrest, and rapid social change. Appealing to them let Nixon build a winning coalition of voters who wanted order and traditional values restored, even as he wound down the unpopular ground war in Vietnam."
+       }
+      ],
+      "takeaway": "The 1960s transformed American culture through protest, music, feminism, and new claims to equality, and the backlash against those changes, voiced by Wallace and Nixon's silent majority, realigned American politics for generations."
+     }
     ]
    },
    {
     "module_title": "America Since 1975",
     "lessons": [
-     "The Conservative Turn and the Reagan Era",
-     "Globalization and the Post-Industrial Economy",
-     "The End of the Cold War",
-     "9/11 and the War on Terror",
-     "Final Project: A Primary-Source History of One Decade"
+     {
+      "title": "The Conservative Turn and the Reagan Era",
+      "intro": "By the late 1970s, many Americans believed the liberal project that had run from the New Deal through the Great Society had run out of answers. Inflation was in double digits, interest rates were punishing, the Iran hostage crisis humiliated the country, and taxes and regulation felt like a drag on a stagnating economy. In 1980 voters chose Ronald Reagan, who promised smaller government, lower taxes, a stronger military, and a return to traditional values. This lesson explains the conservative turn, what Reaganomics actually did, and why its legacy still shapes American politics.",
+      "concepts": [
+       "The conservative movement did not appear overnight: it was built over decades by activists, think tanks such as the Heritage Foundation (founded 1973), direct-mail fundraisers, and evangelical churches mobilized after Roe v. Wade in 1973 and the IRS challenge to segregated Christian schools. By 1980 this coalition of free-market conservatives, social conservatives, and anti-communist hawks was ready to govern.",
+       "Reagan's economic program, called supply-side economics or Reaganomics, held that cutting marginal tax rates would unleash investment and growth that would partly pay for itself. The Economic Recovery Tax Act of 1981 cut the top marginal rate from 70 percent to 50 percent, and the Tax Reform Act of 1986 lowered it further to 28 percent while closing many loopholes; meanwhile the Federal Reserve under Paul Volcker crushed inflation by raising interest rates above 19 percent, causing the deep recession of 1981-82.",
+       "The results were mixed and are still argued over: inflation fell from over 13 percent in 1980 to under 4 percent by 1983, the economy grew strongly from 1983 to 1989, and unemployment fell from 10.8 percent to about 5.3 percent. But federal deficits tripled the national debt, from roughly 900 billion dollars in 1981 to 2.7 trillion by 1989, manufacturing jobs continued to disappear, and income inequality began its long rise.",
+       "Reagan also deregulated industries from airlines to banking and broke the 1981 air traffic controllers' strike by firing more than 11,000 PATCO members, signaling to employers that unions could be confronted. Union membership, about 20 percent of workers in 1980, fell steadily thereafter, weakening a central institution of the postwar middle class.",
+       "Abroad, Reagan rebuilt American military strength with a defense buildup that pushed spending above 6 percent of GDP, denounced the Soviet Union as an 'evil empire' in 1983, and proposed the Strategic Defense Initiative, a missile shield critics dubbed 'Star Wars.' His second term brought a turn to negotiation with Mikhail Gorbachev, arms-control summits, and the 1987 INF Treaty eliminating an entire class of nuclear missiles."
+      ],
+      "example": {
+       "q": "A supporter says Reagan proved that cutting taxes pays for itself through growth. A critic says he simply borrowed the prosperity. Using the deficit and growth record, assess both claims.",
+       "steps": [
+        "Start with what clearly happened: after the 1981-82 recession, the United States enjoyed seven years of growth, inflation stayed low, and tax revenues recovered and grew in absolute dollars as the economy expanded.",
+        "Then check the budget: revenues did not grow fast enough to cover both the tax cuts and the military buildup, so annual deficits ran near 200 billion dollars and the national debt roughly tripled during Reagan's presidency.",
+        "Note the causes of growth were multiple: Volcker's defeat of inflation, falling oil prices, and pent-up demand after a severe recession all powered recovery, so attributing growth to tax cuts alone overstates their role; economists generally find the cuts boosted demand and investment modestly, not enough to be self-financing.",
+        "Weigh the critic's claim: borrowing did finance part of the boom, and interest costs became a lasting burden, yet the expansion was real \u2014 jobs, output, and stock values rose \u2014 so 'simply borrowed' is also too crude.",
+        "Conclude: the evidence supports a middle verdict. Lower marginal rates and deregulation plausibly helped growth, but they did not pay for themselves; Reagan combined tax cuts with higher defense spending and paid the difference with debt, a template later administrations of both parties would follow."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Name the three groups in the Reagan coalition and one policy each group wanted.",
+        "a": "Free-market conservatives wanted lower taxes and deregulation; social conservatives, especially evangelical Christians, wanted restrictions on abortion and a larger role for religion in public life; anti-communist hawks wanted a military buildup and a harder line against the Soviet Union. Reagan held all three together with optimism and anti-government rhetoric."
+       },
+       {
+        "q": "Why did Reagan fire the striking air traffic controllers in 1981, and what signal did it send?",
+        "a": "Federal employees were legally barred from striking, and Reagan gave the PATCO controllers 48 hours to return before firing more than 11,000 of them and banning them from federal service. The signal to private employers was that the federal government would not protect aggressive union tactics, and employers became far more willing to hire permanent replacements during strikes."
+       }
+      ],
+      "takeaway": "Reagan's conservative turn cut taxes, deregulated, weakened unions, and rebuilt the military; it tamed inflation and powered a long expansion, but at the cost of tripled debt and rising inequality \u2014 a settlement that still frames American politics."
+     },
+     {
+      "title": "Globalization and the Post-Industrial Economy",
+      "intro": "In the last decades of the twentieth century, the American economy changed its shape. Factories that had employed generations in Pittsburgh, Detroit, and Youngstown closed or moved abroad, while finance, technology, health care, and services grew. Trade agreements, container ships, and the internet knit the United States into a global economy that made goods cheaper and some Americans far richer, even as it hollowed out industrial towns. This lesson explains globalization, the rise of the post-industrial economy, and who gained and who lost.",
+      "concepts": [
+       "Deindustrialization began before globalization became a household word: steel employment fell from about 521,000 in 1974 to under 200,000 by the mid-1980s as mini-mills, foreign competition, and automation cut jobs, and cities like Youngstown lost their mills in the 'Black Monday' shutdowns of 1977. Manufacturing's share of American employment fell from roughly 26 percent in 1970 to about 10 percent by 2010.",
+       "Trade policy accelerated integration: the North American Free Trade Agreement (NAFTA), effective January 1, 1994, removed most tariffs among the United States, Canada, and Mexico, and in 2001 China joined the World Trade Organization with permanent normal trade relations from Washington. Imports from China rose roughly tenfold over the following decade, and economists estimate the 'China shock' cost between 2 and 2.4 million American jobs in the 2000s, concentrated in specific commuting zones.",
+       "Technology was at least as powerful as trade: container shipping cut freight costs dramatically, fiber-optic cables and later the commercial internet after 1995 let firms coordinate production across continents, and automation let factories produce more with far fewer workers. Output per worker rose even as factory headcounts fell, which is why blaming trade alone misses much of the story.",
+       "The post-industrial economy rewarded education and credentials: jobs grew in finance, software, medicine, law, and higher education, clustered in metropolitan areas like San Francisco, Boston, and Austin, while routine middle-skill jobs \u2014 assembly, clerical work, bookkeeping \u2014 shrank. The college wage premium rose sharply, and by the 2000s a bachelor's degree holder earned roughly 70 percent more than a high school graduate.",
+       "Consumers and shareholders gained from cheaper goods and higher profits, and hundreds of millions abroad, above all in China, escaped poverty. But displaced workers often found only lower-paying service jobs, and the losses were geographic: whole regions lost employers, tax base, and population, feeding the political backlash against trade and immigration that reshaped elections in the 2010s."
+      ],
+      "example": {
+       "q": "A mayor of a former steel town blames NAFTA for everything that happened to her city. What does the evidence say about the causes of her town's decline, and what could policy realistically have done?",
+       "steps": [
+        "Check the timeline first: most American steel job losses came in the late 1970s and 1980s, well before NAFTA took effect in 1994, driven by obsolete integrated mills, mini-mill competition, a strong dollar, and automation. NAFTA cannot explain losses that preceded it.",
+        "Acknowledge what trade did do: NAFTA and especially China's WTO entry in 2001 intensified import competition in autos, furniture, textiles, and electronics, and the China shock hit specific towns hard and persistently, with displaced workers rarely recovering their old wages.",
+        "Add technology: even factories that stayed automated heavily, so output could recover while employment did not. A plant that once needed 2,000 workers might reopen needing 300.",
+        "Consider realistic policy: trade adjustment assistance, wage insurance, community-college retraining tied to actual employers, and place-based investment could cushion losses, but no policy could restore the old employment levels without massive protectionism that would raise prices and invite retaliation.",
+        "Conclude: the mayor's story is politically powerful but historically incomplete. Trade agreements contributed, yet automation and earlier industrial change did more; the deeper policy failure was treating adjustment as the workers' private problem rather than a shared cost of a policy that benefited the country as a whole."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What does 'post-industrial economy' mean, and name two sectors that grew as manufacturing shrank.",
+        "a": "It means an economy where services, information, and knowledge work \u2014 rather than factory production \u2014 provide most jobs and output. Health care and technology (software, finance, higher education) grew rapidly while manufacturing's share of employment fell from about a quarter of workers in 1970 to roughly a tenth by 2010."
+       },
+       {
+        "q": "Why did globalization produce both cheaper goods for consumers and political backlash?",
+        "a": "Because its benefits were diffuse \u2014 lower prices on clothing, electronics, and food for everyone \u2014 while its costs were concentrated on workers and towns that lost factories. People who gained a little as consumers but lost a livelihood as workers reasonably experienced globalization as a loss, and their regions' decline fueled anti-trade politics."
+       }
+      ],
+      "takeaway": "Globalization and automation moved America from factories to services and knowledge work, enriching consumers, shareholders, and the college-educated while devastating industrial towns \u2014 gains and losses that still drive the country's politics."
+     },
+     {
+      "title": "The End of the Cold War",
+      "intro": "For more than forty years the Cold War organized world politics: two superpowers, two armed camps, and the constant possibility of nuclear annihilation. Then, in barely two years, it ended. Eastern Europe's communist governments fell in 1989, Germany reunified in 1990, and the Soviet Union itself dissolved in December 1991 \u2014 largely without the great-power war everyone had feared. This lesson explains why the Soviet system collapsed, how the Cold War ended so peacefully, and what order replaced it.",
+      "concepts": [
+       "The Soviet Union was in deep trouble by the early 1980s: economic growth had slowed to near zero, technology lagged the West by years, the war in Afghanistan (1979-89) drained lives and money, and falling oil prices after 1985 cut the hard-currency earnings the system depended on. The command economy could mobilize for war but could not innovate or feed consumer demand.",
+       "Mikhail Gorbachev, who became Soviet leader in 1985, tried to save socialism by reforming it: glasnost (openness) loosened censorship and released dissidents, and perestroika (restructuring) introduced limited market mechanisms. Instead of strengthening the system, openness exposed its failures, unleashed nationalism in the republics, and destroyed the Communist Party's claim to a monopoly on truth.",
+       "In Eastern Europe, 1989 became the year of revolutions: Poland's Solidarity won semi-free elections in June, Hungary opened its border with Austria, East Germans fled west and then marched in Leipzig, and the Berlin Wall fell on November 9, 1989. One by one the communist governments collapsed, mostly peacefully \u2014 Romania, where dictator Nicolae Ceausescu was executed on December 25, was the bloody exception.",
+       "The superpowers managed the ending cooperatively: Reagan and Gorbachev signed the INF Treaty in 1987, President George H. W. Bush and Gorbachev declared the Cold War over at Malta in December 1989, and the two-plus-four negotiations allowed a reunified Germany to remain in NATO in 1990. When Iraq invaded Kuwait that August, Washington and Moscow condemned it together, and a United Nations coalition liberated Kuwait in early 1991.",
+       "The Soviet Union itself came apart after a failed coup by hard-liners in August 1991: Boris Yeltsin rallied resistance in Moscow, the republics declared independence, Ukraine voted overwhelmingly to leave on December 1, and on December 25, 1991, Gorbachev resigned as the Soviet flag came down over the Kremlin. The United States stood as the world's sole superpower, and the 1990s opened with hopes \u2014 and illusions \u2014 of a liberal 'end of history.'"
+      ],
+      "example": {
+       "q": "Historians debate whether Reagan 'won' the Cold War or the Soviet Union collapsed from within. Weigh the evidence for each explanation.",
+       "steps": [
+        "State the Reagan case: his military buildup, Strategic Defense Initiative, support for anti-communist insurgents from Afghanistan to Nicaragua, and moral rhetoric raised the cost of empire and convinced Soviet leaders they could not win an arms race, pushing Gorbachev toward reform and negotiation.",
+        "State the internal-collapse case: Soviet stagnation, technological backwardness, alcoholism, corruption, and the Afghan quagmire all predated Reagan, and the system's inability to reform without unraveling \u2014 glasnost destroying the party's legitimacy \u2014 was a Soviet-made trap no American president created.",
+        "Check the sequence: Gorbachev chose reform voluntarily in 1985 and repeatedly chose not to use mass force in Eastern Europe in 1989, the opposite of 1956 and 1968. The ending's peaceful character owes more to his choices and to Eastern Europeans' courage than to American pressure alone.",
+        "Note what American policy did best: it did not cause the collapse, but presidents Reagan and Bush managed it skillfully \u2014 arms control, German reunification inside NATO, and cooperation over Kuwait \u2014 so that collapse did not become catastrophe.",
+        "Conclude: the strongest account combines both. Long-term Soviet decay made collapse likely, Western pressure and example made the status quo untenable, and particular leaders' choices determined that the Cold War ended in negotiation and celebration rather than war."
+       ]
+      },
+      "practice": [
+       {
+        "q": "What were glasnost and perestroika, and why did they weaken rather than save the Soviet system?",
+        "a": "Glasnost was openness \u2014 freer press, released dissidents, public debate; perestroika was economic restructuring toward limited markets. Together they exposed corruption and failure, let nationalists organize, and removed fear as the regime's glue, while the half-reformed economy performed worse. Reform revealed that the system could not be fixed without ending the party's monopoly."
+       },
+       {
+        "q": "Why did the Cold War end without a superpower war, unlike earlier great-power transitions?",
+        "a": "Because Gorbachev refused to hold Eastern Europe by force, both sides had negotiated arms-control habits and summit channels, nuclear deterrence made war unthinkable, and the Soviet collapse was driven from within rather than by invasion. Bush's cautious diplomacy, including German reunification within NATO, kept the transition managed."
+       }
+      ],
+      "takeaway": "The Cold War ended because a stagnant Soviet system, pressured from outside and reformed from within, lost the will and means to rule \u2014 and because leaders on both sides chose negotiation, leaving America the sole superpower in 1991."
+     },
+     {
+      "title": "9/11 and the War on Terror",
+      "intro": "On the morning of September 11, 2001, nineteen hijackers from al-Qaeda turned four airliners into weapons, destroying the World Trade Center, striking the Pentagon, and killing nearly 3,000 people \u2014 the deadliest attack on American soil since Pearl Harbor. The United States responded with wars in Afghanistan and Iraq, a vast new security apparatus, and a reordering of its politics around terrorism. This lesson explains the attacks, the wars that followed, and the lasting costs and debates of the war on terror.",
+      "concepts": [
+       "Al-Qaeda, led by Osama bin Laden from sanctuary in Taliban-ruled Afghanistan, had declared war on the United States in the 1990s and attacked American embassies in Kenya and Tanzania in 1998 and the destroyer USS Cole in 2000. On September 11, 2001, its hijackers crashed planes into the Twin Towers and the Pentagon; passengers on United Flight 93 fought back, and that plane crashed in Pennsylvania. About 2,977 victims died, and the attacks were broadcast live to a stunned world.",
+       "President George W. Bush declared a 'war on terror' and, when the Taliban refused to hand over bin Laden, invaded Afghanistan in October 2001; Kabul fell within weeks, but bin Laden escaped at Tora Bora and the Taliban regrouped as an insurgency. The Authorization for Use of Military Force passed by Congress days after the attacks became the legal basis for two decades of operations far beyond Afghanistan.",
+       "In March 2003 the United States invaded Iraq, arguing that Saddam Hussein's regime possessed weapons of mass destruction and links to al-Qaeda. No stockpiles were found and the alleged operational link dissolved under scrutiny; Baghdad fell quickly, but occupation, de-Baathification, and disbanding the Iraqi army fueled an insurgency and sectarian civil war that killed well over 100,000 Iraqis and more than 4,400 American troops, and gave rise to al-Qaeda in Iraq, ancestor of ISIS.",
+       "At home, the attacks transformed the state: the USA PATRIOT Act expanded surveillance powers, the Department of Homeland Security was created in 2002, airport security was federalized, and intelligence agencies built programs \u2014 later revealed by Edward Snowden in 2013 \u2014 that collected Americans' communications metadata in bulk. Detention at Guantanamo Bay and the torture documented at Abu Ghraib prison in 2004 damaged America's claim to fight by its own values.",
+       "The long arc bent toward exhaustion: bin Laden was killed by Navy SEALs in Pakistan on May 2, 2011, American combat troops left Iraq that December only to return against ISIS in 2014, and the Afghanistan war \u2014 the longest in American history \u2014 ended in August 2021 with the Taliban retaking Kabul as the last American planes left. Scholars estimate the post-9/11 wars cost over 8 trillion dollars and more than 900,000 lives, mostly in the war zones themselves."
+      ],
+      "example": {
+       "q": "Two students argue: one says the Iraq War was a necessary part of answering 9/11, the other says it was a disastrous diversion. What evidence should each confront?",
+       "steps": [
+        "Start with the stated rationale: the administration claimed Iraq held weapons of mass destruction and ties to al-Qaeda. Postwar investigations, including the Iraq Survey Group in 2004, found no stockpiles and no collaborative operational relationship, so the public case collapsed.",
+        "Confront the diversion argument with the opportunity cost: troops, money, and attention shifted from Afghanistan, where the Taliban rebuilt while Washington focused on Baghdad, and the Iraq occupation created the chaos in which al-Qaeda in Iraq and later ISIS grew \u2014 threats that did not exist there before 2003.",
+        "Give the first student her strongest points: Saddam Hussein was a brutal dictator who had used chemical weapons in the 1980s, defied United Nations inspections, and might have reconstituted programs once sanctions eroded; removing him ended his regime and eventually allowed Iraqi elections.",
+        "Then weigh outcomes against those hopes: sectarian war, Iranian influence expanded in Baghdad, over 4,400 American dead, enormous fiscal cost, and a region destabilized for a generation \u2014 results hard to square with the war's stated aims.",
+        "Conclude: the evidence favors the diversion view. Whatever Saddam's crimes, Iraq was not the author of 9/11, and invading it weakened the campaign against those who were, while creating new enemies \u2014 a lesson in matching means to the actual threat."
+       ]
+      },
+      "practice": [
+       {
+        "q": "How did the response to 9/11 change the American government at home? Give two examples.",
+        "a": "The USA PATRIOT Act of 2001 expanded surveillance and detention powers, and the Department of Homeland Security, created in 2002, merged 22 agencies into a permanent counterterrorism bureaucracy. Airport screening was federalized, and bulk metadata collection later revealed by Snowden showed how far intelligence powers had grown."
+       },
+       {
+        "q": "Why is Afghanistan called America's longest war, and how did it end?",
+        "a": "American forces fought there from October 2001 until August 2021, just under twenty years, longer than Vietnam. Despite the Taliban's initial overthrow, it regrouped as an insurgency, and when the United States withdrew under the 2020 Doha agreement, the Afghan government collapsed and the Taliban retook Kabul within days."
+       }
+      ],
+      "takeaway": "The 9/11 attacks killed nearly 3,000 people and launched two decades of war: Afghanistan ended where it began with the Taliban in power, Iraq rested on mistaken claims and spawned ISIS, and a permanent security state reshaped American life at home."
+     },
+     {
+      "title": "Final Project: A Primary-Source History of One Decade",
+      "intro": "Historians do not merely repeat what textbooks say; they build arguments from evidence left by people who lived through the past. In this final project you will do the same, choosing one decade covered in this course and writing its history from primary sources \u2014 letters, speeches, newspapers, photographs, songs, laws, and statistics created at the time. This lesson walks through the method step by step: choosing a question, finding and testing sources, building an argument, and presenting it with honest citation.",
+      "concepts": [
+       "Choose a decade and a question, not just a topic: 'the 1960s' is a topic, but 'how did ordinary Americans experience the Vietnam War at home between 1965 and 1975?' is a researchable question. A good question is narrow enough to answer in a short project, open enough that sources can surprise you, and focused on change over time \u2014 what was different at the decade's end, and why?",
+       "Find primary sources in digital archives before you write a word: the Library of Congress (loc.gov), the National Archives catalog, Chronicling America newspapers, university digital collections, and oral-history projects such as StoryCorps and the Veterans History Project. Aim for a varied set of eight to twelve sources \u2014 at least one government document, one newspaper account, one personal voice such as a letter or diary, and one visual source \u2014 so no single perspective controls your story.",
+       "Interrogate every source before trusting it: who created it, when, for what audience, and for what purpose? A presidential speech, a soldier's letter home, and an antiwar poster about the same event will each tell a partial truth. Note provenance for each source, and treat silence as evidence too \u2014 whose voices are missing from the archive, and what does that absence mean?",
+       "Corroborate and build an argument: where independent sources agree, you can write with confidence; where they conflict, say so and explain which you find more persuasive and why. Your thesis should be a claim someone could disagree with \u2014 for example, that television coverage, more than battlefield events, turned American opinion against the Vietnam War \u2014 supported by quoted, cited evidence rather than summary alone.",
+       "Cite and present like a historian: give a full citation for every source (creator, title, date, archive or collection, and URL or call number), quote sparingly and exactly, and separate what a source says from what you infer. A strong presentation states the question, the thesis, three or four pieces of evidence in the order that builds the case, the strongest counter-evidence, and a conclusion about why this decade still matters."
+      ],
+      "example": {
+       "q": "Worked mini-project: How did Americans at home experience the Great Depression decade, 1929-1939? Show how a student builds this from primary sources.",
+       "steps": [
+        "Narrow the question: instead of 'the Depression,' ask how the crisis changed what ordinary families expected from the federal government between the 1929 crash and 1939 \u2014 a question about change that sources can answer.",
+        "Gather a varied set: Herbert Hoover's 1932 campaign speech defending voluntary relief; a 1933 letter from an unemployed worker to Franklin Roosevelt begging for a job; a Farm Security Administration photograph by Dorothea Lange of a migrant mother in 1936; a newspaper account of a bank run; and the text of the Social Security Act of 1935.",
+        "Interrogate each: Hoover's speech is advocacy to voters, the letter is one man's plea shaped by hope of help, Lange's photograph was made for a government agency documenting need, and the statute shows what Congress actually enacted \u2014 each useful, none neutral or complete.",
+        "Corroborate and argue: the letter and photograph show desperation the speech minimizes, while the 1935 Act proves expectations had shifted \u2014 by decade's end, old-age pensions and unemployment insurance were federal responsibilities in a way unthinkable in 1929. That contrast carries the thesis.",
+        "Present with citations: state the thesis, walk through the sources in chronological order so the change is visible, acknowledge that recovery remained incomplete in 1939, and list every source with creator, date, and archive so a reader can check the work."
+       ]
+      },
+      "practice": [
+       {
+        "q": "Project task: Pick your decade and write a one-sentence research question plus a list of four primary sources you will use, one from each required type.",
+        "a": "Model answer: Question \u2014 'How did the civil rights movement change what Black Southerners could demand from their local governments between 1955 and 1965?' Sources: the Supreme Court's Brown II decision (1955, government); a Montgomery newspaper report on the bus boycott (1956, press); Martin Luther King Jr.'s 'Letter from Birmingham Jail' (1963, personal voice); and a photograph of the 1965 Selma march (visual). Each is dated, attributable, and from a different vantage point."
+       },
+       {
+        "q": "Project task: Two of your sources disagree about the same event. Write the paragraph a historian should write about that disagreement.",
+        "a": "Model answer: 'The police report describes the 1968 Chicago convention protests as a riot requiring force, while a protester's diary describes a peaceful march charged without warning. The report was written to justify arrests to superiors; the diary, written that night, had no audience to persuade but records only one street corner. News film of the scene supports the diary on the sequence of events, so I follow it on what happened, while using the report as evidence of how authorities wanted the night remembered.' The paragraph names provenance, motive, corroboration, and a reasoned choice."
+       }
+      ],
+      "takeaway": "A primary-source history asks a narrow question about change, gathers varied evidence, tests each source for creator and purpose, corroborates across accounts, and argues a thesis with full citation \u2014 that is how historians turn the past's leftovers into knowledge."
+     }
     ]
    }
   ],
@@ -12681,7 +13301,7 @@
    "project": true
   },
   "mastery_rubric": "Trace continuity and change from 1877 to the present, evaluate primary sources for perspective and reliability, and build a sourced argument about one era. Final grade 70% or higher.",
-  "source": "Martinez original syllabus (authored 2026-11-14)"
+  "source": "Martinez original \u2014 written lessons (authored 2026-12-16)"
  },
  "PHIL101": {
   "modules": [
